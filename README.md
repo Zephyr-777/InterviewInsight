@@ -1,8 +1,11 @@
 # InterviewInsight
 
 《实习真实面经》是一个数据驱动的面经展示与分析原型：采集导入脚本负责清洗结构化，FastAPI 提供查询接口，前端只负责筛选、统计和详情展示。
+<img width="1634" height="857" alt="截屏2026-05-01 19 04 15" src="https://github.com/user-attachments/assets/6344c2eb-6f86-4ac5-bce9-48f23a58b9be" />
+<img width="1671" height="852" alt="截屏2026-05-01 19 04 38" src="https://github.com/user-attachments/assets/fd104ebe-442f-4d7c-bdd4-91a338de2466" />
 
 ## 当前实现
+
 
 - `GET /api/interviews`：面经列表，支持公司类型、岗位方向、难度、标签、排序和分页。
 - `GET /api/interviews/{id}`：面经详情。
