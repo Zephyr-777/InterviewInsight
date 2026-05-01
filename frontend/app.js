@@ -12,6 +12,7 @@ const state = {
   activeQuestion: "",
   activeInterviewId: "",
   llmPointsLoaded: false,
+  initialViewApplied: false,
   keyword: "",
   searchTimer: null,
   view: "interviews",
@@ -126,6 +127,7 @@ async function loadData() {
   renderRanks();
   applyGuideFilter();
   applyFrequentFilter();
+  applyInitialViewFromUrl();
 }
 
 function renderTagOptions() {
@@ -439,6 +441,26 @@ function switchView(view) {
   } else {
     applyFrequentFilter();
     if (!state.llmPointsLoaded) loadLlmFrequentPoints();
+  }
+}
+
+function applyInitialViewFromUrl() {
+  if (state.initialViewApplied) return;
+  state.initialViewApplied = true;
+  const params = new URLSearchParams(window.location.search);
+  const view = params.get("view");
+  const point = params.get("point");
+  const demo = params.get("demo") === "1";
+
+  if (point) els.llmPointKeyword.value = point;
+  if (demo && point) {
+    state.llmPointsLoaded = true;
+    els.llmPoints.innerHTML = renderRichContent(
+      `## ${point} 专项考点\n- 输入关键词后，MiMo 会基于数据库相关面经与高频问题生成专项复习卡片。\n- 这里展示关键词驱动的高频考点分析入口。`
+    );
+  }
+  if (["interviews", "frequent", "guide"].includes(view)) {
+    switchView(view);
   }
 }
 
