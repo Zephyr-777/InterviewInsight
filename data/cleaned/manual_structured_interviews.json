@@ -1,0 +1,936 @@
+[
+  {
+    "id": "manual-structured-1",
+    "title": "字节跳动 - 大模型算法工程师面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "大模型算法工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "技术面（多轮）",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide/tree/main/docs/18-big-tech-interview-questions",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "字节大模型岗重点考察Transformer架构原理（Attention机制、位置编码、MHA/MQA/GQA对比）、RAG系统端到端设计能力、以及Agent工程化落地能力（ReAct框架）。追问深度较强，要求候选人理解底层原理而非仅背概念。",
+    "raw_content": "标题：字节跳动 - 大模型算法工程师面经\n公司：字节跳动\n岗位：大模型算法工程师\n地区：北京\n面试轮次：技术面（多轮）\n面试流程：算法基础 → 系统设计 → Agent实战 → 项目深挖\n结果信息：暂无数据\n原文摘要：字节大模型岗重点考察Transformer架构原理（Attention机制、位置编码、MHA/MQA/GQA对比）、RAG系统端到端设计能力、以及Agent工程化落地能力（ReAct框架）。追问深度较强，要求候选人理解底层原理而非仅背概念。\n面试题目：\n1. 请详细解释Transformer模型中的self-attention机制是如何工作的？为什么它比RNN更适合处理长序列？\n2. 什么是位置编码？为什么Transformer必需它？请列举至少两种实现方式并对比\n3. 请解释Multi-Head Attention (MHA)、Multi-Query Attention (MQA)、Grouped-Query Attention (GQA)的区别\n4. 设计一个完整的RAG系统，从数据准备到最终生成，详细描述每个步骤\n5. 用ReAct框架实现一个代码审查Agent，能自动发现代码问题并给出修复建议",
+    "structured_questions": [
+      {
+        "round": "技术面（多轮）",
+        "questions": [
+          "请详细解释Transformer模型中的self-attention机制是如何工作的？为什么它比RNN更适合处理长序列？",
+          "什么是位置编码？为什么Transformer必需它？请列举至少两种实现方式并对比",
+          "请解释Multi-Head Attention (MHA)、Multi-Query Attention (MQA)、Grouped-Query Attention (GQA)的区别",
+          "设计一个完整的RAG系统，从数据准备到最终生成，详细描述每个步骤",
+          "用ReAct框架实现一个代码审查Agent，能自动发现代码问题并给出修复建议"
+        ]
+      }
+    ],
+    "questions": [
+      "请详细解释Transformer模型中的self-attention机制是如何工作的？为什么它比RNN更适合处理长序列？",
+      "什么是位置编码？为什么Transformer必需它？请列举至少两种实现方式并对比",
+      "请解释Multi-Head Attention (MHA)、Multi-Query Attention (MQA)、Grouped-Query Attention (GQA)的区别",
+      "设计一个完整的RAG系统，从数据准备到最终生成，详细描述每个步骤",
+      "用ReAct框架实现一个代码审查Agent，能自动发现代码问题并给出修复建议"
+    ],
+    "skills": [
+      "大模型",
+      "Transformer",
+      "Self-Attention",
+      "RAG",
+      "Agent",
+      "ReAct",
+      "字节跳动",
+      "算法工程师"
+    ]
+  },
+  {
+    "id": "manual-structured-2",
+    "title": "阿里巴巴 - 智能客服/AI应用工程师面经",
+    "company": "阿里巴巴",
+    "company_type": "大厂",
+    "position": "AI应用工程师",
+    "position_type": "AI应用",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide/tree/main/docs/18-big-tech-interview-questions",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "阿里侧重考察AI应用的系统设计能力，要求候选人能基于通义千问设计完整业务系统（智能客服），同时关注多Agent协作的前沿架构（A2A框架）。对工程落地能力要求较高。",
+    "raw_content": "标题：阿里巴巴 - 智能客服/AI应用工程师面经\n公司：阿里巴巴\n岗位：AI应用工程师\n地区：杭州\n面试轮次：技术面\n面试流程：系统设计题 → Agent架构讨论 → 项目经验\n结果信息：暂无数据\n原文摘要：阿里侧重考察AI应用的系统设计能力，要求候选人能基于通义千问设计完整业务系统（智能客服），同时关注多Agent协作的前沿架构（A2A框架）。对工程落地能力要求较高。\n面试题目：\n1. 设计一个基于通义千问的智能客服系统，包含知识库检索、订单查询、情感分析等功能\n2. 解释A2A(Agent-to-Agent)框架，它与传统单Agent或多Agent框架有何不同？",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "设计一个基于通义千问的智能客服系统，包含知识库检索、订单查询、情感分析等功能",
+          "解释A2A(Agent-to-Agent)框架，它与传统单Agent或多Agent框架有何不同？"
+        ]
+      }
+    ],
+    "questions": [
+      "设计一个基于通义千问的智能客服系统，包含知识库检索、订单查询、情感分析等功能",
+      "解释A2A(Agent-to-Agent)框架，它与传统单Agent或多Agent框架有何不同？"
+    ],
+    "skills": [
+      "AI应用",
+      "智能客服",
+      "通义千问",
+      "A2A",
+      "多Agent",
+      "阿里巴巴",
+      "系统设计"
+    ]
+  },
+  {
+    "id": "manual-structured-3",
+    "title": "腾讯 - RAG工程师/AI应用面经",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "RAG工程师/AI应用开发",
+    "position_type": "AI应用",
+    "type": "校招",
+    "interview_rounds": "技术面（含追问）",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide/tree/main/docs/18-big-tech-interview-questions",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "腾讯面试追问极深，从RAG项目的分块策略、Embedding调优，到推理框架底层原理（PagedAttention vs RadixAttention）、多跳推理处理、自动化评估体系，全方位考察候选人的工程深度和问题排查能力。",
+    "raw_content": "标题：腾讯 - RAG工程师/AI应用面经\n公司：腾讯\n岗位：RAG工程师/AI应用开发\n地区：深圳\n面试轮次：技术面（含追问）\n面试流程：RAG项目深挖 → 技术细节追问 → Agent架构 → 线上排障 → 评估体系\n结果信息：暂无数据\n原文摘要：腾讯面试追问极深，从RAG项目的分块策略、Embedding调优，到推理框架底层原理（PagedAttention vs RadixAttention）、多跳推理处理、自动化评估体系，全方位考察候选人的工程深度和问题排查能力。\n面试题目：\n1. 讲一下你做过的RAG项目？用了哪些优化手段？\n2. 分块大小怎么选的？\n3. 检索用了什么向量模型？Embedding怎么调优的？\n4. 多Agent系统中，Agent之间怎么通信？遇到冲突怎么办？\n5. 线上RAG系统出问题了，响应很慢，怎么排查？\n6. vLLM的PagedAttention和SGLang的RadixAttention有什么区别？\n7. 如果用户问了一个需要多跳推理的问题，你的RAG怎么处理？\n8. 你们怎么做RAG的效果评估？有没有自动化的流程？",
+    "structured_questions": [
+      {
+        "round": "技术面（含追问）",
+        "questions": [
+          "讲一下你做过的RAG项目？用了哪些优化手段？",
+          "分块大小怎么选的？",
+          "检索用了什么向量模型？Embedding怎么调优的？",
+          "多Agent系统中，Agent之间怎么通信？遇到冲突怎么办？",
+          "线上RAG系统出问题了，响应很慢，怎么排查？",
+          "vLLM的PagedAttention和SGLang的RadixAttention有什么区别？",
+          "如果用户问了一个需要多跳推理的问题，你的RAG怎么处理？",
+          "你们怎么做RAG的效果评估？有没有自动化的流程？"
+        ]
+      }
+    ],
+    "questions": [
+      "讲一下你做过的RAG项目？用了哪些优化手段？",
+      "分块大小怎么选的？",
+      "检索用了什么向量模型？Embedding怎么调优的？",
+      "多Agent系统中，Agent之间怎么通信？遇到冲突怎么办？",
+      "线上RAG系统出问题了，响应很慢，怎么排查？",
+      "vLLM的PagedAttention和SGLang的RadixAttention有什么区别？",
+      "如果用户问了一个需要多跳推理的问题，你的RAG怎么处理？",
+      "你们怎么做RAG的效果评估？有没有自动化的流程？"
+    ],
+    "skills": [
+      "RAG",
+      "向量检索",
+      "Embedding",
+      "vLLM",
+      "SGLang",
+      "多Agent",
+      "腾讯",
+      "工程优化"
+    ]
+  },
+  {
+    "id": "manual-structured-4",
+    "title": "美团 - LLM应用工程师面经",
+    "company": "美团",
+    "company_type": "大厂",
+    "position": "LLM应用工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide/tree/main/docs/18-big-tech-interview-questions",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "美团偏重LLM实际应用中的工程问题，以开放性问题切入，要求候选人对幻觉、长尾知识、数据新鲜度、复读机、推理成本、偏见六大核心问题有系统性认知和可落地的解决方案。",
+    "raw_content": "标题：美团 - LLM应用工程师面经\n公司：美团\n岗位：LLM应用工程师\n地区：北京\n面试轮次：技术面\n面试流程：开放性问题 → 逐项深入讨论 → 工程解决方案\n结果信息：暂无数据\n原文摘要：美团偏重LLM实际应用中的工程问题，以开放性问题切入，要求候选人对幻觉、长尾知识、数据新鲜度、复读机、推理成本、偏见六大核心问题有系统性认知和可落地的解决方案。\n面试题目：\n1. 列举LLM在实际应用中的主要问题，并针对每个问题给出解决方案\n2. 具体考察六大问题：幻觉、长尾知识缺失、数据新鲜度、复读机现象、推理成本、偏见",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "列举LLM在实际应用中的主要问题，并针对每个问题给出解决方案",
+          "具体考察六大问题：幻觉、长尾知识缺失、数据新鲜度、复读机现象、推理成本、偏见"
+        ]
+      }
+    ],
+    "questions": [
+      "列举LLM在实际应用中的主要问题，并针对每个问题给出解决方案",
+      "具体考察六大问题：幻觉、长尾知识缺失、数据新鲜度、复读机现象、推理成本、偏见"
+    ],
+    "skills": [
+      "LLM应用",
+      "幻觉",
+      "推理成本",
+      "偏见",
+      "美团",
+      "工程问题"
+    ]
+  },
+  {
+    "id": "manual-structured-5",
+    "title": "百度 - 大模型算法工程师面经",
+    "company": "百度",
+    "company_type": "大厂",
+    "position": "大模型算法工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide/tree/main/docs/18-big-tech-interview-questions",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "百度考察候选人对LLM特有问题的深度理解，要求从模型原理（解码策略、训练数据）和工程实践（后处理、采样参数调优）两个维度分析复读机现象。",
+    "raw_content": "标题：百度 - 大模型算法工程师面经\n公司：百度\n岗位：大模型算法工程师\n地区：北京\n面试轮次：技术面\n面试流程：算法原理 → 工程实践 → 综合讨论\n结果信息：暂无数据\n原文摘要：百度考察候选人对LLM特有问题的深度理解，要求从模型原理（解码策略、训练数据）和工程实践（后处理、采样参数调优）两个维度分析复读机现象。\n面试题目：\n1. 为什么LLM会出现复读机现象(重复生成相同内容)？如何从模型原理和工程实践两方面解决？",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "为什么LLM会出现复读机现象(重复生成相同内容)？如何从模型原理和工程实践两方面解决？"
+        ]
+      }
+    ],
+    "questions": [
+      "为什么LLM会出现复读机现象(重复生成相同内容)？如何从模型原理和工程实践两方面解决？"
+    ],
+    "skills": [
+      "大模型",
+      "复读机",
+      "解码策略",
+      "百度",
+      "算法工程师"
+    ]
+  },
+  {
+    "id": "manual-structured-6",
+    "title": "通用 - Transformer架构高频面试题汇总",
+    "company": "通用（大模型方向）",
+    "company_type": "大厂",
+    "position": "大模型算法/应用工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/wdndev/llm_interview_note",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "Transformer架构是大模型面试的基础必考项，涵盖Attention机制、位置编码、归一化方法、解码策略等核心知识点。追问时要求理解数学推导而非仅背结论。",
+    "raw_content": "标题：通用 - Transformer架构高频面试题汇总\n公司：通用（大模型方向）\n岗位：大模型算法/应用工程师\n地区：通用\n面试轮次：技术面\n面试流程：基础知识问答 → 原理追问 → 对比分析\n结果信息：暂无数据\n原文摘要：Transformer架构是大模型面试的基础必考项，涵盖Attention机制、位置编码、归一化方法、解码策略等核心知识点。追问时要求理解数学推导而非仅背结论。\n面试题目：\n1. Self-Attention机制的Q/K/V计算流程\n2. 为什么Attention要除以√d_k？\n3. MHA、MQA、GQA的区别与适用场景\n4. RoPE旋转位置编码的原理\n5. RMSNorm vs LayerNorm的区别\n6. 为什么LLM采用Decoder-only架构？\n7. KV Cache的作用与原理\n8. GQA如何平衡性能与显存？",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "Self-Attention机制的Q/K/V计算流程",
+          "为什么Attention要除以√d_k？",
+          "MHA、MQA、GQA的区别与适用场景",
+          "RoPE旋转位置编码的原理",
+          "RMSNorm vs LayerNorm的区别",
+          "为什么LLM采用Decoder-only架构？",
+          "KV Cache的作用与原理",
+          "GQA如何平衡性能与显存？"
+        ]
+      }
+    ],
+    "questions": [
+      "Self-Attention机制的Q/K/V计算流程",
+      "为什么Attention要除以√d_k？",
+      "MHA、MQA、GQA的区别与适用场景",
+      "RoPE旋转位置编码的原理",
+      "RMSNorm vs LayerNorm的区别",
+      "为什么LLM采用Decoder-only架构？",
+      "KV Cache的作用与原理",
+      "GQA如何平衡性能与显存？"
+    ],
+    "skills": [
+      "Transformer",
+      "Attention",
+      "MHA",
+      "GQA",
+      "RoPE",
+      "KV Cache",
+      "大模型基础"
+    ]
+  },
+  {
+    "id": "manual-structured-7",
+    "title": "通用 - 大模型微调与RLHF面试题汇总",
+    "company": "通用（大模型方向）",
+    "company_type": "大厂",
+    "position": "大模型算法工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/wdndev/llm_interview_note",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "微调与RLHF是大模型面试的核心高频模块。重点考察LoRA/QLoRA原理、SFT流程、RLHF三阶段（SFT→RM→PPO）、DPO替代方案。要求候选人理解每种方法的数学原理和工程权衡。",
+    "raw_content": "标题：通用 - 大模型微调与RLHF面试题汇总\n公司：通用（大模型方向）\n岗位：大模型算法工程师\n地区：通用\n面试轮次：技术面\n面试流程：微调方法对比 → RLHF流程 → 实战经验\n结果信息：暂无数据\n原文摘要：微调与RLHF是大模型面试的核心高频模块。重点考察LoRA/QLoRA原理、SFT流程、RLHF三阶段（SFT→RM→PPO）、DPO替代方案。要求候选人理解每种方法的数学原理和工程权衡。\n面试题目：\n1. LoRA的原理是什么？为什么能减少训练参数？\n2. QLoRA相比LoRA做了哪些改进？\n3. SFT（监督微调）的具体步骤\n4. RLHF的完整训练流程：SFT → Reward Model → PPO\n5. DPO相比RLHF的优势是什么？\n6. 全参数微调 vs LoRA vs QLoRA的适用场景对比\n7. PPO算法的核心思想\n8. Reward Model如何构建？",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "LoRA的原理是什么？为什么能减少训练参数？",
+          "QLoRA相比LoRA做了哪些改进？",
+          "SFT（监督微调）的具体步骤",
+          "RLHF的完整训练流程：SFT → Reward Model → PPO",
+          "DPO相比RLHF的优势是什么？",
+          "全参数微调 vs LoRA vs QLoRA的适用场景对比",
+          "PPO算法的核心思想",
+          "Reward Model如何构建？"
+        ]
+      }
+    ],
+    "questions": [
+      "LoRA的原理是什么？为什么能减少训练参数？",
+      "QLoRA相比LoRA做了哪些改进？",
+      "SFT（监督微调）的具体步骤",
+      "RLHF的完整训练流程：SFT → Reward Model → PPO",
+      "DPO相比RLHF的优势是什么？",
+      "全参数微调 vs LoRA vs QLoRA的适用场景对比",
+      "PPO算法的核心思想",
+      "Reward Model如何构建？"
+    ],
+    "skills": [
+      "LoRA",
+      "QLoRA",
+      "RLHF",
+      "DPO",
+      "PPO",
+      "SFT",
+      "微调",
+      "大模型训练"
+    ]
+  },
+  {
+    "id": "manual-structured-8",
+    "title": "通用 - RAG系统面试题汇总（含2026新范式）",
+    "company": "通用（AI应用方向）",
+    "company_type": "大厂",
+    "position": "RAG工程师/AI应用开发",
+    "position_type": "AI应用",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "RAG是2026年AI应用岗最热门的考察方向，涵盖全流程设计、向量检索优化（HNSW/IVF/混合检索）、评估体系（RAGAS）、以及2026年四大新范式（Graph-RAG、Agentic RAG、长期记忆、无检索推理）。",
+    "raw_content": "标题：通用 - RAG系统面试题汇总（含2026新范式）\n公司：通用（AI应用方向）\n岗位：RAG工程师/AI应用开发\n地区：通用\n面试轮次：技术面\n面试流程：RAG全流程 → 向量检索优化 → 评估体系 → 前沿范式\n结果信息：暂无数据\n原文摘要：RAG是2026年AI应用岗最热门的考察方向，涵盖全流程设计、向量检索优化（HNSW/IVF/混合检索）、评估体系（RAGAS）、以及2026年四大新范式（Graph-RAG、Agentic RAG、长期记忆、无检索推理）。\n面试题目：\n1. RAG的完整流程：文档切分 → Embedding → 向量检索 → Rerank → 生成\n2. GraphRAG与传统RAG的区别\n3. Agentic RAG如何实现多跳推理？\n4. 向量数据库选型：Pinecone vs Milvus vs Qdrant\n5. HNSW索引参数调优（M/ef/efConstruction）\n6. 混合检索（稀疏+稠密）的实现方式\n7. RRF(Reciprocal Rank Fusion)融合策略\n8. ColBERT Late Interaction的原理\n9. Semantic Chunking vs 固定长度切分\n10. RAGAS评估指标体系\n11. 企业知识库权限隔离的四层模型\n12. 自愈RAG三层架构设计\n13. 2026年RAG四大新范式是什么？",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "RAG的完整流程：文档切分 → Embedding → 向量检索 → Rerank → 生成",
+          "GraphRAG与传统RAG的区别",
+          "Agentic RAG如何实现多跳推理？",
+          "向量数据库选型：Pinecone vs Milvus vs Qdrant",
+          "HNSW索引参数调优（M/ef/efConstruction）",
+          "混合检索（稀疏+稠密）的实现方式",
+          "RRF(Reciprocal Rank Fusion)融合策略",
+          "ColBERT Late Interaction的原理",
+          "Semantic Chunking vs 固定长度切分",
+          "RAGAS评估指标体系",
+          "企业知识库权限隔离的四层模型",
+          "自愈RAG三层架构设计",
+          "2026年RAG四大新范式是什么？"
+        ]
+      }
+    ],
+    "questions": [
+      "RAG的完整流程：文档切分 → Embedding → 向量检索 → Rerank → 生成",
+      "GraphRAG与传统RAG的区别",
+      "Agentic RAG如何实现多跳推理？",
+      "向量数据库选型：Pinecone vs Milvus vs Qdrant",
+      "HNSW索引参数调优（M/ef/efConstruction）",
+      "混合检索（稀疏+稠密）的实现方式",
+      "RRF(Reciprocal Rank Fusion)融合策略",
+      "ColBERT Late Interaction的原理",
+      "Semantic Chunking vs 固定长度切分",
+      "RAGAS评估指标体系",
+      "企业知识库权限隔离的四层模型",
+      "自愈RAG三层架构设计",
+      "2026年RAG四大新范式是什么？"
+    ],
+    "skills": [
+      "RAG",
+      "GraphRAG",
+      "Agentic RAG",
+      "向量数据库",
+      "HNSW",
+      "RAGAS",
+      "AI应用"
+    ]
+  },
+  {
+    "id": "manual-structured-9",
+    "title": "通用 - AI Agent面试题汇总",
+    "company": "通用（Agent方向）",
+    "company_type": "大厂",
+    "position": "AI Agent工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "Agent是2026年最热门的AI工程方向，面试覆盖ReAct/Function Calling基础、MCP协议全套（传输层/安全/企业部署）、多Agent协作架构、Agent成熟度框架、以及可观测性设计。题量大且前沿性强。",
+    "raw_content": "标题：通用 - AI Agent面试题汇总\n公司：通用（Agent方向）\n岗位：AI Agent工程师\n地区：通用\n面试轮次：技术面\n面试流程：Agent基础 → 框架对比 → MCP协议 → 多Agent协作 → 可观测性\n结果信息：暂无数据\n原文摘要：Agent是2026年最热门的AI工程方向，面试覆盖ReAct/Function Calling基础、MCP协议全套（传输层/安全/企业部署）、多Agent协作架构、Agent成熟度框架、以及可观测性设计。题量大且前沿性强。\n面试题目：\n1. ReAct框架的推理-行动循环机制\n2. Function Calling的实现原理\n3. MCP协议的传输层（SSE/Stdio/Streamable HTTP）\n4. A2A协议与MCP协议的区别\n5. 多Agent协作的三种架构：Commander/P2P/Hybrid\n6. Agent成熟度L1-L5分级（Gartner预测2028年70%应用达L5）\n7. Agent的规划与反思：Plan-and-Solve vs REWOO vs Reflexion vs LATS\n8. Agent可观测性：循环检测、幻觉检测、上下文膨胀\n9. Human-in-the-Loop的设计模式\n10. MCP协议的OAuth 2.1+PKCE+DPoP安全机制\n11. Inter-tool Thinking（动态策略调整，Claude Opus 4.6核心能力）",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "ReAct框架的推理-行动循环机制",
+          "Function Calling的实现原理",
+          "MCP协议的传输层（SSE/Stdio/Streamable HTTP）",
+          "A2A协议与MCP协议的区别",
+          "多Agent协作的三种架构：Commander/P2P/Hybrid",
+          "Agent成熟度L1-L5分级（Gartner预测2028年70%应用达L5）",
+          "Agent的规划与反思：Plan-and-Solve vs REWOO vs Reflexion vs LATS",
+          "Agent可观测性：循环检测、幻觉检测、上下文膨胀",
+          "Human-in-the-Loop的设计模式",
+          "MCP协议的OAuth 2.1+PKCE+DPoP安全机制",
+          "Inter-tool Thinking（动态策略调整，Claude Opus 4.6核心能力）"
+        ]
+      }
+    ],
+    "questions": [
+      "ReAct框架的推理-行动循环机制",
+      "Function Calling的实现原理",
+      "MCP协议的传输层（SSE/Stdio/Streamable HTTP）",
+      "A2A协议与MCP协议的区别",
+      "多Agent协作的三种架构：Commander/P2P/Hybrid",
+      "Agent成熟度L1-L5分级（Gartner预测2028年70%应用达L5）",
+      "Agent的规划与反思：Plan-and-Solve vs REWOO vs Reflexion vs LATS",
+      "Agent可观测性：循环检测、幻觉检测、上下文膨胀",
+      "Human-in-the-Loop的设计模式",
+      "MCP协议的OAuth 2.1+PKCE+DPoP安全机制",
+      "Inter-tool Thinking（动态策略调整，Claude Opus 4.6核心能力）"
+    ],
+    "skills": [
+      "Agent",
+      "ReAct",
+      "MCP",
+      "A2A",
+      "Function Calling",
+      "多Agent",
+      "可观测性"
+    ]
+  },
+  {
+    "id": "manual-structured-10",
+    "title": "通用 - 推理优化与部署面试题汇总",
+    "company": "通用（工程方向）",
+    "company_type": "大厂",
+    "position": "AI推理优化工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/wdndev/llm_interview_note",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "推理优化是大模型工程岗的核心考点，重点考察KV Cache、PagedAttention/RadixAttention、Continuous Batching、量化方法、推理框架对比（vLLM/SGLang/TRT-LLM）。要求候选人有实际部署调优经验。",
+    "raw_content": "标题：通用 - 推理优化与部署面试题汇总\n公司：通用（工程方向）\n岗位：AI推理优化工程师\n地区：通用\n面试轮次：技术面\n面试流程：推理原理 → 框架对比 → 量化方法 → 性能调优\n结果信息：暂无数据\n原文摘要：推理优化是大模型工程岗的核心考点，重点考察KV Cache、PagedAttention/RadixAttention、Continuous Batching、量化方法、推理框架对比（vLLM/SGLang/TRT-LLM）。要求候选人有实际部署调优经验。\n面试题目：\n1. KV Cache的作用与实现原理\n2. PagedAttention的原理（vLLM核心）\n3. RadixAttention的原理（SGLang核心）\n4. Continuous Batching如何提升吞吐？\n5. 模型量化方法：INT8/INT4/AWQ/GPTQ\n6. 投机采样(Speculative Decoding)的原理\n7. vLLM vs SGLang vs TensorRT-LLM对比\n8. Prefix Caching的作用\n9. GQA(Grouped-Query Attention)如何优化推理？\n10. 流式输出(Streaming)的实现方式",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "KV Cache的作用与实现原理",
+          "PagedAttention的原理（vLLM核心）",
+          "RadixAttention的原理（SGLang核心）",
+          "Continuous Batching如何提升吞吐？",
+          "模型量化方法：INT8/INT4/AWQ/GPTQ",
+          "投机采样(Speculative Decoding)的原理",
+          "vLLM vs SGLang vs TensorRT-LLM对比",
+          "Prefix Caching的作用",
+          "GQA(Grouped-Query Attention)如何优化推理？",
+          "流式输出(Streaming)的实现方式"
+        ]
+      }
+    ],
+    "questions": [
+      "KV Cache的作用与实现原理",
+      "PagedAttention的原理（vLLM核心）",
+      "RadixAttention的原理（SGLang核心）",
+      "Continuous Batching如何提升吞吐？",
+      "模型量化方法：INT8/INT4/AWQ/GPTQ",
+      "投机采样(Speculative Decoding)的原理",
+      "vLLM vs SGLang vs TensorRT-LLM对比",
+      "Prefix Caching的作用",
+      "GQA(Grouped-Query Attention)如何优化推理？",
+      "流式输出(Streaming)的实现方式"
+    ],
+    "skills": [
+      "推理优化",
+      "KV Cache",
+      "vLLM",
+      "SGLang",
+      "量化",
+      "PagedAttention",
+      "工程部署"
+    ]
+  },
+  {
+    "id": "manual-structured-11",
+    "title": "通用 - 推荐算法工程师面试题汇总",
+    "company": "通用（大厂算法）",
+    "company_type": "大厂",
+    "position": "推荐算法工程师",
+    "position_type": "算法",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/amitshekhariitbhu/machine-learning-interview-questions",
+    "publish_time": "2026-04-25",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "推荐算法岗重点考察召回/排序/重排全流程、经典模型原理（DeepFM/DIN/双塔）、冷启动、A/B测试、以及ML系统设计能力（YouTube推荐、广告预测等）。",
+    "raw_content": "标题：通用 - 推荐算法工程师面试题汇总\n公司：通用（大厂算法）\n岗位：推荐算法工程师\n地区：通用\n面试轮次：技术面\n面试流程：算法基础 → 推荐系统设计 → 项目深挖 → 系统设计题\n结果信息：暂无数据\n原文摘要：推荐算法岗重点考察召回/排序/重排全流程、经典模型原理（DeepFM/DIN/双塔）、冷启动、A/B测试、以及ML系统设计能力（YouTube推荐、广告预测等）。\n面试题目：\n1. 推荐系统的召回/排序/重排三阶段架构\n2. 双塔模型的原理与训练方式\n3. DeepFM的特征交叉原理\n4. 冷启动问题的解决方案\n5. A/B测试设计与指标选择\n6. CTR预估模型演进：LR → GBDT → DeepFM → DIN → Transformer\n7. ItemCF vs UserCF的区别\n8. 在线学习(Online Learning)的实现\n9. 特征工程：交叉特征、Embedding特征\n10. 评估指标：AUC、NDCG、HR@K",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "推荐系统的召回/排序/重排三阶段架构",
+          "双塔模型的原理与训练方式",
+          "DeepFM的特征交叉原理",
+          "冷启动问题的解决方案",
+          "A/B测试设计与指标选择",
+          "CTR预估模型演进：LR → GBDT → DeepFM → DIN → Transformer",
+          "ItemCF vs UserCF的区别",
+          "在线学习(Online Learning)的实现",
+          "特征工程：交叉特征、Embedding特征",
+          "评估指标：AUC、NDCG、HR@K"
+        ]
+      }
+    ],
+    "questions": [
+      "推荐系统的召回/排序/重排三阶段架构",
+      "双塔模型的原理与训练方式",
+      "DeepFM的特征交叉原理",
+      "冷启动问题的解决方案",
+      "A/B测试设计与指标选择",
+      "CTR预估模型演进：LR → GBDT → DeepFM → DIN → Transformer",
+      "ItemCF vs UserCF的区别",
+      "在线学习(Online Learning)的实现",
+      "特征工程：交叉特征、Embedding特征",
+      "评估指标：AUC、NDCG、HR@K"
+    ],
+    "skills": [
+      "推荐算法",
+      "DeepFM",
+      "双塔模型",
+      "CTR",
+      "召回排序",
+      "A/B测试",
+      "系统设计"
+    ]
+  },
+  {
+    "id": "manual-structured-12",
+    "title": "通用 - ML系统设计面试题汇总（13题）",
+    "company": "通用（大厂算法）",
+    "company_type": "大厂",
+    "position": "算法工程师/ML工程师",
+    "position_type": "算法",
+    "type": "校招",
+    "interview_rounds": "系统设计面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/amitshekhariitbhu/machine-learning-interview-questions",
+    "publish_time": "2026-04-25",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "ML系统设计是算法岗面试的高阶考察，要求候选人能端到端设计完整的ML系统，从需求分析到模型选择、特征工程、系统架构、评估优化全链路覆盖。",
+    "raw_content": "标题：通用 - ML系统设计面试题汇总（13题）\n公司：通用（大厂算法）\n岗位：算法工程师/ML工程师\n地区：通用\n面试轮次：系统设计面\n面试流程：需求澄清 → 方案设计 → 模型选择 → 特征工程 → 系统架构 → 评估优化\n结果信息：暂无数据\n原文摘要：ML系统设计是算法岗面试的高阶考察，要求候选人能端到端设计完整的ML系统，从需求分析到模型选择、特征工程、系统架构、评估优化全链路覆盖。\n面试题目：\n1. 设计YouTube视频推荐系统\n2. 设计YouTube视频搜索系统\n3. 设计个性化内容Feed流\n4. 设计有害内容检测系统\n5. 设计Airbnb相似房源推荐\n6. 设计广告点击预测系统\n7. 设计配送时间预估系统\n8. 设计图片搜索系统\n9. 设计好友推荐系统\n10. 设计电商产品推荐系统\n11. 设计多模态搜索系统\n12. 设计欺诈交易检测系统\n13. 设计客户流失预测模型",
+    "structured_questions": [
+      {
+        "round": "系统设计面",
+        "questions": [
+          "设计YouTube视频推荐系统",
+          "设计YouTube视频搜索系统",
+          "设计个性化内容Feed流",
+          "设计有害内容检测系统",
+          "设计Airbnb相似房源推荐",
+          "设计广告点击预测系统",
+          "设计配送时间预估系统",
+          "设计图片搜索系统",
+          "设计好友推荐系统",
+          "设计电商产品推荐系统",
+          "设计多模态搜索系统",
+          "设计欺诈交易检测系统",
+          "设计客户流失预测模型"
+        ]
+      }
+    ],
+    "questions": [
+      "设计YouTube视频推荐系统",
+      "设计YouTube视频搜索系统",
+      "设计个性化内容Feed流",
+      "设计有害内容检测系统",
+      "设计Airbnb相似房源推荐",
+      "设计广告点击预测系统",
+      "设计配送时间预估系统",
+      "设计图片搜索系统",
+      "设计好友推荐系统",
+      "设计电商产品推荐系统",
+      "设计多模态搜索系统",
+      "设计欺诈交易检测系统",
+      "设计客户流失预测模型"
+    ],
+    "skills": [
+      "系统设计",
+      "推荐系统",
+      "搜索系统",
+      "CTR",
+      "ML系统",
+      "算法工程师"
+    ]
+  },
+  {
+    "id": "manual-structured-13",
+    "title": "通用 - 深度学习基础面试题汇总",
+    "company": "通用",
+    "company_type": "大厂",
+    "position": "算法工程师/ML工程师",
+    "position_type": "算法",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/amitshekhariitbhu/machine-learning-interview-questions",
+    "publish_time": "2026-04-25",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "深度学习基础是算法岗的必考模块，涵盖神经网络基础、优化方法、经典架构（CNN/RNN/Transformer）、生成模型（GAN/VAE/Diffusion）等核心知识点。",
+    "raw_content": "标题：通用 - 深度学习基础面试题汇总\n公司：通用\n岗位：算法工程师/ML工程师\n地区：通用\n面试轮次：技术面\n面试流程：基础概念 → 原理追问 → 对比分析 → 实际应用\n结果信息：暂无数据\n原文摘要：深度学习基础是算法岗的必考模块，涵盖神经网络基础、优化方法、经典架构（CNN/RNN/Transformer）、生成模型（GAN/VAE/Diffusion）等核心知识点。\n面试题目：\n1. 前向传播与反向传播的计算流程\n2. 梯度消失与梯度爆炸的原因和解决方案\n3. BatchNorm的原理与作用\n4. Dropout的原理，训练和推理时的区别\n5. CNN vs RNN vs Transformer的适用场景对比\n6. LSTM的三个门及其作用\n7. Attention机制为什么比RNN更适合长序列？\n8. Transfer Learning的原理与应用场景\n9. GAN的架构：Generator vs Discriminator\n10. VAE vs 传统Autoencoder的区别\n11. Diffusion Model为什么比自回归模型效果好？",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "前向传播与反向传播的计算流程",
+          "梯度消失与梯度爆炸的原因和解决方案",
+          "BatchNorm的原理与作用",
+          "Dropout的原理，训练和推理时的区别",
+          "CNN vs RNN vs Transformer的适用场景对比",
+          "LSTM的三个门及其作用",
+          "Attention机制为什么比RNN更适合长序列？",
+          "Transfer Learning的原理与应用场景",
+          "GAN的架构：Generator vs Discriminator",
+          "VAE vs 传统Autoencoder的区别",
+          "Diffusion Model为什么比自回归模型效果好？"
+        ]
+      }
+    ],
+    "questions": [
+      "前向传播与反向传播的计算流程",
+      "梯度消失与梯度爆炸的原因和解决方案",
+      "BatchNorm的原理与作用",
+      "Dropout的原理，训练和推理时的区别",
+      "CNN vs RNN vs Transformer的适用场景对比",
+      "LSTM的三个门及其作用",
+      "Attention机制为什么比RNN更适合长序列？",
+      "Transfer Learning的原理与应用场景",
+      "GAN的架构：Generator vs Discriminator",
+      "VAE vs 传统Autoencoder的区别",
+      "Diffusion Model为什么比自回归模型效果好？"
+    ],
+    "skills": [
+      "深度学习",
+      "CNN",
+      "RNN",
+      "Transformer",
+      "GAN",
+      "VAE",
+      "Diffusion",
+      "算法基础"
+    ]
+  },
+  {
+    "id": "manual-structured-14",
+    "title": "通用 - AI产品经理面试题汇总",
+    "company": "通用（大厂/中厂）",
+    "company_type": "大厂",
+    "position": "产品经理/AI产品经理",
+    "position_type": "AI应用",
+    "type": "校招",
+    "interview_rounds": "产品面/综合面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/Ya97779/Product-Manager-Interview-Guide",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "产品经理面试侧重产品思维、需求管理、数据分析、跨角色沟通四大维度。AI产品经理额外考察云计算认知、AI技术理解、数据产品设计能力。RICE评估、KANO模型、AARRR漏斗是高频工具。",
+    "raw_content": "标题：通用 - AI产品经理面试题汇总\n公司：通用（大厂/中厂）\n岗位：产品经理/AI产品经理\n地区：通用\n面试轮次：产品面/综合面\n面试流程：自我介绍 → 产品设计题 → 需求管理 → 数据分析 → 行业认知 → 反问\n结果信息：暂无数据\n原文摘要：产品经理面试侧重产品思维、需求管理、数据分析、跨角色沟通四大维度。AI产品经理额外考察云计算认知、AI技术理解、数据产品设计能力。RICE评估、KANO模型、AARRR漏斗是高频工具。\n面试题目：\n1. 为什么选择产品经理岗位？\n2. ToB和ToC产品的设计差异？\n3. push多人协助但对方回复不及时，如何处理？\n4. 客户需求和内部团队目标冲突如何决策？\n5. 客户需求非大众需求但影响排期，如何权衡优先级？\n6. 设计一个数据监控体系\n7. 与研发、产品经理、用户沟通有何不同？\n8. 谈谈你对云计算的了解\n9. 为什么需要云计算而不是自建线下数据库？\n10. 设计BI数据产品（看板、自助分析、告警）",
+    "structured_questions": [
+      {
+        "round": "产品面/综合面",
+        "questions": [
+          "为什么选择产品经理岗位？",
+          "ToB和ToC产品的设计差异？",
+          "push多人协助但对方回复不及时，如何处理？",
+          "客户需求和内部团队目标冲突如何决策？",
+          "客户需求非大众需求但影响排期，如何权衡优先级？",
+          "设计一个数据监控体系",
+          "与研发、产品经理、用户沟通有何不同？",
+          "谈谈你对云计算的了解",
+          "为什么需要云计算而不是自建线下数据库？",
+          "设计BI数据产品（看板、自助分析、告警）"
+        ]
+      }
+    ],
+    "questions": [
+      "为什么选择产品经理岗位？",
+      "ToB和ToC产品的设计差异？",
+      "push多人协助但对方回复不及时，如何处理？",
+      "客户需求和内部团队目标冲突如何决策？",
+      "客户需求非大众需求但影响排期，如何权衡优先级？",
+      "设计一个数据监控体系",
+      "与研发、产品经理、用户沟通有何不同？",
+      "谈谈你对云计算的了解",
+      "为什么需要云计算而不是自建线下数据库？",
+      "设计BI数据产品（看板、自助分析、告警）"
+    ],
+    "skills": [
+      "产品经理",
+      "AI产品经理",
+      "ToB",
+      "ToC",
+      "需求管理",
+      "数据分析",
+      "云计算"
+    ]
+  },
+  {
+    "id": "manual-structured-15",
+    "title": "腾讯云 - 技术产品经理面经",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "技术产品经理（云计算方向）",
+    "position_type": "AI应用",
+    "type": "校招",
+    "interview_rounds": "技术面+产品面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/Ya97779/Product-Manager-Interview-Guide",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "腾讯云技术产品经理岗要求候选人既懂云计算技术（IaaS/PaaS/SaaS、虚拟化、容器化），又能设计数据产品（BI看板、自助分析、告警）。核心考察技术理解力与产品设计能力的结合。",
+    "raw_content": "标题：腾讯云 - 技术产品经理面经\n公司：腾讯\n岗位：技术产品经理（云计算方向）\n地区：深圳\n面试轮次：技术面+产品面\n面试流程：云计算基础 → 技术选型讨论 → 数据产品设计\n结果信息：暂无数据\n原文摘要：腾讯云技术产品经理岗要求候选人既懂云计算技术（IaaS/PaaS/SaaS、虚拟化、容器化），又能设计数据产品（BI看板、自助分析、告警）。核心考察技术理解力与产品设计能力的结合。\n面试题目：\n1. 谈谈你对云计算的了解（IaaS/PaaS/SaaS/MaaS）\n2. 为什么需要云计算而不是自建线下数据库？（聚焦核心、降低试错、弹性扩展、赋能AI）\n3. 设计BI数据产品：看板模块 + 自助分析模块 + 异常告警模块",
+    "structured_questions": [
+      {
+        "round": "技术面+产品面",
+        "questions": [
+          "谈谈你对云计算的了解（IaaS/PaaS/SaaS/MaaS）",
+          "为什么需要云计算而不是自建线下数据库？（聚焦核心、降低试错、弹性扩展、赋能AI）",
+          "设计BI数据产品：看板模块 + 自助分析模块 + 异常告警模块"
+        ]
+      }
+    ],
+    "questions": [
+      "谈谈你对云计算的了解（IaaS/PaaS/SaaS/MaaS）",
+      "为什么需要云计算而不是自建线下数据库？（聚焦核心、降低试错、弹性扩展、赋能AI）",
+      "设计BI数据产品：看板模块 + 自助分析模块 + 异常告警模块"
+    ],
+    "skills": [
+      "腾讯",
+      "技术产品经理",
+      "云计算",
+      "BI",
+      "数据产品",
+      "IaaS",
+      "PaaS"
+    ]
+  },
+  {
+    "id": "manual-structured-16",
+    "title": "通用 - NLP算法工程师面试题汇总",
+    "company": "通用",
+    "company_type": "大厂",
+    "position": "NLP算法工程师",
+    "position_type": "算法",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/amitshekhariitbhu/machine-learning-interview-questions",
+    "publish_time": "2026-04-25",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "NLP基础面试题涵盖经典模型（BERT/GPT/Word2Vec）、文本处理方法（分词/摘要/分类）、评估指标（Perplexity）等。虽然大模型时代重心转移，但这些仍是算法岗的基础考察点。",
+    "raw_content": "标题：通用 - NLP算法工程师面试题汇总\n公司：通用\n岗位：NLP算法工程师\n地区：通用\n面试轮次：技术面\n面试流程：NLP基础 → 模型原理 → 实际应用\n结果信息：暂无数据\n原文摘要：NLP基础面试题涵盖经典模型（BERT/GPT/Word2Vec）、文本处理方法（分词/摘要/分类）、评估指标（Perplexity）等。虽然大模型时代重心转移，但这些仍是算法岗的基础考察点。\n面试题目：\n1. BERT vs GPT的区别（Encoder vs Decoder）\n2. Word2Vec的两种训练方式：CBOW vs Skip-gram\n3. TF-IDF vs Word Embeddings的区别\n4. 文本摘要的常用方法\n5. Perplexity在NLP中的作用\n6. Stemming vs Lemmatization的区别\n7. Seq2Seq模型的Encoder-Decoder架构\n8. N-gram模型 vs 深度学习模型的trade-off\n9. t-SNE在NLP中的应用\n10. BPE(Byte Pair Encoding)分词算法原理",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "BERT vs GPT的区别（Encoder vs Decoder）",
+          "Word2Vec的两种训练方式：CBOW vs Skip-gram",
+          "TF-IDF vs Word Embeddings的区别",
+          "文本摘要的常用方法",
+          "Perplexity在NLP中的作用",
+          "Stemming vs Lemmatization的区别",
+          "Seq2Seq模型的Encoder-Decoder架构",
+          "N-gram模型 vs 深度学习模型的trade-off",
+          "t-SNE在NLP中的应用",
+          "BPE(Byte Pair Encoding)分词算法原理"
+        ]
+      }
+    ],
+    "questions": [
+      "BERT vs GPT的区别（Encoder vs Decoder）",
+      "Word2Vec的两种训练方式：CBOW vs Skip-gram",
+      "TF-IDF vs Word Embeddings的区别",
+      "文本摘要的常用方法",
+      "Perplexity在NLP中的作用",
+      "Stemming vs Lemmatization的区别",
+      "Seq2Seq模型的Encoder-Decoder架构",
+      "N-gram模型 vs 深度学习模型的trade-off",
+      "t-SNE在NLP中的应用",
+      "BPE(Byte Pair Encoding)分词算法原理"
+    ],
+    "skills": [
+      "NLP",
+      "BERT",
+      "GPT",
+      "Word2Vec",
+      "文本分类",
+      "算法工程师"
+    ]
+  },
+  {
+    "id": "manual-structured-17",
+    "title": "通用 - LLM手写代码面试题汇总",
+    "company": "通用（大厂算法）",
+    "company_type": "大厂",
+    "position": "大模型算法/搜广推算法",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "编程面/手撕代码",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/bbruceyuan/AI-Interview-Code",
+    "publish_time": "2024-12-29",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "LLM方向的手写代码面试题不同于LeetCode，更侧重模型核心组件的实现能力：Self-Attention、AUC计算、Loss函数、采样策略等。要求候选人不仅理解原理，还能写出可运行的代码。",
+    "raw_content": "标题：通用 - LLM手写代码面试题汇总\n公司：通用（大厂算法）\n岗位：大模型算法/搜广推算法\n地区：通用\n面试轮次：编程面/手撕代码\n面试流程：在线编程 → 代码讲解 → 复杂度分析\n结果信息：暂无数据\n原文摘要：LLM方向的手写代码面试题不同于LeetCode，更侧重模型核心组件的实现能力：Self-Attention、AUC计算、Loss函数、采样策略等。要求候选人不仅理解原理，还能写出可运行的代码。\n面试题目：\n1. 手写Self-Attention实现\n2. 手写Multi-Head Attention实现\n3. 手写AUC计算\n4. 手写Cross-Entropy Loss\n5. 手写Softmax函数\n6. 手写BatchNorm实现\n7. 手写LoRA层实现\n8. 手写Top-k采样\n9. 手写Temperature采样\n10. 手写Beam Search解码",
+    "structured_questions": [
+      {
+        "round": "编程面/手撕代码",
+        "questions": [
+          "手写Self-Attention实现",
+          "手写Multi-Head Attention实现",
+          "手写AUC计算",
+          "手写Cross-Entropy Loss",
+          "手写Softmax函数",
+          "手写BatchNorm实现",
+          "手写LoRA层实现",
+          "手写Top-k采样",
+          "手写Temperature采样",
+          "手写Beam Search解码"
+        ]
+      }
+    ],
+    "questions": [
+      "手写Self-Attention实现",
+      "手写Multi-Head Attention实现",
+      "手写AUC计算",
+      "手写Cross-Entropy Loss",
+      "手写Softmax函数",
+      "手写BatchNorm实现",
+      "手写LoRA层实现",
+      "手写Top-k采样",
+      "手写Temperature采样",
+      "手写Beam Search解码"
+    ],
+    "skills": [
+      "手写代码",
+      "Self-Attention",
+      "AUC",
+      "LoRA",
+      "采样策略",
+      "编程面试"
+    ]
+  },
+  {
+    "id": "manual-structured-18",
+    "title": "通用 - 概率统计与数学面试题汇总",
+    "company": "通用",
+    "company_type": "大厂",
+    "position": "算法工程师/数据科学家",
+    "position_type": "算法",
+    "type": "校招",
+    "interview_rounds": "技术面",
+    "source_platform": "手动导入",
+    "source_url": "https://github.com/amitshekhariitbhu/machine-learning-interview-questions",
+    "publish_time": "2026-04-25",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "概率统计是算法岗的基础考察模块，涵盖常见概率分布、假设检验、贝叶斯推断、交叉验证等。虽然不是最难的部分，但基础不扎实会直接影响其他模块的发挥。",
+    "raw_content": "标题：通用 - 概率统计与数学面试题汇总\n公司：通用\n岗位：算法工程师/数据科学家\n地区：通用\n面试轮次：技术面\n面试流程：概率基础 → 统计推断 → 实际应用\n结果信息：暂无数据\n原文摘要：概率统计是算法岗的基础考察模块，涵盖常见概率分布、假设检验、贝叶斯推断、交叉验证等。虽然不是最难的部分，但基础不扎实会直接影响其他模块的发挥。\n面试题目：\n1. Bias-Variance Tradeoff\n2. 常见概率分布：正态、二项、泊松、均匀、指数\n3. 相关系数 vs 协方差\n4. Type I vs Type II 错误\n5. p值与假设检验\n6. 置信区间的含义\n7. 贝叶斯定理\n8. MLE vs MAP\n9. 中心极限定理\n10. 交叉验证的作用",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "Bias-Variance Tradeoff",
+          "常见概率分布：正态、二项、泊松、均匀、指数",
+          "相关系数 vs 协方差",
+          "Type I vs Type II 错误",
+          "p值与假设检验",
+          "置信区间的含义",
+          "贝叶斯定理",
+          "MLE vs MAP",
+          "中心极限定理",
+          "交叉验证的作用"
+        ]
+      }
+    ],
+    "questions": [
+      "Bias-Variance Tradeoff",
+      "常见概率分布：正态、二项、泊松、均匀、指数",
+      "相关系数 vs 协方差",
+      "Type I vs Type II 错误",
+      "p值与假设检验",
+      "置信区间的含义",
+      "贝叶斯定理",
+      "MLE vs MAP",
+      "中心极限定理",
+      "交叉验证的作用"
+    ],
+    "skills": [
+      "概率统计",
+      "假设检验",
+      "贝叶斯",
+      "交叉验证",
+      "算法基础"
+    ]
+  }
+]

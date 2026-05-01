@@ -1,0 +1,1653 @@
+{
+  "meta": {
+    "title": "AI Interview Guide 完整面试题库",
+    "source": "guocong-bincai/ai-interview-guide",
+    "source_url": "https://github.com/guocong-bincai/ai-interview-guide",
+    "stars": 64,
+    "total_questions": "373+",
+    "last_updated": "2026-04-30",
+    "collect_date": "2026-05-01",
+    "total_modules": 24,
+    "license": "MIT"
+  },
+  "learning_paths": {
+    "1_week_sprint": {
+      "description": "20核心题，适合紧急面试准备",
+      "modules": ["01-basic-concepts", "02-prompt-engineering", "03-rag-system", "05-ai-agent-basics"],
+      "estimated_questions": 20
+    },
+    "2_weeks_prep": {
+      "description": "50核心题，覆盖主要方向",
+      "modules": ["01-basic-concepts", "02-prompt-engineering", "03-rag-system", "05-ai-agent-basics", "07-model-training", "08-inference-optimization", "06-vector-index-optimization", "18-big-tech-interview-questions"],
+      "estimated_questions": 50
+    },
+    "1_month_full": {
+      "description": "全部373+题，按Level 1→5递进",
+      "modules": "all",
+      "estimated_questions": "373+"
+    }
+  },
+  "levels": [
+    {
+      "level": 1,
+      "name": "基础必备",
+      "experience": "0-1年",
+      "modules": [
+        {
+          "module_id": "01-basic-concepts",
+          "module_name": "LLM 基础概念",
+          "question_count": 7,
+          "questions": [
+            {
+              "id": "01-01",
+              "question": "LLM 的 Token 是什么？中文和英文有什么区别？",
+              "tags": ["LLM基础", "Token", "分词"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "01-02",
+              "question": "什么是涌现能力(Emergent Abilities)?",
+              "tags": ["LLM基础", "涌现能力"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "01-03",
+              "question": "什么是灾难性遗忘(Catastrophic Forgetting)?",
+              "tags": ["LLM基础", "灾难性遗忘", "微调"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "01-04",
+              "question": "LLM的幻觉(Hallucination)与偏见(Bias)",
+              "tags": ["LLM基础", "幻觉", "偏见", "安全"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "01-05",
+              "question": "如何评估LLM的输出质量?",
+              "tags": ["LLM基础", "评估", "质量"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "01-06",
+              "question": "Tokenization分词算法: BPE vs SentencePiece",
+              "tags": ["LLM基础", "分词", "BPE", "SentencePiece"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "01-07",
+              "question": "长文本处理: 超出Context Window怎么办?",
+              "tags": ["LLM基础", "长文本", "Context Window"],
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "module_id": "02-prompt-engineering",
+          "module_name": "Prompt 工程",
+          "question_count": 12,
+          "questions": [
+            {
+              "id": "02-01",
+              "question": "Temperature、Top-P、Top-K 是什么？怎么调？",
+              "tags": ["Prompt", "Temperature", "Top-P", "Top-K"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "02-02",
+              "question": "什么是 Chain of Thought（CoT）？",
+              "tags": ["Prompt", "CoT", "思维链"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "02-03",
+              "question": "Few-shot Learning 是什么？",
+              "tags": ["Prompt", "Few-shot", "少样本"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "02-04",
+              "question": "什么是Self-Consistency? 如何提升推理准确率?",
+              "tags": ["Prompt", "Self-Consistency", "推理"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "02-05",
+              "question": "什么是Tree of Thoughts(ToT)? 与CoT的区别?",
+              "tags": ["Prompt", "ToT", "Tree of Thoughts"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "02-06",
+              "question": "什么是Auto-CoT? 如何减少人工示例?",
+              "tags": ["Prompt", "Auto-CoT", "自动化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "02-07",
+              "question": "如何防止Prompt Leakage(提示词泄露)?",
+              "tags": ["Prompt", "安全", "Prompt Leakage"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "02-08",
+              "question": "如何让LLM稳定输出结构化JSON？JSON Mode vs Structured Outputs？",
+              "tags": ["Prompt", "JSON", "结构化输出"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "02-09",
+              "question": "什么是Context Engineering？如何处理Long Context中的'Lost in the Middle'问题？",
+              "tags": ["Prompt", "Context Engineering", "长上下文"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "02-10",
+              "question": "高频追问：你有调过模型参数temperature吗？实际怎么调的？",
+              "tags": ["Prompt", "Temperature", "实战"],
+              "difficulty": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "name": "应用开发",
+      "experience": "1-2年",
+      "modules": [
+        {
+          "module_id": "03-rag-system",
+          "module_name": "RAG 系统",
+          "question_count": 17,
+          "questions": [
+            {
+              "id": "03-01",
+              "question": "什么是 RAG？为什么需要 RAG？",
+              "tags": ["RAG", "基础概念"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "03-02",
+              "question": "RAG 的完整流程是什么？",
+              "tags": ["RAG", "流程", "架构"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "03-03",
+              "question": "为什么 RAG 要用向量数据库？其他数据库不行吗？",
+              "tags": ["RAG", "向量数据库", "选型"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "03-04",
+              "question": "Embedding 是什么？1536 维什么意思？",
+              "tags": ["RAG", "Embedding", "向量"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "03-05",
+              "question": "设计一个企业级知识库问答系统，你会怎么架构？",
+              "tags": ["RAG", "系统设计", "企业级"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "03-06",
+              "question": "如何选择 Chunk 大小？有什么影响？",
+              "tags": ["RAG", "Chunk", "分块策略"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "03-07",
+              "question": "如何解决检索结果不相关（Recall 质量差）？",
+              "tags": ["RAG", "检索优化", "Recall"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "03-08",
+              "question": "如何降低 RAG 系统的成本？",
+              "tags": ["RAG", "成本优化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "03-09",
+              "question": "RAG 系统的语义缓存（Semantic Cache）如何实现？",
+              "tags": ["RAG", "语义缓存", "Semantic Cache"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "03-10",
+              "question": "什么是Query改写? 如何提升检索效果?",
+              "tags": ["RAG", "Query改写", "检索优化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "03-11",
+              "question": "什么是上下文压缩? 如何减少无效Token?",
+              "tags": ["RAG", "上下文压缩", "Token优化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "03-12",
+              "question": "Embedding模型如何选择?",
+              "tags": ["RAG", "Embedding", "模型选型"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "03-13",
+              "question": "GraphRAG是什么？与普通向量RAG的核心区别？何时选择？",
+              "tags": ["RAG", "GraphRAG", "知识图谱"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "03-14",
+              "question": "Agentic RAG是什么？如何实现多跳推理？",
+              "tags": ["RAG", "Agentic RAG", "多跳推理"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "03-15",
+              "question": "RAG 效果不好如何排查和提升？",
+              "tags": ["RAG", "排查", "优化"],
+              "difficulty": "hard",
+              "note": "高频追问"
+            },
+            {
+              "id": "03-16",
+              "question": "RAG 出现幻觉怎么办？",
+              "tags": ["RAG", "幻觉", "安全"],
+              "difficulty": "hard",
+              "note": "高频追问"
+            },
+            {
+              "id": "03-17",
+              "question": "案例：处理复杂 PDF 表格",
+              "tags": ["RAG", "PDF解析", "实战案例"],
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "module_id": "04-transformer-architecture",
+          "module_name": "Transformer 架构",
+          "question_count": 9,
+          "questions": [
+            {
+              "id": "04-t-01",
+              "question": "Self-Attention机制的Q/K/V计算流程",
+              "tags": ["Transformer", "Self-Attention", "QKV"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-t-02",
+              "question": "为什么Attention要除以√d_k？",
+              "tags": ["Transformer", "Attention", "缩放"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-t-03",
+              "question": "MHA、MQA、GQA的区别与适用场景",
+              "tags": ["Transformer", "MHA", "MQA", "GQA"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "04-t-04",
+              "question": "RoPE旋转位置编码的原理",
+              "tags": ["Transformer", "RoPE", "位置编码"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "04-t-05",
+              "question": "RMSNorm vs LayerNorm的区别",
+              "tags": ["Transformer", "RMSNorm", "LayerNorm"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-t-06",
+              "question": "为什么LLM采用Decoder-only架构？",
+              "tags": ["Transformer", "Decoder-only", "架构选择"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "04-t-07",
+              "question": "BERT vs GPT的区别（Encoder vs Decoder）",
+              "tags": ["Transformer", "BERT", "GPT"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-t-08",
+              "question": "Feed-Forward Networks在Transformer中的作用",
+              "tags": ["Transformer", "FFN"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-t-09",
+              "question": "Transformer中Skip Connections的作用",
+              "tags": ["Transformer", "Skip Connections", "残差连接"],
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "module_id": "05-ai-agent-basics",
+          "module_name": "AI Agent 基础",
+          "question_count": 21,
+          "questions": [
+            {
+              "id": "05-01",
+              "question": "什么是 AI Agent？核心组件是什么？",
+              "tags": ["Agent", "基础概念"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "05-02",
+              "question": "ReAct 模式是什么？完整流程是什么？",
+              "tags": ["Agent", "ReAct", "推理-行动"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-03",
+              "question": "Function Calling 的原理是什么？",
+              "tags": ["Agent", "Function Calling", "工具调用"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-04",
+              "question": "如何防止 Agent 进入死循环？",
+              "tags": ["Agent", "死循环", "安全"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-05",
+              "question": "Plan-and-Execute 和 ReAct 有什么区别？",
+              "tags": ["Agent", "Plan-and-Execute", "ReAct"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-06",
+              "question": "多 Agent 协作怎么设计？",
+              "tags": ["Agent", "多Agent", "协作"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-07",
+              "question": "你设计过哪些类型的 Agent？",
+              "tags": ["Agent", "实战", "项目经验"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-08",
+              "question": "Agent 的 Memory 怎么设计？",
+              "tags": ["Agent", "Memory", "记忆系统"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-09",
+              "question": "什么是LangGraph？如何构建复杂Agent工作流？",
+              "tags": ["Agent", "LangGraph", "工作流"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-10",
+              "question": "工具调用的完整流程是什么？如何处理失败？",
+              "tags": ["Agent", "工具调用", "错误处理"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-11",
+              "question": "工具调用失败怎么处理？重试策略？",
+              "tags": ["Agent", "重试", "容错"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-12",
+              "question": "Agent记忆系统如何设计？短期vs长期记忆？",
+              "tags": ["Agent", "记忆", "短期记忆", "长期记忆"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-13",
+              "question": "Agent如何做规划（Planning）？任务分解策略？",
+              "tags": ["Agent", "规划", "任务分解"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-14",
+              "question": "Human-in-the-Loop的设计模式",
+              "tags": ["Agent", "Human-in-the-Loop", "人机协作"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-15",
+              "question": "AAR(Alignment As Reward)自动对齐框架",
+              "tags": ["Agent", "AAR", "对齐"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-16",
+              "question": "Trustworthy Agent框架",
+              "tags": ["Agent", "可信Agent", "安全"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-17",
+              "question": "Inter-tool Thinking（动态策略调整）",
+              "tags": ["Agent", "Inter-tool Thinking", "动态策略"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-18",
+              "question": "BFCL评估基准是什么？",
+              "tags": ["Agent", "评估", "BFCL"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "05-19",
+              "question": "Agent的AAR自动对齐机制",
+              "tags": ["Agent", "AAR", "自动对齐"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-20",
+              "question": "ReAct的三大缺陷是什么？如何改进？",
+              "tags": ["Agent", "ReAct", "缺陷", "改进"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "05-21",
+              "question": "Voyager Agent的架构设计",
+              "tags": ["Agent", "Voyager", "架构"],
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "module_id": "04-project-experience",
+          "module_name": "项目实战经验",
+          "question_count": 5,
+          "questions": [
+            {
+              "id": "04-p-01",
+              "question": "描述你的RAG项目：架构、技术选型、优化手段",
+              "tags": ["项目经验", "RAG", "实战"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-p-02",
+              "question": "描述你的Agent项目：场景、设计、挑战",
+              "tags": ["项目经验", "Agent", "实战"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-p-03",
+              "question": "AI项目成本优化经验",
+              "tags": ["项目经验", "成本优化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-p-04",
+              "question": "AI项目冷启动策略",
+              "tags": ["项目经验", "冷启动"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "04-p-05",
+              "question": "用STAR法则描述一个AI项目",
+              "tags": ["项目经验", "STAR法则"],
+              "difficulty": "easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "name": "工程优化",
+      "experience": "2-3年",
+      "modules": [
+        {
+          "module_id": "06-vector-index-optimization",
+          "module_name": "向量索引优化",
+          "question_count": 11,
+          "questions": [
+            {
+              "id": "06-01",
+              "question": "HNSW索引的原理是什么？",
+              "tags": ["向量索引", "HNSW"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "06-02",
+              "question": "IVF索引的原理与适用场景",
+              "tags": ["向量索引", "IVF"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "06-03",
+              "question": "混合检索（稀疏+稠密）的实现方式",
+              "tags": ["向量索引", "混合检索", "稀疏", "稠密"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "06-04",
+              "question": "RRF(Reciprocal Rank Fusion)融合策略",
+              "tags": ["向量索引", "RRF", "融合"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "06-05",
+              "question": "ColBERT Late Interaction的原理",
+              "tags": ["向量索引", "ColBERT", "Late Interaction"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "06-06",
+              "question": "HNSW参数调优：M/ef/efConstruction如何选择？",
+              "tags": ["向量索引", "HNSW", "参数调优"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "06-07",
+              "question": "Pinecone vs Milvus vs Qdrant 对比",
+              "tags": ["向量数据库", "选型", "对比"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "06-08",
+              "question": "DiskANN vs HNSW 的区别",
+              "tags": ["向量索引", "DiskANN", "HNSW"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "06-09",
+              "question": "两阶段Rerank的实现",
+              "tags": ["向量索引", "Rerank", "两阶段"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "06-10",
+              "question": "PQ(Product Quantization)量化压缩原理",
+              "tags": ["向量索引", "PQ", "量化"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "06-11",
+              "question": "Cross-Encoder在生产环境如何实现？",
+              "tags": ["向量索引", "Cross-Encoder", "生产部署"],
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "module_id": "07-model-training",
+          "module_name": "模型微调与训练",
+          "question_count": 14,
+          "questions": [
+            {
+              "id": "07-01",
+              "question": "什么是微调（Fine-tuning）？为什么需要微调？",
+              "tags": ["微调", "Fine-tuning"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "07-02",
+              "question": "全量微调 vs 参数高效微调（PEFT）有什么区别？",
+              "tags": ["微调", "PEFT", "全量微调"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-03",
+              "question": "什么时候用微调，什么时候用 RAG？",
+              "tags": ["微调", "RAG", "选型"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-04",
+              "question": "什么是 LoRA？它的原理是什么？",
+              "tags": ["微调", "LoRA", "低秩适配"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-05",
+              "question": "LoRA 的超参数怎么选？r 和 alpha 如何影响性能？",
+              "tags": ["微调", "LoRA", "超参数"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "07-06",
+              "question": "QLoRA 和 LoRA 有什么区别？",
+              "tags": ["微调", "QLoRA", "LoRA"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-07",
+              "question": "什么是 RLHF？为什么需要对齐？",
+              "tags": ["微调", "RLHF", "对齐"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-08",
+              "question": "什么是 DPO？它和 RLHF 有什么区别？",
+              "tags": ["微调", "DPO", "RLHF"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "07-09",
+              "question": "RLHF/DPO 的数据怎么标注？成本高吗？",
+              "tags": ["微调", "RLHF", "DPO", "数据标注"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-10",
+              "question": "训练时遇到 OOM（显存不足）怎么办？",
+              "tags": ["微调", "OOM", "显存优化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-11",
+              "question": "如何防止微调时的灾难性遗忘？",
+              "tags": ["微调", "灾难性遗忘"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "07-12",
+              "question": "PEFT方法对比: LoRA vs QLoRA vs Adapter vs Prefix-Tuning",
+              "tags": ["微调", "PEFT", "LoRA", "Adapter", "Prefix-Tuning"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "07-13",
+              "question": "微调数据如何准备? 数据质量如何保证?",
+              "tags": ["微调", "数据准备", "数据质量"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "07-14",
+              "question": "TRL v1.0 是什么？为什么代表了后训练库的工程化成熟？",
+              "tags": ["微调", "TRL", "后训练"],
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "module_id": "08-inference-optimization",
+          "module_name": "推理优化",
+          "question_count": 16,
+          "questions": [
+            {
+              "id": "08-01",
+              "question": "LLM 推理和训练有什么区别？为什么推理更难优化？",
+              "tags": ["推理", "训练", "对比"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "08-02",
+              "question": "什么是自回归生成？Prefill 和 Decode 有什么区别？",
+              "tags": ["推理", "自回归", "Prefill", "Decode"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "08-03",
+              "question": "什么是 KV Cache？为什么需要它？",
+              "tags": ["推理", "KV Cache"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "08-04",
+              "question": "KV Cache 量化是什么？如何实现？",
+              "tags": ["推理", "KV Cache", "量化"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-05",
+              "question": "什么是 PagedAttention？它解决什么问题？",
+              "tags": ["推理", "PagedAttention", "vLLM"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-06",
+              "question": "模型量化是什么？INT8/INT4/FP8 有什么区别？",
+              "tags": ["推理", "量化", "INT8", "INT4"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "08-07",
+              "question": "GPTQ、AWQ 是什么？它们有什么区别？",
+              "tags": ["推理", "GPTQ", "AWQ", "量化"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-08",
+              "question": "FlashAttention 是什么？为什么能加速？",
+              "tags": ["推理", "FlashAttention", "加速"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-09",
+              "question": "Continuous Batching 是什么？如何提升推理吞吐量？",
+              "tags": ["推理", "Continuous Batching", "吞吐量"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-10",
+              "question": "Speculative Decoding（推测解码）是什么？",
+              "tags": ["推理", "Speculative Decoding", "投机采样"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-11",
+              "question": "2026年主流推理框架横评：vLLM 0.5 vs TGI 2.0 vs TensorRT-LLM 1.8 vs SGLang",
+              "tags": ["推理", "vLLM", "TGI", "TensorRT-LLM", "SGLang"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-12",
+              "question": "Google TurboQuant是什么？如何实现KV Cache零损失压缩？",
+              "tags": ["推理", "TurboQuant", "KV Cache", "压缩"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-13",
+              "question": "什么是 Prefix Caching 和 RadixAttention？",
+              "tags": ["推理", "Prefix Caching", "RadixAttention", "SGLang"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "08-14",
+              "question": "GQA(Grouped-Query Attention)如何优化推理？",
+              "tags": ["推理", "GQA", "Attention优化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "08-15",
+              "question": "流式输出(Streaming)的实现方式",
+              "tags": ["推理", "Streaming", "流式输出"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "08-16",
+              "question": "Ollama/llama.cpp/MLC LLM 等本地推理方案对比",
+              "tags": ["推理", "Ollama", "llama.cpp", "本地部署"],
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "module_id": "09-ai-safety-evaluation",
+          "module_name": "AI 安全与评估",
+          "question_count": 14,
+          "questions": [
+            {
+              "id": "09-01",
+              "question": "LLM幻觉的来源与缓解策略",
+              "tags": ["安全", "幻觉", "缓解"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "09-02",
+              "question": "Prompt注入攻击的类型与防御",
+              "tags": ["安全", "Prompt注入", "防御"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "09-03",
+              "question": "RAGAS评估指标体系",
+              "tags": ["评估", "RAGAS"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "09-04",
+              "question": "TruLens vs DeepEval vs UpTrain 对比",
+              "tags": ["评估", "TruLens", "DeepEval"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "09-05",
+              "question": "神经符号融合在AI安全中的应用",
+              "tags": ["安全", "神经符号融合"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "09-06",
+              "question": "Agent Harness测试框架",
+              "tags": ["安全", "Agent Harness", "测试"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "09-07",
+              "question": "企业知识库权限隔离的四层模型",
+              "tags": ["安全", "权限隔离", "企业级"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "09-08",
+              "question": "Chunk冲突检测的四种策略",
+              "tags": ["RAG", "冲突检测"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "09-09",
+              "question": "自愈RAG三层架构设计",
+              "tags": ["RAG", "自愈", "架构"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "09-10",
+              "question": "LLM评估指标：Perplexity、BLEU、ROUGE",
+              "tags": ["评估", "Perplexity", "BLEU", "ROUGE"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "09-11",
+              "question": "Alignment(对齐)问题的本质与解决",
+              "tags": ["安全", "Alignment", "对齐"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "09-12",
+              "question": "AI伦理与偏见检测方法",
+              "tags": ["安全", "伦理", "偏见"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "09-13",
+              "question": "Red Teaming在AI安全中的应用",
+              "tags": ["安全", "Red Teaming"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "09-14",
+              "question": "模型水印技术原理",
+              "tags": ["安全", "水印"],
+              "difficulty": "hard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "name": "架构设计",
+      "experience": "3+年",
+      "modules": [
+        {
+          "module_id": "10-production-deployment",
+          "module_name": "工程架构与部署",
+          "question_count": 14,
+          "questions": [
+            {
+              "id": "10-01",
+              "question": "流式输出(Streaming)的端到端实现",
+              "tags": ["部署", "Streaming"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "10-02",
+              "question": "语义缓存(Semantic Cache)的生产实现",
+              "tags": ["部署", "语义缓存"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "10-03",
+              "question": "LLM Gateway的设计与实现",
+              "tags": ["部署", "LLM Gateway"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "10-04",
+              "question": "限流熔断策略",
+              "tags": ["部署", "限流", "熔断"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "10-05",
+              "question": "CI/CD在AI项目中的实践",
+              "tags": ["部署", "CI/CD"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "10-06",
+              "question": "MLOps核心组件与实践",
+              "tags": ["部署", "MLOps"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "10-07",
+              "question": "K8s部署AI服务的架构",
+              "tags": ["部署", "K8s", "容器化"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "10-08",
+              "question": "模型版本管理与灰度发布",
+              "tags": ["部署", "版本管理", "灰度发布"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "10-09",
+              "question": "AI服务的监控与告警体系",
+              "tags": ["部署", "监控", "告警"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "10-10",
+              "question": "GPU资源调度与优化",
+              "tags": ["部署", "GPU", "资源调度"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "10-11",
+              "question": "AI应用的A/B测试设计",
+              "tags": ["部署", "A/B测试"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "10-12",
+              "question": "模型压缩技术：剪枝、蒸馏、量化",
+              "tags": ["部署", "模型压缩", "剪枝", "蒸馏"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "10-13",
+              "question": "端侧部署方案：手机/边缘设备",
+              "tags": ["部署", "端侧", "边缘计算"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "10-14",
+              "question": "Feature Store的作用与设计",
+              "tags": ["部署", "Feature Store"],
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "module_id": "11-multimodal-ai",
+          "module_name": "多模态应用",
+          "question_count": 14,
+          "questions": [
+            {
+              "id": "11-01",
+              "question": "CLIP模型的原理与应用",
+              "tags": ["多模态", "CLIP"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "11-02",
+              "question": "BLIP/BLIP-2的架构设计",
+              "tags": ["多模态", "BLIP"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "11-03",
+              "question": "LLaVA的视觉-语言架构",
+              "tags": ["多模态", "LLaVA"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "11-04",
+              "question": "GPT-4V/Gemini的多模态能力对比",
+              "tags": ["多模态", "GPT-4V", "Gemini"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "11-05",
+              "question": "图文检索系统的设计",
+              "tags": ["多模态", "图文检索"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "11-06",
+              "question": "Document AI文档理解方案",
+              "tags": ["多模态", "Document AI"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "11-07",
+              "question": "Video Agent视频理解架构",
+              "tags": ["多模态", "Video Agent"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "11-08",
+              "question": "端侧多模态模型部署",
+              "tags": ["多模态", "端侧部署"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "11-09",
+              "question": "Qwen3-VL/Gemma 4的架构特点",
+              "tags": ["多模态", "Qwen3-VL", "Gemma"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "11-10",
+              "question": "图像生成模型：Stable Diffusion原理",
+              "tags": ["多模态", "Stable Diffusion", "图像生成"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "11-11",
+              "question": "ControlNet的条件控制原理",
+              "tags": ["多模态", "ControlNet"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "11-12",
+              "question": "ComfyUI工作流设计",
+              "tags": ["多模态", "ComfyUI"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "11-13",
+              "question": "OCR技术在AI应用中的集成",
+              "tags": ["多模态", "OCR"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "11-14",
+              "question": "多模态Embedding统一表示",
+              "tags": ["多模态", "Embedding", "统一表示"],
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "module_id": "12-frameworks-tools",
+          "module_name": "框架与工具",
+          "question_count": 12,
+          "questions": [
+            {
+              "id": "12-01",
+              "question": "LangChain核心组件与架构",
+              "tags": ["框架", "LangChain"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-02",
+              "question": "LlamaIndex vs LangChain对比",
+              "tags": ["框架", "LlamaIndex", "LangChain"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-03",
+              "question": "Dify/Coze低代码平台对比",
+              "tags": ["框架", "Dify", "Coze"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "12-04",
+              "question": "Function Calling的工程实现",
+              "tags": ["框架", "Function Calling"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-05",
+              "question": "DSPy的自动Prompt优化",
+              "tags": ["框架", "DSPy"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "12-06",
+              "question": "OpenAI Assistant API的架构",
+              "tags": ["框架", "OpenAI", "Assistant API"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-07",
+              "question": "Prompt Caching的实现原理",
+              "tags": ["框架", "Prompt Caching"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-08",
+              "question": "n8n工作流自动化",
+              "tags": ["框架", "n8n", "自动化"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "12-09",
+              "question": "Streaming在框架中的实现",
+              "tags": ["框架", "Streaming"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-10",
+              "question": "LangSmith调试与监控",
+              "tags": ["框架", "LangSmith", "调试"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-11",
+              "question": "框架选型决策：什么时候用什么框架？",
+              "tags": ["框架", "选型"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "12-12",
+              "question": "自研 vs 使用框架的trade-off",
+              "tags": ["框架", "自研", "trade-off"],
+              "difficulty": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "name": "前沿技术",
+      "experience": "资深工程师",
+      "modules": [
+        {
+          "module_id": "13-multi-agent-systems",
+          "module_name": "多智能体协作",
+          "question_count": 20,
+          "questions": [
+            {
+              "id": "13-01",
+              "question": "AutoGen如何实现对话式多Agent协作?",
+              "tags": ["多Agent", "AutoGen"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-02",
+              "question": "CrewAI如何实现角色驱动的Agent协作?",
+              "tags": ["多Agent", "CrewAI"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-03",
+              "question": "企业级Agent架构设计（2026年高频考点）",
+              "tags": ["多Agent", "企业级", "架构"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-04",
+              "question": "Agent Policy Engine——企业级Agent安全与权限控制",
+              "tags": ["多Agent", "Policy Engine", "安全"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-05",
+              "question": "Microsoft Agent Governance Toolkit（2026年4月开源）",
+              "tags": ["多Agent", "微软", "治理"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-06",
+              "question": "企业级AI四层黄金架构：RAG → Agents → MCP → A2A",
+              "tags": ["多Agent", "黄金架构", "RAG", "MCP", "A2A"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-07",
+              "question": "如何用A2A协议实现企业级多Agent编排？",
+              "tags": ["多Agent", "A2A", "编排"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-08",
+              "question": "Agent 成熟度模型：L1-L5 能力分级框架",
+              "tags": ["多Agent", "成熟度", "L1-L5"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "13-09",
+              "question": "如何设计 A2A + MCP 混合架构？",
+              "tags": ["多Agent", "A2A", "MCP", "混合架构"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-10",
+              "question": "多Agent系统主流架构模式：Commander/P2P/Hybrid",
+              "tags": ["多Agent", "架构模式", "Commander", "P2P"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-11",
+              "question": "2026年4月ArXiv有哪些值得关注的AI Agent研究？",
+              "tags": ["多Agent", "前沿研究", "ArXiv"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-12",
+              "question": "PaperVizAgent的五Agent架构",
+              "tags": ["多Agent", "PaperVizAgent"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-13",
+              "question": "Agent通信协议设计",
+              "tags": ["多Agent", "通信协议"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-14",
+              "question": "任务编排与调度策略",
+              "tags": ["多Agent", "任务编排", "调度"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-15",
+              "question": "Agent冲突解决机制",
+              "tags": ["多Agent", "冲突解决"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-16",
+              "question": "九状态任务状态机",
+              "tags": ["多Agent", "状态机"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-17",
+              "question": "Agent成熟度L5：团队协调者（Gartner预测2028年70%应用达L5）",
+              "tags": ["多Agent", "成熟度", "Gartner"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "13-18",
+              "question": "Agent Harness Engineering：沙箱测试台",
+              "tags": ["多Agent", "测试", "沙箱"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-19",
+              "question": "LLM-as-a-Judge在Agent评估中的应用",
+              "tags": ["多Agent", "评估", "LLM-as-Judge"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "13-20",
+              "question": "混沌工程在Agent系统中的实践",
+              "tags": ["多Agent", "混沌工程"],
+              "difficulty": "hard"
+            }
+          ]
+        },
+        {
+          "module_id": "14-mcp-skill-systems",
+          "module_name": "MCP 协议",
+          "question_count": 29,
+          "questions": [
+            {
+              "id": "14-01",
+              "question": "什么是MCP（Model Context Protocol）？为什么它是2026年AI开发者的必备技能？",
+              "tags": ["MCP", "基础概念"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "14-02",
+              "question": "MCP的三大核心原语是什么？各自作用是什么？",
+              "tags": ["MCP", "核心原语"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-03",
+              "question": "MCP的完整架构是怎样的？Client、Server、Transport三层如何协同？",
+              "tags": ["MCP", "架构", "Client", "Server", "Transport"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-04",
+              "question": "MCP Server有哪几种类型？如何选择？",
+              "tags": ["MCP", "Server类型"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-05",
+              "question": "如何用Python开发一个MCP Server？FastMCP框架怎么用？",
+              "tags": ["MCP", "Python", "FastMCP"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-06",
+              "question": "MCP Server如何处理身份认证和安全？",
+              "tags": ["MCP", "认证", "安全"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-07",
+              "question": "如何在Claude Code和Cursor中配置MCP Server？",
+              "tags": ["MCP", "Claude Code", "Cursor"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "14-08",
+              "question": "Claude Code MCP 500K工具结果永续化是什么？解决了什么问题？",
+              "tags": ["MCP", "Claude Code", "永续化"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-09",
+              "question": "MCP和Function Calling有什么区别？各自适用场景是什么？",
+              "tags": ["MCP", "Function Calling", "对比"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-10",
+              "question": "MCP和OpenAI Tools API / GPTs有什么异同？",
+              "tags": ["MCP", "OpenAI", "对比"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-11",
+              "question": "MCP的安全机制是怎样的？企业如何做权限管控？",
+              "tags": ["MCP", "安全", "权限管控"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-12",
+              "question": "如何在企业中规模化部署MCP？架构是怎样的？",
+              "tags": ["MCP", "企业部署", "规模化"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-13",
+              "question": "2026年MCP生态有哪些重要更新？MCP的Roadmap是什么？",
+              "tags": ["MCP", "生态", "Roadmap"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-14",
+              "question": "MCP Server市场有哪些？如何快速找到需要的Server？",
+              "tags": ["MCP", "Server市场"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "14-15",
+              "question": "OWASP MCP Top 10 有哪些核心安全风险？如何防御？",
+              "tags": ["MCP", "OWASP", "安全风险"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-16",
+              "question": "OWASP Agent Top 10（2026）有哪些新威胁？和传统OWASP Top 10有什么区别？",
+              "tags": ["MCP", "OWASP", "Agent安全"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-17",
+              "question": "SEP-1686 Tasks 原语是什么？为什么它是2026年MCP最重要的企业级更新？",
+              "tags": ["MCP", "Tasks", "SEP-1686"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-18",
+              "question": "MCP协议特有的安全攻击向量：Confused Deputy、Token Passthrough、SSRF如何防御？",
+              "tags": ["MCP", "安全攻击", "Confused Deputy", "SSRF"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-19",
+              "question": "MCP 2026年企业级Readiness问题：Audit Trails、Enterprise Auth、Gateway Patterns",
+              "tags": ["MCP", "企业级", "Audit", "Auth"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-20",
+              "question": "MCP Sampling 原语是什么？为什么它让 Server 实现 Agentic 行为成为可能？",
+              "tags": ["MCP", "Sampling", "Agentic"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-21",
+              "question": "MCP Client 有哪几种类型？Internal vs External Client 的区别？",
+              "tags": ["MCP", "Client类型"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-22",
+              "question": "MCP 授权流程（Authorization Flow）是怎么工作的？PRM、OAuth 2.1、DPoP 如何协同？",
+              "tags": ["MCP", "授权", "OAuth", "DPoP"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-23",
+              "question": "MCP Server Card 是什么？如何让 AI 应用自动发现和评估 Server 能力？",
+              "tags": ["MCP", "Server Card", "发现"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-24",
+              "question": "MCP Triggers 和 Events 是什么？为什么它们让 AI Agent 从'被动响应'变成'主动感知'？",
+              "tags": ["MCP", "Triggers", "Events"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-25",
+              "question": "MCP Registry 是什么？如何发布和分发企业级 MCP Server？",
+              "tags": ["MCP", "Registry", "分发"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-26",
+              "question": "MCP Skills Over MCP 是什么？为什么它让 AI Agent 能动态组合多工具能力？",
+              "tags": ["MCP", "Skills", "动态组合"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "14-27",
+              "question": "什么情况下不应该用MCP？（高频反套路面试题）",
+              "tags": ["MCP", "反套路", "选型"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "14-28",
+              "question": "MCP 10种官方SDK（Go/PHP/Ruby/Rust/Swift新支持）",
+              "tags": ["MCP", "SDK"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "14-29",
+              "question": "新版官方MCP Server（Sequential Thinking/Memory/Everything/Fetch）",
+              "tags": ["MCP", "官方Server"],
+              "difficulty": "easy"
+            }
+          ]
+        },
+        {
+          "module_id": "15-advanced-topics",
+          "module_name": "前沿技术与趋势",
+          "question_count": 10,
+          "questions": [
+            {
+              "id": "15-01",
+              "question": "自主Agent(Autonomous Agent)的架构与挑战",
+              "tags": ["前沿", "自主Agent"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "15-02",
+              "question": "AI产品思维：如何判断AI功能的PMF",
+              "tags": ["前沿", "产品思维", "PMF"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "15-03",
+              "question": "Agent调试与优化方法论",
+              "tags": ["前沿", "调试", "优化"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "15-04",
+              "question": "2026年RAG四大新范式",
+              "tags": ["前沿", "RAG", "新范式"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "15-05",
+              "question": "Process Reward Model原理",
+              "tags": ["前沿", "PRM", "奖励模型"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "15-06",
+              "question": "SSM/Mamba混合架构与Transformer的对比",
+              "tags": ["前沿", "Mamba", "SSM"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "15-07",
+              "question": "长上下文模型（128K+）的技术挑战",
+              "tags": ["前沿", "长上下文"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "15-08",
+              "question": "AI代码生成的现状与未来",
+              "tags": ["前沿", "代码生成"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "15-09",
+              "question": "多模态大模型的统一架构趋势",
+              "tags": ["前沿", "多模态", "统一架构"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "15-10",
+              "question": "AI Agent的商业化路径",
+              "tags": ["前沿", "商业化"],
+              "difficulty": "medium"
+            }
+          ]
+        },
+        {
+          "module_id": "17-ai-coding-tools",
+          "module_name": "AI 编程工具与 Coding Agent",
+          "question_count": 38,
+          "questions": [
+            {
+              "id": "17-01",
+              "question": "Claude Code vs Cursor vs GitHub Copilot 对比",
+              "tags": ["AI编程", "Claude Code", "Cursor", "Copilot"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "17-02",
+              "question": "Windsurf/Trae/Cline等新AI编程工具对比",
+              "tags": ["AI编程", "Windsurf", "Trae", "Cline"],
+              "difficulty": "easy"
+            },
+            {
+              "id": "17-03",
+              "question": "Amazon Q Developer的能力与局限",
+              "tags": ["AI编程", "Amazon Q"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "17-04",
+              "question": "SWE-bench评估基准是什么？",
+              "tags": ["AI编程", "SWE-bench", "评估"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "17-05",
+              "question": "自主Coding Agent的架构设计",
+              "tags": ["AI编程", "Coding Agent", "架构"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "17-06",
+              "question": "GenericAgent自进化技能树",
+              "tags": ["AI编程", "GenericAgent", "自进化"],
+              "difficulty": "hard"
+            },
+            {
+              "id": "17-07",
+              "question": "AI编程工具的Prompt Engineering最佳实践",
+              "tags": ["AI编程", "Prompt"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "17-08",
+              "question": "AI辅助代码审查的工作流",
+              "tags": ["AI编程", "代码审查"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "17-09",
+              "question": "AI编程工具的安全风险与防护",
+              "tags": ["AI编程", "安全"],
+              "difficulty": "medium"
+            },
+            {
+              "id": "17-10",
+              "question": "企业如何落地AI编程工具？",
+              "tags": ["AI编程", "企业落地"],
+              "difficulty": "medium"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "appendix_modules": [
+    {
+      "module_id": "16-resume-interview-tips",
+      "module_name": "简历与面试技巧",
+      "description": "简历模板、面试技巧、STAR法则"
+    },
+    {
+      "module_id": "18-big-tech-interview-questions",
+      "module_name": "国内大厂真题集",
+      "description": "字节/阿里/美团/百度/腾讯真实面经，10+题",
+      "companies": ["字节跳动", "阿里巴巴", "腾讯", "美团", "百度"]
+    },
+    {
+      "module_id": "19-inference-frameworks",
+      "module_name": "大模型推理框架",
+      "question_count": 25,
+      "description": "vLLM/SGLang/TensorRT-LLM/TGI 详解"
+    },
+    {
+      "module_id": "20-rag-advanced-optimization",
+      "module_name": "RAG高级优化",
+      "question_count": 12,
+      "description": "GraphRAG/HyDE/Semantic Chunking/RAG-Fusion/LLMLingua/RAGAS"
+    },
+    {
+      "module_id": "21-multimodal-agents",
+      "module_name": "多模态Agent",
+      "question_count": 18,
+      "description": "Vision-Language Agent/Document AI/Video Agent"
+    },
+    {
+      "module_id": "22-agent-planning-reflection",
+      "module_name": "Agent规划与反思",
+      "question_count": 10,
+      "description": "Reflexion/LATS/Plan-and-Solve/REWOO/Voyager"
+    },
+    {
+      "module_id": "23-agent-observability",
+      "module_name": "Agent可观测性",
+      "question_count": 7,
+      "description": "可观测性架构/异常检测/Token成本监控/SLA设计"
+    }
+  ],
+  "bigtech_real_interviews": {
+    "字节跳动": [
+      "请详细解释Transformer模型中的self-attention机制是如何工作的？为什么它比RNN更适合处理长序列？",
+      "什么是位置编码？为什么Transformer必需它？请列举至少两种实现方式并对比",
+      "请解释Multi-Head Attention (MHA)、Multi-Query Attention (MQA)、Grouped-Query Attention (GQA)的区别",
+      "设计一个完整的RAG系统，从数据准备到最终生成，详细描述每个步骤",
+      "用ReAct框架实现一个代码审查Agent，能自动发现代码问题并给出修复建议"
+    ],
+    "阿里巴巴": [
+      "设计一个基于通义千问的智能客服系统，包含知识库检索、订单查询、情感分析等功能",
+      "解释A2A(Agent-to-Agent)框架，它与传统单Agent或多Agent框架有何不同？"
+    ],
+    "腾讯": [
+      "讲一下你做过的RAG项目？用了哪些优化手段？（追问：分块大小怎么选？Embedding怎么调优？）",
+      "多Agent系统中，Agent之间怎么通信？遇到冲突怎么办？",
+      "线上RAG系统出问题了，响应很慢，怎么排查？（追问：vLLM的PagedAttention vs SGLang的RadixAttention区别？多跳推理怎么处理？）"
+    ],
+    "美团": [
+      "列举LLM在实际应用中的主要问题，并针对每个问题给出解决方案（幻觉、长尾知识、数据新鲜度、复读机、推理成本、偏见）"
+    ],
+    "百度": [
+      "为什么LLM会出现复读机现象(重复生成相同内容)？如何从模型原理和工程实践两方面解决？"
+    ]
+  }
+}

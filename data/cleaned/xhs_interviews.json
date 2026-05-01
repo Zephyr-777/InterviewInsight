@@ -1,0 +1,477 @@
+[
+  {
+    "id": "xhs-byte-llm-dev-round2-20260318",
+    "title": "字节大模型应用开发二面面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "大模型应用开发实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/69ba757c000000002800b28f?xsec_token=AB67-uehrqxG92XOHmrF2RHsb11LRNmj9_JEkBu_5NsEM=&xsec_source=pc_feed",
+    "publish_time": "2026-03-18",
+    "likes": 297,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "二面约72分钟，面试官重点追问RAG、Agent记忆、多模态检索、向量索引和推理框架，最后有算法题，整体偏工程落地与系统取舍。",
+    "raw_content": "公开笔记整理：字节大模型应用开发日常实习二面，时长约72分钟。流程包含自我介绍、两个项目深挖、RAG链路追问、推理框架问题、场景设计题和手撕算法。重点围绕工业PDF解析、多模态检索、长短期记忆、文档切片、稠密/稀疏向量、Rerank、增量索引、Prompt防幻觉、HyDE、vLLM/SGLang、asyncio并发和PDF解析任务并行策略。",
+    "structured_questions": [
+      {
+        "round": "二面",
+        "questions": [
+          "工业PDF如何做版面解析并保留文档逻辑结构？",
+          "多模态检索中文本和视觉向量如何对齐？",
+          "Agent长短期记忆如何提取、压缩和冲突更新？",
+          "长文档为什么需要切片，重叠区域如何确定？",
+          "稠密向量和稀疏向量分别适合什么搜索需求？",
+          "为什么召回后需要Rerank模型？",
+          "文档局部更新时如何做增量索引？",
+          "Prompt如何设定边界条件以减少幻觉？",
+          "SGLang相比vLLM的PagedAttention有什么延迟优势？",
+          "手撕第K大元素。"
+        ]
+      }
+    ],
+    "questions": [
+      "工业PDF如何做版面解析并保留文档逻辑结构？",
+      "多模态检索中文本和视觉向量如何对齐？",
+      "Agent长短期记忆如何提取、压缩和冲突更新？",
+      "长文档为什么需要切片，重叠区域如何确定？",
+      "稠密向量和稀疏向量分别适合什么搜索需求？",
+      "为什么召回后需要Rerank模型？",
+      "文档局部更新时如何做增量索引？",
+      "SGLang相比vLLM的PagedAttention有什么延迟优势？",
+      "手撕第K大元素。"
+    ],
+    "skills": ["RAG", "Agent", "向量数据库", "Rerank", "HyDE", "vLLM", "SGLang", "asyncio", "算法"]
+  },
+  {
+    "id": "xhs-byte-llm-dev-round1-20260316",
+    "title": "字节大模型应用开发一面面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "大模型应用开发实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "1轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/69b6b81d000000002800a800?xsec_token=AByglTJ1Aj42jYUSyHaGknDs6HOpBOpKPt-LxJQbEOnlE=&xsec_source=pc_feed",
+    "publish_time": "2026-03-16",
+    "likes": 275,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "一面约65分钟，重点拷打两个大模型应用项目，覆盖RAG、Milvus、Function Call、vLLM、FastAPI并发和多Agent通信。",
+    "raw_content": "公开笔记整理：字节大模型应用开发日常实习一面，时长约65分钟。流程为自我介绍、项目深挖、RAG和Agent八股、工程实现追问、手撕LRU缓存。问题涉及复杂表格解析、BM25混合检索、RAGAS评测、LangGraph状态设计、长期记忆压缩、安全护栏、递归字符切片、Milvus分区、Function Call、PagedAttention、FastAPI中间件、asyncio降级、多Agent状态同步和A2A递归防护。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "复杂长表格如何做语义合并？",
+          "BM25在混合检索中应该基于全文还是Key-Value字段？",
+          "RAGAS中检索精度高但答案相关性低，瓶颈可能在哪里？",
+          "LangGraph状态对象如何设计并避免序列化过慢？",
+          "RAG递归字符切片相比固定长度切片有什么优势？",
+          "Milvus中按分类检索用多个Collection还是分区？",
+          "Function Call如何触发外部代码执行并返回模型？",
+          "vLLM PagedAttention原理是什么？",
+          "asyncio.gather和as_completed有什么区别？",
+          "手撕LRU缓存。"
+        ]
+      }
+    ],
+    "questions": [
+      "复杂长表格如何做语义合并？",
+      "BM25在混合检索中应该基于全文还是Key-Value字段？",
+      "RAGAS中检索精度高但答案相关性低，瓶颈可能在哪里？",
+      "LangGraph状态对象如何设计并避免序列化过慢？",
+      "Milvus中按分类检索用多个Collection还是分区？",
+      "Function Call如何触发外部代码执行并返回模型？",
+      "vLLM PagedAttention原理是什么？",
+      "手撕LRU缓存。"
+    ],
+    "skills": ["RAG", "Agent", "Milvus", "BM25", "LangGraph", "Function Call", "vLLM", "FastAPI", "Python"]
+  },
+  {
+    "id": "xhs-ai-app-week-20250801",
+    "title": "AI大模型应用开发实习一周面经",
+    "company": "多家公司",
+    "company_type": "中厂",
+    "position": "AI大模型应用开发实习生",
+    "position_type": "AI应用",
+    "type": "实习",
+    "interview_rounds": "多轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/688c888c00000000230360cf?xsec_token=ABjhtXKVthj9HA2icDTt4zxGc7QS9aOSIoG5Wsr7KWULs=&xsec_source=pc_feed",
+    "publish_time": "2025-08-01",
+    "likes": 436,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "作者一周内面试多家AI应用岗位，问题集中在Agent、微调、Function Calling、RAG、Text2SQL和基础算法，适合做横向准备参考。",
+    "raw_content": "公开笔记整理：作者从7月23日投递到7月31日收到实习offer，一周内经历多家公司AI大模型应用开发面试。问题包括AI Agent实现细节、微调项目、LoRA/QLoRA/全量微调区别、Softmax、KMeans、Qwen相对Transformer的改进、SFT损失函数、强化学习方法、Function Calling、RAG、Agent部署、Text2SQL、Coze知识库连接LLM，以及字符串压缩、数组乘积、旋转数组二分搜索等编程题。",
+    "structured_questions": [
+      {
+        "round": "多家公司面试",
+        "questions": [
+          "AI Agent实现细节如何说明？",
+          "LoRA微调原理和适用环节是什么？",
+          "LoRA相比全量微调有哪些优缺点？",
+          "Softmax函数定义和作用是什么？",
+          "KMeans具体步骤和收敛准则是什么？",
+          "Qwen相对传统Transformer有哪些改进？",
+          "SFT损失函数和预训练损失函数有什么区别？",
+          "Function Calling、RAG和Agent如何结合业务搭建？",
+          "Text2SQL项目如何设计？",
+          "旋转有序数组中如何二分查找target？"
+        ]
+      }
+    ],
+    "questions": [
+      "AI Agent实现细节如何说明？",
+      "LoRA微调原理和适用环节是什么？",
+      "LoRA相比全量微调有哪些优缺点？",
+      "KMeans具体步骤和收敛准则是什么？",
+      "Qwen相对传统Transformer有哪些改进？",
+      "Function Calling、RAG和Agent如何结合业务搭建？",
+      "Text2SQL项目如何设计？",
+      "旋转有序数组中如何二分查找target？"
+    ],
+    "skills": ["Agent", "LoRA", "QLoRA", "SFT", "Function Calling", "RAG", "Text2SQL", "Python", "算法"]
+  },
+  {
+    "id": "xhs-ali-ai-app-20260418",
+    "title": "阿里国际AI应用研发工程师一面复盘",
+    "company": "阿里",
+    "company_type": "大厂",
+    "position": "AI应用研发工程师实习生",
+    "position_type": "AI应用",
+    "type": "实习",
+    "interview_rounds": "1轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/69e362f8000000001a035b92?xsec_token=ABTfz_RWPVgkhVHFTpm5_0pwiAKCL18HskyVLuNPX2XN0=&xsec_source=pc_feed",
+    "publish_time": "2026-04-18",
+    "likes": 189,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "一面没有深挖大模型项目，更多转向后端基础和实习经历，提示AI应用岗也需要准备后端八股与RAG评测表达。",
+    "raw_content": "公开笔记整理：阿里国际AI应用研发工程师一面，面试官对简历项目和大模型应用八股追问不多，后续直接转向后端问题。作者认为该岗位可能需要同时准备后端基础、大模型应用开发、RAG/Agent和项目验收指标。反问中提到RAG上线前验收指标和整体效果测评。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "实习经历如何展开说明？",
+          "AI应用开发项目如何介绍业务价值？",
+          "后端基础问题如何准备？",
+          "RAG上线前验收指标有哪些？",
+          "整体效果测评和单独RAG测评有什么区别？"
+        ]
+      }
+    ],
+    "questions": [
+      "实习经历如何展开说明？",
+      "AI应用开发项目如何介绍业务价值？",
+      "后端基础问题如何准备？",
+      "RAG上线前验收指标有哪些？",
+      "整体效果测评和单独RAG测评有什么区别？"
+    ],
+    "skills": ["RAG", "Agent", "后端工程", "模型评测", "项目复盘"]
+  },
+  {
+    "id": "xhs-byte-backend-20260425",
+    "title": "字节后端开发一面面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "1轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/69eaf89a0000000020007004?xsec_token=AB_YCNu6SJEq5TtnpBy7Ig5sM5bU0uamiyLqdP_Pnclhk=&xsec_source=",
+    "publish_time": "2026-04-25",
+    "likes": 149,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "一面围绕实习项目、LLM稳定调用、MCP/Skills、MySQL索引、Redis一致性和算法题展开，后端与AI工程均有涉及。",
+    "raw_content": "公开笔记整理：字节后端开发一面。流程包含实习项目介绍、Agent稳定调用追问、上下文处理和成本问题、后端八股、算法题和反问。技术问题包括LLM请求重试与降级、MCP与Skills区别、MySQL索引失效、Redis与MySQL一致性、延迟双删弊端、三个线程输出ABCABC、合并两个有序数组。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "实习项目流程如何设计？",
+          "Agent如何保证稳定调用LLM？",
+          "长上下文窗口和成本问题如何处理？",
+          "MCP和Skills有什么区别？",
+          "什么场景使用MCP，什么场景使用Skills？",
+          "MySQL索引失效有哪些场景？",
+          "Redis和MySQL数据一致性如何保证？",
+          "延迟双删有什么弊端？",
+          "三个线程如何循环输出ABCABC？",
+          "合并两个有序数组。"
+        ]
+      }
+    ],
+    "questions": [
+      "Agent如何保证稳定调用LLM？",
+      "MCP和Skills有什么区别？",
+      "MySQL索引失效有哪些场景？",
+      "Redis和MySQL数据一致性如何保证？",
+      "延迟双删有什么弊端？",
+      "三个线程如何循环输出ABCABC？",
+      "合并两个有序数组。"
+    ],
+    "skills": ["Java", "MySQL", "Redis", "MCP", "Agent", "LLM稳定性", "多线程", "算法"]
+  },
+  {
+    "id": "xhs-byte-backend-65min-20260428",
+    "title": "字节后端一面65分钟八股复盘",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "1轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/69ef1b910000000035024d5e?xsec_token=ABk6AtZ1PckXhQ-6xnyLkcq2nyA2YcQJXoViYeUZ6tsSk=&xsec_source=",
+    "publish_time": "2026-04-28",
+    "likes": 182,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "一面约65分钟，几乎全程后端八股，重点拷打MySQL事务、索引、Redis锁、Linux软连接、内存和服务发现。",
+    "raw_content": "公开笔记整理：字节后端一面约65分钟，流程为自我介绍、学生经历和规划、随后进入高强度八股。问题包括可重复读如何部分解决幻读、事务加写锁能否查到并发插入记录、联合索引字段生效范围、SQL在Server层和存储引擎层的执行动作、Redis集群锁故障切换可靠性、软连接、内存分配、算法运行内存、消息队列与阻塞队列区别、注册中心不可用时如何从本地缓存选择服务实例。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "可重复读部分解决幻读如何理解？",
+          "事务A加写锁后能否查到事务B已提交的插入记录？",
+          "联合索引(A,B,C)在WHERE B>10 AND A=1 AND C<20中哪些字段生效？",
+          "SQL执行时Server层和存储引擎层分别做了什么？",
+          "Redis集群中锁在故障切换时可靠吗？",
+          "软连接是什么，为什么建完后命令行仍不能直接运行？",
+          "计算机内存分配是怎样的？",
+          "消息队列和阻塞队列有什么区别？",
+          "注册中心不可用时客户端如何选择本地缓存服务实例？"
+        ]
+      }
+    ],
+    "questions": [
+      "可重复读部分解决幻读如何理解？",
+      "事务A加写锁后能否查到事务B已提交的插入记录？",
+      "联合索引(A,B,C)在WHERE B>10 AND A=1 AND C<20中哪些字段生效？",
+      "SQL执行时Server层和存储引擎层分别做了什么？",
+      "Redis集群中锁在故障切换时可靠吗？",
+      "消息队列和阻塞队列有什么区别？",
+      "注册中心不可用时客户端如何选择本地缓存服务实例？"
+    ],
+    "skills": ["MySQL", "Redis", "事务", "索引", "Linux", "操作系统", "消息队列", "服务发现"]
+  },
+  {
+    "id": "xhs-tencent-ieg-backend-20251024",
+    "title": "腾讯IEG后端日常实习一二三面面经",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/68fb01cf000000000703554d?xsec_token=ABM-Tfz-HG6XmAdkYNYnkZPVHjj52SlHGl_RabL0aDTdU=&xsec_source=",
+    "publish_time": "2025-10-24",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "三轮覆盖数据结构、网络、MySQL、Redis、项目和线程池，二面含智力题与算法，三面重点深挖项目细节。",
+    "raw_content": "公开笔记整理：腾讯IEG后端日常实习共有三面。一面约25分钟，问数据结构、数组链表、HashMap/Hashtable、哈希冲突、HTTP/HTTPS、TCP/UDP、MySQL索引和最长递增子序列。二面约50分钟，包含两个智力题、二叉树广度优先递归、项目中的超卖和一人一单、Lua脚本、Redis调用Lua、MySQL大表查询优化，以及大模型、AI、Transformer基础。三面约50分钟，无手撕，全程项目，追问数据表、字段、架构、难点、缓存击穿、Lua脚本原子性和线程池设计。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "数组和链表区别是什么，如何选择？",
+          "HashMap和Hashtable实现原理是什么？",
+          "哈希冲突高导致遍历久如何处理？",
+          "HTTP和HTTPS区别及适用场景是什么？",
+          "TCP和UDP区别及适用场景是什么？",
+          "MySQL索引作用、原理和B+树原因是什么？",
+          "算法：最长递增子序列。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "如何用5L和3L容器得到4L水？",
+          "100本书轮流拿1到5本，先手如何保证拿到最后一本？",
+          "如何保证不超卖与一人一单？",
+          "Lua脚本如何实现并被Redis调用？",
+          "MySQL大表查询慢如何优化？"
+        ]
+      },
+      {
+        "round": "三面",
+        "questions": [
+          "项目有哪些数据表和字段，如何设计？",
+          "项目整体架构和流程是什么？",
+          "缓存击穿中的数据是什么，为什么是这些数据？",
+          "Lua脚本命令如何保证不被其他命令打断？",
+          "线程池底层原理是什么，如果设计线程池会怎么做？"
+        ]
+      }
+    ],
+    "questions": [
+      "HashMap和Hashtable实现原理是什么？",
+      "HTTP和HTTPS区别及适用场景是什么？",
+      "TCP和UDP区别及适用场景是什么？",
+      "MySQL大表查询慢如何优化？",
+      "如何保证不超卖与一人一单？",
+      "Lua脚本命令如何保证不被其他命令打断？",
+      "线程池底层原理是什么？"
+    ],
+    "skills": ["Java", "MySQL", "Redis", "Lua", "计算机网络", "数据结构", "线程池", "算法"]
+  },
+  {
+    "id": "xhs-byte-llm-algo-20251209",
+    "title": "字节大模型实习算法岗一二面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "大模型算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/69384734000000001e022ec0?xsec_token=AB7eSDDRWDeR2K-ifZMoJh_buqttOIBDF1BNTD38j5O8w=&xsec_source=",
+    "publish_time": "2025-12-09",
+    "likes": 551,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "两轮算法面从基础八股升级到强化学习、大模型训练和手撕损失函数，二面明显更难，适合大模型算法岗准备。",
+    "raw_content": "公开笔记整理：字节大模型实习算法岗一二面。一面包括项目深挖、Attention计算公式、除以sqrt(dk)原因、PPO/DPO/DAPO/GRPO/GSPO，以及最长有效括号算法。二面包括搜索旋转排序数组、PPO损失函数、ratio和advantage、returns、大模型advantage计算、Adam、MHA/MQA/GQA/MLA、交叉熵损失手撕、位置编码、RoPE、MSE、GAE、ViT二维和相对位置编码、多模态位置编码。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "Attention计算公式是什么，为什么除以sqrt(dk)？",
+          "PPO、DPO、DAPO、GRPO、GSPO分别是什么？",
+          "算法：最长有效括号。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "算法：搜索旋转排序数组。",
+          "PPO损失函数各部分如何解释？",
+          "ratio和advantage如何理解？",
+          "大模型中的advantage和returns如何计算？",
+          "Adam优化器原理是什么？",
+          "MHA、MQA、GQA、MLA有什么区别？",
+          "手撕交叉熵损失。",
+          "RoPE和多模态位置编码如何理解？"
+        ]
+      }
+    ],
+    "questions": [
+      "Attention计算公式是什么，为什么除以sqrt(dk)？",
+      "PPO、DPO、DAPO、GRPO、GSPO分别是什么？",
+      "PPO损失函数各部分如何解释？",
+      "MHA、MQA、GQA、MLA有什么区别？",
+      "手撕交叉熵损失。",
+      "RoPE和多模态位置编码如何理解？"
+    ],
+    "skills": ["Transformer", "Attention", "PPO", "DPO", "GRPO", "Adam", "RoPE", "强化学习", "算法"]
+  },
+  {
+    "id": "xhs-algo-intern-basic-20251002",
+    "title": "算法岗日常实习面经",
+    "company": "未知",
+    "company_type": "中厂",
+    "position": "算法工程师实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "综合面试",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/68dd3d5c0000000005003b8c?xsec_token=ABZEwk04uwRoY6iEIj8oxXulOh2HrtSXas1SROSRdruCE=&xsec_source=",
+    "publish_time": "2025-10-02",
+    "likes": 775,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "问题覆盖深度学习基础、Transformer、音频模型、机器学习、推荐系统、SQL和算法题，考察面广且偏基础扎实度。",
+    "raw_content": "公开笔记整理：算法岗日常实习面经，问题数量较多，覆盖梯度消失/爆炸、LSTM与RNN、损失函数、Transformer整体架构、多头注意力、QKV机制、交叉注意力、参数更新、位置嵌入、LayerNorm和BatchNorm区别、音频处理、Linux、KNN、决策树、随机森林、优化器、TDNN/ECAPA-TDNN、等错误率、时序预处理、降维、VAE、推荐系统、RAG、大模型幻觉、Whisper、VITS、SQL、场景题和手写Transformer注意力机制。",
+    "structured_questions": [
+      {
+        "round": "综合面试",
+        "questions": [
+          "为什么会出现梯度消失或梯度爆炸？",
+          "LSTM相比RNN有什么优势？",
+          "Transformer整体架构是什么？",
+          "为什么使用多头注意力机制？",
+          "Q、K、V机制和注意力计算公式是什么？",
+          "交叉注意力的Q、K、V分别来自哪里？",
+          "LayerNorm和BatchNorm有什么区别？",
+          "决策树、随机森林属于Bagging还是Boosting？",
+          "VAE和普通自编码器有什么区别？",
+          "RAG的作用是什么，为什么大模型会出现幻觉？",
+          "手写Transformer注意力机制。"
+        ]
+      }
+    ],
+    "questions": [
+      "为什么会出现梯度消失或梯度爆炸？",
+      "LSTM相比RNN有什么优势？",
+      "Transformer整体架构是什么？",
+      "为什么使用多头注意力机制？",
+      "Q、K、V机制和注意力计算公式是什么？",
+      "LayerNorm和BatchNorm有什么区别？",
+      "RAG的作用是什么，为什么大模型会出现幻觉？",
+      "手写Transformer注意力机制。"
+    ],
+    "skills": ["机器学习", "深度学习", "Transformer", "Attention", "RAG", "Whisper", "VITS", "SQL", "推荐系统"]
+  },
+  {
+    "id": "xhs-teleai-llm-algo-20260407",
+    "title": "TeleAI大模型算法实习面经",
+    "company": "TeleAI",
+    "company_type": "中厂",
+    "position": "大模型算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "小红书",
+    "source_url": "https://www.xiaohongshu.com/explore/69d1bc460000000022025e2e?xsec_token=ABNsuj9Ekipi7YJ9yD9CNyJqYkUvBKMY88KNf8WdHtg4Y=&xsec_source=",
+    "publish_time": "2026-04-07",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "两轮都偏Agent方向Research，重点追问实习、训练范式、GRPO/DAPO和Python手撕，二面连续三道手撕题。",
+    "raw_content": "公开笔记整理：TeleAI大模型算法实习面经，方向为Agent Research，包含一二面流程。一面详细拷打实习，追问不同基座模型训练范式、GRPO重要性采样公式、off-policy和on-policy、DAPO中的clip-higher，并强制Python手撕找零问题。二面继续深挖第二段实习，基本不问八股，手撕单词拆分、单词拆分II和self-attention。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "详细说明实习项目。",
+          "不同基座模型使用了哪些训练范式？",
+          "GRPO的重要性采样公式是什么？",
+          "off-policy和on-policy如何理解？",
+          "DAPO中的clip-higher如何理解？",
+          "手撕找零问题。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "第二段实习项目如何展开？",
+          "手撕单词拆分。",
+          "手撕单词拆分II。",
+          "手撕self-attention。"
+        ]
+      }
+    ],
+    "questions": [
+      "不同基座模型使用了哪些训练范式？",
+      "GRPO的重要性采样公式是什么？",
+      "off-policy和on-policy如何理解？",
+      "DAPO中的clip-higher如何理解？",
+      "手撕找零问题。",
+      "手撕单词拆分II。",
+      "手撕self-attention。"
+    ],
+    "skills": ["Agent", "Research", "GRPO", "DAPO", "强化学习", "Python", "Self-Attention", "算法"]
+  }
+]

@@ -1,0 +1,293 @@
+[
+  {
+    "id": "seed-byte-llm-001",
+    "title": "字节大模型应用开发实习面试复盘",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "大模型应用开发实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "示例数据",
+    "source_url": "",
+    "publish_time": "2026-04-18",
+    "likes": 312,
+    "collections": 184,
+    "difficulty": "中等",
+    "summary": "流程包含技术一面、业务二面和HR面，重点考察RAG应用、后端工程能力和项目复盘深度，要求能解释方案取舍。",
+    "raw_content": "字节大模型应用开发实习面试共三轮。一面先自我介绍，然后围绕项目中的RAG链路展开，追问向量切分、召回排序、Embedding模型选择和线上延迟控制。随后问了Python协程、HTTP接口设计、MySQL索引失效场景。二面偏业务落地，讨论Agent和RAG的区别、如何做权限控制、如何评估大模型回答质量，并要求解释项目中失败案例。HR面主要确认实习时间、团队匹配和对大模型应用方向的理解。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "项目中的RAG链路如何设计？",
+          "向量切分粒度如何确定？",
+          "召回排序如何提升相关性？",
+          "Python协程和线程的区别是什么？",
+          "MySQL索引在哪些情况下会失效？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "Agent和RAG的核心区别是什么？",
+          "大模型应用如何做权限控制？",
+          "如何评估大模型回答质量？",
+          "项目失败案例如何复盘？"
+        ]
+      }
+    ],
+    "questions": [
+      "项目中的RAG链路如何设计？",
+      "向量切分粒度如何确定？",
+      "召回排序如何提升相关性？",
+      "Python协程和线程的区别是什么？",
+      "MySQL索引在哪些情况下会失效？",
+      "Agent和RAG的核心区别是什么？",
+      "大模型应用如何做权限控制？",
+      "如何评估大模型回答质量？"
+    ],
+    "skills": ["RAG", "向量数据库", "Prompt Engineering", "Python", "MySQL", "Agent", "后端工程"]
+  },
+  {
+    "id": "seed-tencent-backend-002",
+    "title": "腾讯后端开发实习三轮面经",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "示例数据",
+    "source_url": "",
+    "publish_time": "2026-04-10",
+    "likes": 228,
+    "collections": 141,
+    "difficulty": "中等",
+    "summary": "面试围绕Java后端基础、缓存设计和项目工程化展开，算法题难度适中，系统设计更看重边界条件。",
+    "raw_content": "腾讯后端实习面试共三轮。一面主要问Java集合、HashMap扩容、JVM内存区域、线程池参数和MySQL事务隔离级别，最后手撕一道二叉树层序遍历。二面围绕项目展开，重点问Redis缓存一致性、接口幂等、登录态设计、限流方案和异常监控。三面偏综合，讨论为什么选择后端、如何定位线上慢查询、如何处理高并发下的库存扣减。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "HashMap扩容过程是什么？",
+          "JVM内存区域如何划分？",
+          "线程池核心参数如何配置？",
+          "MySQL事务隔离级别有什么区别？",
+          "手写二叉树层序遍历。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "Redis缓存一致性如何保证？",
+          "接口幂等如何设计？",
+          "登录态如何设计？",
+          "限流方案如何选型？"
+        ]
+      }
+    ],
+    "questions": [
+      "HashMap扩容过程是什么？",
+      "JVM内存区域如何划分？",
+      "线程池核心参数如何配置？",
+      "MySQL事务隔离级别有什么区别？",
+      "Redis缓存一致性如何保证？",
+      "接口幂等如何设计？",
+      "如何定位线上慢查询？"
+    ],
+    "skills": ["Java", "JVM", "MySQL", "Redis", "算法", "系统设计", "后端工程"]
+  },
+  {
+    "id": "seed-ali-ai-003",
+    "title": "阿里AI应用实习面经整理",
+    "company": "阿里",
+    "company_type": "大厂",
+    "position": "AI应用工程师实习生",
+    "position_type": "AI应用",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "示例数据",
+    "source_url": "",
+    "publish_time": "2026-04-03",
+    "likes": 176,
+    "collections": 109,
+    "difficulty": "中等",
+    "summary": "面试偏AI工程应用，关注Prompt、评测、数据处理和后端接口联调，要求能说明模型能力边界。",
+    "raw_content": "阿里AI应用实习面试两轮。一面围绕AI项目问得很细，包括Prompt模板如何设计、如何减少幻觉、如何构造评测集、如何判断回答是否可用。还问了Python数据处理、FastAPI接口、数据库表设计。二面更关注业务理解，问大模型能力边界、模型调用失败如何降级、如何做日志分析和效果迭代。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "Prompt模板如何设计？",
+          "如何减少大模型幻觉？",
+          "如何构造评测集？",
+          "如何判断回答是否可用？",
+          "FastAPI接口如何设计？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "如何理解大模型能力边界？",
+          "模型调用失败如何降级？",
+          "如何通过日志分析迭代效果？"
+        ]
+      }
+    ],
+    "questions": [
+      "Prompt模板如何设计？",
+      "如何减少大模型幻觉？",
+      "如何构造评测集？",
+      "如何判断回答是否可用？",
+      "模型调用失败如何降级？",
+      "如何通过日志分析迭代效果？"
+    ],
+    "skills": ["Prompt Engineering", "Python", "FastAPI", "模型评测", "数据处理", "后端工程"]
+  },
+  {
+    "id": "seed-baidu-algo-004",
+    "title": "百度算法工程师实习面试问题记录",
+    "company": "百度",
+    "company_type": "大厂",
+    "position": "算法工程师实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "示例数据",
+    "source_url": "",
+    "publish_time": "2026-03-29",
+    "likes": 264,
+    "collections": 198,
+    "difficulty": "困难",
+    "summary": "算法面试强度较高，覆盖机器学习基础、深度学习模型、推荐系统和代码实现，要求数学推导清晰。",
+    "raw_content": "百度算法工程师实习三轮。一面问机器学习基础，包含LR和SVM区别、过拟合处理、AUC含义、特征归一化原因，并手写TopK。二面问深度学习和推荐系统，包含Transformer注意力机制、负采样、召回和排序链路、Embedding更新。三面追问项目指标，要求解释线上A/B实验、样本偏差和模型效果下降的排查路径。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "LR和SVM有什么区别？",
+          "过拟合如何处理？",
+          "AUC指标如何理解？",
+          "为什么需要特征归一化？",
+          "手写TopK算法。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "Transformer注意力机制如何计算？",
+          "负采样如何设计？",
+          "推荐系统召回和排序链路如何拆分？",
+          "Embedding如何更新？"
+        ]
+      }
+    ],
+    "questions": [
+      "LR和SVM有什么区别？",
+      "过拟合如何处理？",
+      "AUC指标如何理解？",
+      "Transformer注意力机制如何计算？",
+      "负采样如何设计？",
+      "线上A/B实验如何设计？",
+      "模型效果下降如何排查？"
+    ],
+    "skills": ["机器学习", "深度学习", "Transformer", "推荐系统", "算法", "A/B实验", "Python"]
+  },
+  {
+    "id": "seed-minimax-llm-005",
+    "title": "中厂大模型平台实习面经",
+    "company": "MiniMax",
+    "company_type": "中厂",
+    "position": "大模型平台开发实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "示例数据",
+    "source_url": "",
+    "publish_time": "2026-03-22",
+    "likes": 119,
+    "collections": 88,
+    "difficulty": "困难",
+    "summary": "面试偏平台工程与推理优化，重点考察LLM服务稳定性、并发控制、量化和缓存设计，技术深度较高。",
+    "raw_content": "MiniMax大模型平台实习两轮。一面问LLM推理服务如何部署、KV Cache作用、模型量化对效果和速度的影响、如何做批处理提升吞吐，并追问Python异步和服务限流。二面问平台稳定性，包括接口超时、重试、熔断、监控指标、GPU资源利用率和多租户隔离。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "LLM推理服务如何部署？",
+          "KV Cache的作用是什么？",
+          "模型量化如何影响效果和速度？",
+          "如何通过批处理提升吞吐？",
+          "Python异步如何理解？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "接口超时和重试如何设计？",
+          "服务熔断如何实现？",
+          "GPU资源利用率如何监控？",
+          "多租户隔离如何设计？"
+        ]
+      }
+    ],
+    "questions": [
+      "LLM推理服务如何部署？",
+      "KV Cache的作用是什么？",
+      "模型量化如何影响效果和速度？",
+      "如何通过批处理提升吞吐？",
+      "接口超时和重试如何设计？",
+      "多租户隔离如何设计？"
+    ],
+    "skills": ["LLM推理优化", "Python", "系统设计", "监控", "限流", "后端工程"]
+  },
+  {
+    "id": "seed-zhhipu-rag-006",
+    "title": "智谱AI RAG方向实习面试总结",
+    "company": "智谱AI",
+    "company_type": "中厂",
+    "position": "RAG应用实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "示例数据",
+    "source_url": "",
+    "publish_time": "2026-03-15",
+    "likes": 97,
+    "collections": 76,
+    "difficulty": "中等",
+    "summary": "流程重点围绕RAG项目展开，关注文档解析、检索排序、评测指标和工程落地，算法要求相对适中。",
+    "raw_content": "智谱AI RAG方向实习面试两轮。一面重点问项目，包含PDF解析如何处理表格、分块策略如何设计、向量数据库如何选型、召回后如何重排、如何处理无答案问题。二面问工程实现，包括接口鉴权、任务队列、日志追踪、Prompt版本管理和线上评测指标。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "PDF解析如何处理表格？",
+          "文档分块策略如何设计？",
+          "向量数据库如何选型？",
+          "召回后如何重排？",
+          "如何处理无答案问题？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "接口鉴权如何设计？",
+          "任务队列如何使用？",
+          "日志追踪如何实现？",
+          "Prompt版本如何管理？"
+        ]
+      }
+    ],
+    "questions": [
+      "PDF解析如何处理表格？",
+      "文档分块策略如何设计？",
+      "向量数据库如何选型？",
+      "召回后如何重排？",
+      "如何处理无答案问题？",
+      "Prompt版本如何管理？"
+    ],
+    "skills": ["RAG", "向量数据库", "Prompt Engineering", "文档解析", "后端工程", "模型评测"]
+  }
+]

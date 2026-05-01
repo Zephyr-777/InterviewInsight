@@ -1,0 +1,1036 @@
+[
+  {
+    "id": "public-nowcoder-byte-ai-app-20260408",
+    "title": "字节AI应用开发实习面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "AI应用开发实习生",
+    "position_type": "AI应用",
+    "type": "实习",
+    "interview_rounds": "技术面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/76448605da6e4aee99a394da83d1718f",
+    "publish_time": "2026-04-08",
+    "likes": 2,
+    "collections": 29,
+    "difficulty": "困难",
+    "summary": "技术面集中考察AI Agent、Function Call、LangChain/LangGraph、推理引擎、PD分离、RAG、MCP和多Agent协作。",
+    "raw_content": "公开页面整理：字节AI应用开发实习面经。问题覆盖AI Agent与Function Call区别、AI Coding与Agent协同、LangChain/LangGraph实践、云产品、推理引擎指标、PD分离、KV Cache、Prompt设计、RAG构建、Qwen2.5-3B微调、MCP、工具调用失败处理、结构化输出、多Agent工作流、Coze节点设计和上下文记忆管理。",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "AI Agent与Function Call有什么区别？",
+          "AI Coding和AI Agent如何一起使用？",
+          "是否用过LangChain和LangGraph开发Agent，体验如何？",
+          "有哪些大模型推理引擎，推理指标有哪些？",
+          "为什么要做PD分离，业界方案是什么？",
+          "Prompt如何设计？RAG如何构建？",
+          "Qwen2.5-3B用LLaMA-Factory如何微调？",
+          "MCP是什么，编写过哪些MCP工具？",
+          "工具调用失败怎么办？",
+          "上下文管理和记忆如何做？"
+        ]
+      }
+    ],
+    "questions": [
+      "AI Agent与Function Call有什么区别？",
+      "有哪些大模型推理引擎，推理指标有哪些？",
+      "为什么要做PD分离，业界方案是什么？",
+      "Prompt如何设计？RAG如何构建？",
+      "MCP是什么，编写过哪些MCP工具？",
+      "工具调用失败怎么办？"
+    ],
+    "skills": ["Agent", "Function Call", "LangChain", "LangGraph", "RAG", "MCP", "Qwen", "LLaMA-Factory", "推理引擎"]
+  },
+  {
+    "id": "public-nowcoder-baidu-llm-dev-20260427",
+    "title": "百度大模型开发一面实习面经",
+    "company": "百度",
+    "company_type": "大厂",
+    "position": "大模型开发实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/76448605da6e4aee99a394da83d1718f",
+    "publish_time": "2026-04-27",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "一面重点围绕RAG、长表格切片、多模态检索、记忆总结、Prompt拒答、Function Call、MySQL与Redis缓存展开。",
+    "raw_content": "公开页面推荐区整理：百度大模型开发一面。问题包括长表格跨Chunk如何保留表头、视觉Embedding相对图片转描述的好处、记忆总结触发条件、量表工具结果预压缩、RAG切片长度、混合检索、Prompt拒答逻辑、CoT、Function Call返回意图还是执行结果、Transformer、MySQL对话记录字段、Redis数据结构、Redis缓存大模型响应、语义相似问题是否命中缓存、分布式Agent会话存储和无重复字符最长子串。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "长表格被切到不同Chunk时如何保留表头信息？",
+          "为什么用视觉Embedding而不是图片转描述再检索？",
+          "记忆总结的触发条件如何设定？",
+          "工具结果超过模型窗口时如何预压缩？",
+          "RAG切片为什么不能过长或过短？",
+          "混合检索是什么，为什么只用向量检索可能不够？",
+          "Prompt中如何设计拒答逻辑？",
+          "Function Call返回的是运行结果还是调用意图？",
+          "分布式Agent中用户Session应该存在哪里？",
+          "手撕无重复字符最长子串。"
+        ]
+      }
+    ],
+    "questions": [
+      "长表格被切到不同Chunk时如何保留表头信息？",
+      "为什么用视觉Embedding而不是图片转描述再检索？",
+      "RAG切片为什么不能过长或过短？",
+      "混合检索是什么，为什么只用向量检索可能不够？",
+      "Prompt中如何设计拒答逻辑？",
+      "分布式Agent中用户Session应该存在哪里？"
+    ],
+    "skills": ["RAG", "多模态检索", "Prompt Engineering", "Function Call", "Transformer", "MySQL", "Redis", "Session"]
+  },
+  {
+    "id": "public-nowcoder-gaode-ai-app-20260423",
+    "title": "高德AI应用开发一面",
+    "company": "高德",
+    "company_type": "大厂",
+    "position": "AI应用开发实习生",
+    "position_type": "AI应用",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/76448605da6e4aee99a394da83d1718f",
+    "publish_time": "2026-04-23",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "一面偏AI应用和编译前端基础，考察代码文本到AST、Agent项目、RAG与Prompt相关基础。",
+    "raw_content": "公开页面推荐区整理：高德AI应用开发一面。可见问题包括自我介绍、从代码文本到AST的过程和底层原理。题目要求说明词法分析、语法分析、token、文法、AST结构，以及AI应用开发相关项目问题。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "从代码文本到抽象语法树的过程是什么？",
+          "词法分析和语法分析分别做什么？",
+          "AST和原始代码最大的区别是什么？",
+          "语言文法在解析中起什么作用？",
+          "AI应用项目如何说明技术链路？"
+        ]
+      }
+    ],
+    "questions": [
+      "从代码文本到抽象语法树的过程是什么？",
+      "词法分析和语法分析分别做什么？",
+      "AST和原始代码最大的区别是什么？",
+      "语言文法在解析中起什么作用？"
+    ],
+    "skills": ["AST", "编译原理", "词法分析", "语法分析", "AI应用", "Agent"]
+  },
+  {
+    "id": "public-nowcoder-byte-llm-algo-20260129",
+    "title": "字节LLM大模型算法实习面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "LLM大模型算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "技术面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/53b73b9d6dfc4234b734dbe64e1a6c79",
+    "publish_time": "2026-01-29",
+    "likes": 4,
+    "collections": 9,
+    "difficulty": "困难",
+    "summary": "技术面围绕生成式重排/召回、DPO、GRPO、Beam Search、强化学习和手撕Transformer展开，算法深度较高。",
+    "raw_content": "公开页面整理：字节LLM大模型算法实习面经。面试问题包括项目介绍、训练样本规模、为什么在重排中做生成式、生成式召回如何改模型结构、是否考虑其他强化学习方法、DPO公式、GRPO、Beam Search、大模型和强化学习理解、手撕Transformer并计算FLOPs和内存开销。",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "项目如何介绍，训练样本大概多少条？",
+          "为什么会想在重排中做生成式？",
+          "如果做生成式召回，模型结构应该如何修改？",
+          "是否考虑过其他强化学习方法？",
+          "DPO公式是什么？",
+          "GRPO了解多少？",
+          "Beam Search怎么做？",
+          "大模型和强化学习了解哪些？",
+          "手撕Transformer并计算FLOPs和内存开销。"
+        ]
+      }
+    ],
+    "questions": [
+      "为什么会想在重排中做生成式？",
+      "如果做生成式召回，模型结构应该如何修改？",
+      "DPO公式是什么？",
+      "GRPO了解多少？",
+      "Beam Search怎么做？",
+      "手撕Transformer并计算FLOPs和内存开销。"
+    ],
+    "skills": ["LLM", "生成式召回", "重排", "DPO", "GRPO", "Beam Search", "Transformer", "FLOPs", "强化学习"]
+  },
+  {
+    "id": "public-nowcoder-tencent-llm-backend-20260316",
+    "title": "鹅厂后台开发LLM方向实习一面",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "后台开发LLM方向实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/53b73b9d6dfc4234b734dbe64e1a6c79",
+    "publish_time": "2026-03-16",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "一面围绕RAG检索、知识图谱、LangGraph、Multi-Agent、网络、数据库索引和MCP/Skills演进展开。",
+    "raw_content": "公开页面推荐区整理：鹅厂后台开发LLM方向实习一面。问题包括实习经历、RAG检索为什么使用Knowledge Graph、关键词/向量/混合检索选择、如何提升Recall、超图缓存如何应用到LLM/LangGraph、Multi-Agent架构、视频通话使用TCP还是UDP、混合索引失效场景、一亿正整数排序、从tools到MCP到Skills的发展趋势，以及字符串最高频字母统计。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "RAG检索为什么使用Knowledge Graph？",
+          "关键词检索、向量检索和混合检索如何选择？",
+          "如何改进检索方式提高Recall？",
+          "超图缓存如何接入LLM/LangGraph实际应用？",
+          "Multi-Agent架构如何设计？",
+          "视频通话更适合TCP还是UDP，为什么？",
+          "举例说明混合索引无法加速查询的情况。",
+          "一亿个正整数最快如何排序？",
+          "为什么有了tools还要MCP和Skills？",
+          "算法：返回字符串中最高频字母和次数。"
+        ]
+      }
+    ],
+    "questions": [
+      "RAG检索为什么使用Knowledge Graph？",
+      "关键词检索、向量检索和混合检索如何选择？",
+      "如何改进检索方式提高Recall？",
+      "Multi-Agent架构如何设计？",
+      "视频通话更适合TCP还是UDP，为什么？",
+      "为什么有了tools还要MCP和Skills？"
+    ],
+    "skills": ["RAG", "Knowledge Graph", "LangGraph", "Multi-Agent", "TCP", "UDP", "MySQL", "MCP", "Skills"]
+  },
+  {
+    "id": "public-nowcoder-gaode-llm-20260225",
+    "title": "高德LLM大模型一面实习面经",
+    "company": "高德",
+    "company_type": "大厂",
+    "position": "LLM大模型实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/53b73b9d6dfc4234b734dbe64e1a6c79",
+    "publish_time": "2026-02-25",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "一面围绕实习、项目、Prompt、MCP、Function Calling、Transformer和意图识别Prompt设计展开，含括号生成代码题。",
+    "raw_content": "公开页面推荐区整理：高德LLM大模型一面。问题包括实习介绍、项目介绍与Prompt拷打、MCP与Function Calling、Transformer架构、业务题中多类别意图识别如何设计Prompt，以及括号生成代码题。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "实习经历如何介绍？",
+          "项目中的Prompt具体怎么写？",
+          "MCP和Function Calling分别是什么？",
+          "Transformer架构如何理解？",
+          "多类别意图识别在不微调模型时如何设计Prompt？",
+          "代码题：括号生成。"
+        ]
+      }
+    ],
+    "questions": [
+      "项目中的Prompt具体怎么写？",
+      "MCP和Function Calling分别是什么？",
+      "Transformer架构如何理解？",
+      "多类别意图识别在不微调模型时如何设计Prompt？",
+      "代码题：括号生成。"
+    ],
+    "skills": ["Prompt Engineering", "MCP", "Function Calling", "Transformer", "意图识别", "算法"]
+  },
+  {
+    "id": "public-nowcoder-mihoyo-llm-algo-20260310",
+    "title": "米哈游LLM算法实习面经",
+    "company": "米哈游",
+    "company_type": "中厂",
+    "position": "LLM算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "技术面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/53b73b9d6dfc4234b734dbe64e1a6c79",
+    "publish_time": "2026-03-10",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "面试强度较高，重点考察项目数据、自动化样本生成、SFT有效数据、LoRA对比、Transformer、多头注意力、损失函数和过拟合。",
+    "raw_content": "公开页面推荐区整理：米哈游LLM算法实习面经。问题覆盖项目背景与分工、数据来源、优化目标、自动化生成样本、样本正确性、CoT错误逻辑、数据清洗后的SFT有效数据、LoRA和其他微调算法对比、微调效果评估、LLM结构、Transformer、多头注意力公式、缩放原因、Encoder/Decoder并行性、损失函数、优化算法、过拟合、Dropout、重复生成和幻觉问题。",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "项目数据来源是什么，如何确定优化目标？",
+          "自动化生成样本如何保证正确性？",
+          "数据清洗后用于SFT的有效数据量是多少？",
+          "除LoRA外是否对比过其他微调算法？",
+          "如何评价微调效果，测试集比例和准确率如何？",
+          "Transformer整体结构是什么？",
+          "多头注意力数学公式如何写？",
+          "为什么除以sqrt(dk)，对梯度有什么影响？",
+          "大模型训练通常使用什么损失函数？",
+          "幻觉问题的工程解决方案有哪些？"
+        ]
+      }
+    ],
+    "questions": [
+      "自动化生成样本如何保证正确性？",
+      "数据清洗后用于SFT的有效数据量是多少？",
+      "如何评价微调效果，测试集比例和准确率如何？",
+      "Transformer整体结构是什么？",
+      "为什么除以sqrt(dk)，对梯度有什么影响？",
+      "幻觉问题的工程解决方案有哪些？"
+    ],
+    "skills": ["LLM", "SFT", "LoRA", "CoT", "Transformer", "多头注意力", "Dropout", "幻觉治理", "数据清洗"]
+  },
+  {
+    "id": "public-nowcoder-tencent-algo-intern-20220119",
+    "title": "腾讯搜广推算法实习一二面",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "算法工程师实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353159128283553792",
+    "publish_time": "2022-01-27",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "腾讯算法日常实习围绕搜广推项目、论文比赛、机器学习基础和业务场景展开，一面含颜色分类代码题。",
+    "raw_content": "公开页面整理：腾讯搜广推算法实习一二面。一面包括LeetCode颜色分类、CIKM论文、微信大数据比赛、MMOE任务加权、过拟合、Dropout预测处理、BN/LN区别、SVM损失函数、数据增强和Mixup。二面无Coding，继续深挖论文、比赛和机器学习方法，要求介绍LR、SVM、GBDT、XGBoost和LightGBM。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "LeetCode颜色分类如何实现？",
+          "CIKM论文的idea是否有创新？",
+          "MMOE如何考虑不同任务之间的加权？",
+          "解决过拟合的方法有哪些？",
+          "Dropout在预测阶段如何处理？",
+          "BN和LN有什么区别？",
+          "SVM损失函数是什么？",
+          "Mixup数据增强如何理解？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "分类问题通常使用什么损失函数？",
+          "LR、SVM、GBDT、XGBoost、LightGBM分别如何介绍？",
+          "比赛特征和模型方案如何展开？"
+        ]
+      }
+    ],
+    "questions": [
+      "MMOE如何考虑不同任务之间的加权？",
+      "解决过拟合的方法有哪些？",
+      "BN和LN有什么区别？",
+      "SVM损失函数是什么？",
+      "LR、SVM、GBDT、XGBoost、LightGBM分别如何介绍？"
+    ],
+    "skills": ["推荐算法", "MMOE", "SVM", "GBDT", "XGBoost", "LightGBM", "BN", "LN", "Mixup"]
+  },
+  {
+    "id": "public-nowcoder-byte-algo-intern-20220124",
+    "title": "字节搜广推算法实习一二三面",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "算法工程师实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353159128283553792",
+    "publish_time": "2022-01-27",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "字节算法实习三轮围绕论文比赛和算法题展开，也考察离散化、深浅拷贝、进程线程、Python版本差异和DeepFM/FM/FFM。",
+    "raw_content": "公开页面整理：字节搜广推算法实习一二三面。一面包含路径总和、CIKM论文、微信大数据比赛、连续特征离散化、深拷贝和浅拷贝。二面包含组合计数题、论文比赛、进程与线程、Python range/xrange。三面包含合并两个有序链表、论文比赛和DeepFM/FM/FFM区别。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "算法：路径总和如何做？",
+          "除了KMeans外还有哪些连续特征离散化方法？",
+          "深拷贝和浅拷贝有什么区别？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "打10枪总分大于等于90的组合数如何计算？",
+          "进程和线程有什么区别？",
+          "Python range和xrange有什么区别？"
+        ]
+      },
+      {
+        "round": "三面",
+        "questions": [
+          "合并两个有序链表。",
+          "DeepFM、FM、FFM有什么区别？"
+        ]
+      }
+    ],
+    "questions": [
+      "除了KMeans外还有哪些连续特征离散化方法？",
+      "深拷贝和浅拷贝有什么区别？",
+      "打10枪总分大于等于90的组合数如何计算？",
+      "进程和线程有什么区别？",
+      "DeepFM、FM、FFM有什么区别？"
+    ],
+    "skills": ["推荐算法", "DeepFM", "FM", "FFM", "KMeans", "Python", "进程线程", "算法"]
+  },
+  {
+    "id": "public-nowcoder-ant-backend-20210412",
+    "title": "蚂蚁后端暑期实习一二面",
+    "company": "蚂蚁",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353157795845447680",
+    "publish_time": "2021-04-12",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "蚂蚁后端两轮重点考察项目、进程通信、外部排序、C++编译、限流器、微服务集群、协议扩展性和海量数据TopK。",
+    "raw_content": "公开页面整理：蚂蚁后端暑期实习一二面。一面约1小时，包括项目细节、进程间通信方式、外部排序、C++编译过程和限流器算法。二面约1小时20分钟，追问实习需求目标、项目微服务集群问题、通信协议扩展性、SQL，以及几十亿条消费记录中找消费总额最高的10个人。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "项目细节如何介绍？",
+          "进程间通信方式有哪些？",
+          "外部排序如何做？",
+          "C++编译过程是什么？",
+          "算法：实现一个限流器。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "实习需求的目的是什么，有没有更好的实现方式？",
+          "微服务做成集群会有什么问题，如何解决？",
+          "如何让通信协议具备扩展性？",
+          "几十亿消费记录如何找总额最高的10个人？"
+        ]
+      }
+    ],
+    "questions": [
+      "进程间通信方式有哪些？",
+      "外部排序如何做？",
+      "C++编译过程是什么？",
+      "微服务做成集群会有什么问题，如何解决？",
+      "如何让通信协议具备扩展性？",
+      "几十亿消费记录如何找总额最高的10个人？"
+    ],
+    "skills": ["Java", "C++", "进程通信", "外部排序", "限流", "微服务", "协议设计", "TopK"]
+  },
+  {
+    "id": "public-nowcoder-meituan-backend-20210412",
+    "title": "美团后端暑期实习三面",
+    "company": "美团",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353157795845447680",
+    "publish_time": "2021-04-12",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "美团后端一面偏Redis、MyBatis、MySQL、Spring事务和锁，二面偏估算与海量IP交集，三面偏项目和实习经历。",
+    "raw_content": "公开页面整理：美团后端暑期实习三面。一面约50分钟，问Redis数据结构和线程模型、MyBatis缓存、深度分页、普通索引和唯一索引性能差异、Spring事务、用户态/内核态、MySQL执行select过程、ReentrantLock和synchronized区别。二面约20分钟，问上海一天网络流量估算、两个10亿IP文件求交集。三面约30分钟，主要聊项目、实习经历和到岗时间。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "Redis有哪些数据结构，底层如何实现？",
+          "Redis线程模型是什么？",
+          "MyBatis一级缓存和二级缓存是什么？",
+          "深度分页问题如何优化？",
+          "普通索引和唯一索引性能差异是什么？",
+          "Spring事务如何理解？",
+          "用户态和内核态有什么区别？",
+          "MySQL执行select的过程是什么？",
+          "ReentrantLock和synchronized有什么区别？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "如何估算上海一天的网络流量？",
+          "两个10亿IP文件如何找交集？"
+        ]
+      }
+    ],
+    "questions": [
+      "Redis有哪些数据结构，底层如何实现？",
+      "Redis线程模型是什么？",
+      "深度分页问题如何优化？",
+      "MySQL执行select的过程是什么？",
+      "ReentrantLock和synchronized有什么区别？",
+      "两个10亿IP文件如何找交集？"
+    ],
+    "skills": ["Redis", "MyBatis", "MySQL", "Spring", "ReentrantLock", "synchronized", "海量数据", "估算题"]
+  },
+  {
+    "id": "public-nowcoder-byte-backend-20210412",
+    "title": "字节后端暑期实习一二面",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353157795845447680",
+    "publish_time": "2021-04-12",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "字节后端两轮偏算法、操作系统和网络，部门主要用Go，Java问题较少。",
+    "raw_content": "公开页面整理：字节后端暑期实习一二面。一面约1小时，算法题为输出右侧第一个更大元素，同时问进程调度算法、内存管理算法、LRU实现、OSI模型、三次握手四次挥手和路由转发。二面约1小时，算法题为计算根号2精确到小数点后10位。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "给定数组，如何输出每个元素右侧第一个更大的数？",
+          "进程调度算法有哪些？",
+          "内存管理算法有哪些？",
+          "LRU如何实现？",
+          "OSI模型是什么？",
+          "三次握手和四次挥手如何理解？",
+          "路由转发时会做哪些事情？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "如何计算根号2并精确到小数点后10位？"
+        ]
+      }
+    ],
+    "questions": [
+      "给定数组，如何输出每个元素右侧第一个更大的数？",
+      "进程调度算法有哪些？",
+      "内存管理算法有哪些？",
+      "LRU如何实现？",
+      "三次握手和四次挥手如何理解？",
+      "如何计算根号2并精确到小数点后10位？"
+    ],
+    "skills": ["Go", "操作系统", "计算机网络", "LRU", "单调栈", "算法", "内存管理"]
+  },
+  {
+    "id": "public-nowcoder-didi-backend-20210412",
+    "title": "滴滴后端实习一二面",
+    "company": "滴滴",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353157795845447680",
+    "publish_time": "2021-04-12",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "滴滴后端一二面效率较高，考察数组交集、SQL、中序遍历、GC算法和protobuf原理。",
+    "raw_content": "公开页面整理：滴滴后端实习一二面连面。一面包括两个数组交集算法和SQL。二面包括中序遍历、GC算法及比较，以及项目中用到的protobuf原理。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "算法：计算两个数组的交集。",
+          "SQL题如何写？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "中序遍历如何写递归和迭代版本？",
+          "GC算法有哪些，如何比较？",
+          "protobuf原理是什么？"
+        ]
+      }
+    ],
+    "questions": [
+      "算法：计算两个数组的交集。",
+      "中序遍历如何写递归和迭代版本？",
+      "GC算法有哪些，如何比较？",
+      "protobuf原理是什么？"
+    ],
+    "skills": ["Go", "SQL", "二叉树", "GC", "protobuf", "算法"]
+  },
+  {
+    "id": "public-nowcoder-huawei-backend-20210412",
+    "title": "华为后端实习一面",
+    "company": "华为",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353157795845447680",
+    "publish_time": "2021-04-12",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "华为一面约50分钟，围绕项目、操作系统、Shell执行流程、protobuf、Java NIO和计算器算法题展开。",
+    "raw_content": "公开页面整理：华为后端实习一面约50分钟。问题包括介绍项目、操作系统知识、Shell中运行可执行文件的底层流程、protobuf原理、Java NIO实现，以及写一个支持加减乘除且校验输入合法性的计算器。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "项目如何介绍？",
+          "操作系统知识如何系统说明？",
+          "Shell运行可执行文件的底层流程是什么？",
+          "protobuf原理是什么？",
+          "Java NIO如何实现？",
+          "算法：实现只含加减乘除且校验合法性的计算器。"
+        ]
+      }
+    ],
+    "questions": [
+      "Shell运行可执行文件的底层流程是什么？",
+      "protobuf原理是什么？",
+      "Java NIO如何实现？",
+      "算法：实现只含加减乘除且校验合法性的计算器。"
+    ],
+    "skills": ["Java", "操作系统", "Shell", "protobuf", "NIO", "算法"]
+  },
+  {
+    "id": "public-nowcoder-tencent-backend-20210412",
+    "title": "腾讯后端实习一二三面",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/353157795845447680",
+    "publish_time": "2021-04-12",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "腾讯后端三面覆盖滑动窗口、快排、回文链表、进程调度、内存管理、Redis、IO多路复用和文件传输协议设计。",
+    "raw_content": "公开页面整理：腾讯后端实习三面。部门主要用C++，因此Java问题较少。一面问滑动窗口最大值、进程调度、内存管理和伙伴算法。二面问快排、项目、Redis数据结构和实现、IO多路复用。三面问回文链表、设计传输大/小文件的网络协议、Java volatile和C++ volatile、非阻塞IO与IO多路复用。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "算法：滑动窗口最大值。",
+          "进程调度机制与算法有哪些？",
+          "内存管理机制与算法有哪些？",
+          "伙伴算法是什么？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "算法：写一个快排。",
+          "Redis数据结构和实现是什么？",
+          "IO多路复用模型有哪些？"
+        ]
+      },
+      {
+        "round": "三面",
+        "questions": [
+          "算法：判断链表是否为回文链表。",
+          "如何设计一个传输大文件和小文件的网络协议？",
+          "Java volatile和C++ volatile有什么区别？",
+          "非阻塞IO和IO多路复用有什么区别？"
+        ]
+      }
+    ],
+    "questions": [
+      "滑动窗口最大值如何实现？",
+      "进程调度机制与算法有哪些？",
+      "伙伴算法是什么？",
+      "Redis数据结构和实现是什么？",
+      "如何设计一个传输大文件和小文件的网络协议？",
+      "非阻塞IO和IO多路复用有什么区别？"
+    ],
+    "skills": ["C++", "Redis", "IO多路复用", "操作系统", "网络协议", "volatile", "链表", "快排"]
+  },
+  {
+    "id": "public-nowcoder-alimama-ad-algo-20210415",
+    "title": "阿里妈妈搜索广告算法实习三轮",
+    "company": "阿里",
+    "company_type": "大厂",
+    "position": "搜索广告算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/617514",
+    "publish_time": "2021-04-15",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "阿里妈妈算法面试注重基础和简历，包含多道算法、概率题、广告投放建模、样本构建、Loss选择和论文项目细节。",
+    "raw_content": "公开搜索结果整理：阿里妈妈搜索广告算法团队实习。流程包括一面90分钟、二面45分钟、三面37分钟。一面包含括号匹配、无序数组TopK最大有序子序列、概率题和项目细节。二面包含二叉树最下层最左节点、大数乘法、丑数和论文项目。三面是广告投放开放题，问样本构建、建模、输出、Loss选择、为什么交叉熵适合分类，并含快排和矩阵面积O(1)、E[max(A,B)]概率题。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "算法：括号匹配。",
+          "算法：找无序数组中TopK最大有序子序列。",
+          "项目细节如何展开？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "算法：二叉树最下层最左节点。",
+          "算法：大数乘法。",
+          "算法：丑数。"
+        ]
+      },
+      {
+        "round": "三面",
+        "questions": [
+          "广告投放问题如何构建Sample？",
+          "广告投放如何建模，输出是什么？",
+          "Loss用什么，为什么分类问题用交叉熵？",
+          "快排如何避免最坏O(n^2)？",
+          "两个均匀分布变量的max期望如何求？"
+        ]
+      }
+    ],
+    "questions": [
+      "广告投放问题如何构建Sample？",
+      "广告投放如何建模，输出是什么？",
+      "Loss用什么，为什么分类问题用交叉熵？",
+      "快排如何避免最坏O(n^2)？",
+      "两个均匀分布变量的max期望如何求？"
+    ],
+    "skills": ["广告算法", "推荐算法", "TopK", "交叉熵", "快排", "概率", "二叉树", "大数乘法"]
+  },
+  {
+    "id": "public-nowcoder-nlp-multi-company-20220319",
+    "title": "NLP日常/暑期实习多公司面经",
+    "company": "多家公司",
+    "company_type": "大厂",
+    "position": "NLP算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "多轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/868221",
+    "publish_time": "2022-03-19",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "多家公司NLP实习面经总结，面试核心围绕项目、BERT/Transformer/Attention、句子表示、对比学习和业务知识。",
+    "raw_content": "公开搜索结果整理：NLP日常/暑期实习多公司面经，涉及字节、阿里、腾讯、美团、百度、虾皮等。作者总结项目是重中之重，常见基础包括BERT、Transformer、Attention、Word2Vec，以及和项目相关的Sentence-BERT、BERT白化、对比学习。不同部门会追问多语言预训练、QA、知识图谱和信息抽取等业务相关知识。",
+    "structured_questions": [
+      {
+        "round": "综合面试",
+        "questions": [
+          "BERT、Transformer、Attention、Word2Vec如何理解？",
+          "项目中句子表示如何做？",
+          "Sentence-BERT和BERT白化是什么？",
+          "对比学习在项目中如何使用？",
+          "多语言预训练了解多少？",
+          "QA系统如何设计？",
+          "知识图谱和信息抽取有什么常见方法？"
+        ]
+      }
+    ],
+    "questions": [
+      "BERT、Transformer、Attention、Word2Vec如何理解？",
+      "Sentence-BERT和BERT白化是什么？",
+      "对比学习在项目中如何使用？",
+      "多语言预训练了解多少？",
+      "QA系统如何设计？",
+      "知识图谱和信息抽取有什么常见方法？"
+    ],
+    "skills": ["NLP", "BERT", "Transformer", "Attention", "Word2Vec", "Sentence-BERT", "对比学习", "知识图谱", "信息抽取"]
+  },
+  {
+    "id": "public-blog-haoweilai-llm-202404",
+    "title": "好未来大模型面经",
+    "company": "好未来",
+    "company_type": "中厂",
+    "position": "大模型算法实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "技术面",
+    "source_platform": "个人博客",
+    "source_url": "https://www.skycaiji.com/aigc/ai21246.html",
+    "publish_time": "2024-04-08",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "好未来大模型面试覆盖项目模块、组合总和、解码策略、T5/BERT区别、Self-Attention、RAG、LLaMA结构、RLHF和微调。",
+    "raw_content": "公开博客整理：好未来大模型面经。问题包括自我介绍、项目具体模块细节、手撕组合总和且无重复、解码策略如贪心算法和随机采样、T5模型和BERT区别、Self-Attention、大模型RAG、LLaMA具体结构、RLHF技术，以及是否微调过大模型。",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "项目具体模块细节如何说明？",
+          "手撕组合总和且无重复。",
+          "常见解码策略有哪些？",
+          "T5模型和BERT有什么区别？",
+          "Self-Attention如何理解？",
+          "RAG如何设计？",
+          "LLaMA具体结构是什么？",
+          "RLHF技术流程是什么？",
+          "是否微调过大模型，如何讲？"
+        ]
+      }
+    ],
+    "questions": [
+      "常见解码策略有哪些？",
+      "T5模型和BERT有什么区别？",
+      "Self-Attention如何理解？",
+      "RAG如何设计？",
+      "LLaMA具体结构是什么？",
+      "RLHF技术流程是什么？"
+    ],
+    "skills": ["RAG", "T5", "BERT", "Self-Attention", "LLaMA", "RLHF", "解码策略", "算法"]
+  },
+  {
+    "id": "public-6aiq-byte-nlp-202003",
+    "title": "字节NLP算法工程师实习一二面",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "NLP算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "个人博客",
+    "source_url": "https://www.6aiq.com/article/1583735561913",
+    "publish_time": "2020-03-09",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "字节NLP算法两轮围绕实习、竞赛、XGBoost/LGB/GBDT、Attention、Transformer、BERT、CRF和经典算法题展开。",
+    "raw_content": "公开博客整理：头条/字节NLP算法工程师实习面经。一面约60分钟，问实习难点、XGBoost/LGB/GBDT区别、一阶二阶优化器、Attention和Self-Attention、Transformer与BERT细节、过拟合、标签平滑、交叉熵、相对熵、Bagging/Boosting、偏差方差、CRF/HMM、维特比和Beam Search复杂度，编程题为编辑距离和完全二叉树节点数。二面约60分钟，继续深挖实习、竞赛、开源代码阅读和XGBoost/LGB生长策略。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "XGBoost、LGB、GBDT有什么区别？",
+          "一阶优化器和二阶优化器如何理解？",
+          "Attention和Self-Attention如何实现？",
+          "Transformer和BERT有哪些细节？",
+          "过拟合如何解决，标签平滑如何做？",
+          "交叉熵和相对熵有什么区别？",
+          "CRF和HMM关系是什么？",
+          "维特比和Beam Search复杂度如何分析？",
+          "算法：编辑距离。",
+          "算法：完全二叉树节点个数。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "实习和竞赛如何深挖？",
+          "开源代码阅读情况如何？",
+          "XGBoost和LGB的生长策略是什么？"
+        ]
+      }
+    ],
+    "questions": [
+      "XGBoost、LGB、GBDT有什么区别？",
+      "Attention和Self-Attention如何实现？",
+      "Transformer和BERT有哪些细节？",
+      "CRF和HMM关系是什么？",
+      "维特比和Beam Search复杂度如何分析？",
+      "算法：编辑距离。"
+    ],
+    "skills": ["NLP", "XGBoost", "LightGBM", "GBDT", "Transformer", "BERT", "CRF", "HMM", "编辑距离"]
+  },
+  {
+    "id": "public-6aiq-tencent-nlp-202003",
+    "title": "腾讯NLP算法工程师实习面经",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "NLP算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "多轮",
+    "source_platform": "个人博客",
+    "source_url": "https://www.6aiq.com/article/1583735561913",
+    "publish_time": "2020-03-09",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "腾讯NLP实习面经围绕实习、竞赛、Transformer/BERT、传统机器学习和NLP序列模型展开，强调项目表达。",
+    "raw_content": "公开博客整理：腾讯NLP算法工程师实习面经，来源文章聚合头条和腾讯NLP实习经历。候选人背景为NLP实习、NLP比赛和数据挖掘比赛。面试高频点包括实习难点、竞赛方案、XGBoost/LGB/GBDT、Attention、Transformer、BERT、过拟合、标签平滑、交叉熵、CRF、HMM、维特比和Beam Search等。",
+    "structured_questions": [
+      {
+        "round": "综合面试",
+        "questions": [
+          "NLP实习项目的难点和收获是什么？",
+          "竞赛方案如何设计和复盘？",
+          "XGBoost、LGB、GBDT如何比较？",
+          "Transformer和BERT细节如何说明？",
+          "过拟合和标签平滑如何处理？",
+          "CRF和HMM有什么关系？",
+          "Beam Search和维特比有什么区别？"
+        ]
+      }
+    ],
+    "questions": [
+      "NLP实习项目的难点和收获是什么？",
+      "XGBoost、LGB、GBDT如何比较？",
+      "Transformer和BERT细节如何说明？",
+      "过拟合和标签平滑如何处理？",
+      "CRF和HMM有什么关系？",
+      "Beam Search和维特比有什么区别？"
+    ],
+    "skills": ["NLP", "Transformer", "BERT", "XGBoost", "LightGBM", "CRF", "HMM", "Beam Search"]
+  },
+  {
+    "id": "public-nowcoder-cpp-byte-intern-202007",
+    "title": "字节C++暑期实习面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "C++后端实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "3轮",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/403247",
+    "publish_time": "2020-07-01",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "字节C++暑期实习三轮中，一面偏网络、操作系统和算法，二面偏项目场景设计，三面有转岗后继续技术考察。",
+    "raw_content": "公开搜索结果整理：C++暑期实习面经中的字节部分。一面因字节部门使用Go，C++知识问得较少，更多考网络和操作系统基础，随后是算法题，包括设计Cache和链表题。二面主要看项目并出浏览器渲染相关场景设计题，要求用数据结构解释方案并不断调整，之后继续算法题。三面转岗后继续面试。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "网络和操作系统基础如何系统说明？",
+          "如何设计一个Cache？",
+          "链表Easy题如何处理边界？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "浏览器渲染场景如何设计数据结构方案？",
+          "项目中遇到的场景题如何分层建模？",
+          "算法题如何在压力下完成？"
+        ]
+      }
+    ],
+    "questions": [
+      "网络和操作系统基础如何系统说明？",
+      "如何设计一个Cache？",
+      "链表Easy题如何处理边界？",
+      "浏览器渲染场景如何设计数据结构方案？"
+    ],
+    "skills": ["C++", "Go", "计算机网络", "操作系统", "Cache", "链表", "场景设计"]
+  },
+  {
+    "id": "public-nowcoder-byte-backend-redis-20210531",
+    "title": "字节后端实习一面Redis与MySQL",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/657045",
+    "publish_time": "2021-05-31",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "字节后端一面强烈围绕Redis、MySQL和缓存一致性展开，项目准备不足会被持续追问。",
+    "raw_content": "公开搜索结果整理：字节后端实习一面。流程包括自我介绍、项目介绍和Redis/MySQL拷打。问题包括为什么用Redis、Redis持久化、RDB/AOF区别与复制流程、Redis主处理线程之外的线程、删除Key策略、Redis集群和哨兵监控、本地缓存/Redis/MySQL如何更新避免脏读、SQL执行流程、MySQL事务隔离级别、MVCC、UndoLog和幻读。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "为什么使用Redis？",
+          "Redis持久化方式有哪些，RDB和AOF区别是什么？",
+          "RDB和AOF复制流程是什么？",
+          "Redis除了主处理线程还有哪些线程？",
+          "Redis删除Key策略有哪些？",
+          "Redis集群和哨兵如何监控集群状况？",
+          "本地缓存、Redis、MySQL如何更新以避免脏读？",
+          "SQL执行流程是什么？",
+          "MySQL事务隔离级别和MVCC如何理解？"
+        ]
+      }
+    ],
+    "questions": [
+      "Redis持久化方式有哪些，RDB和AOF区别是什么？",
+      "Redis除了主处理线程还有哪些线程？",
+      "Redis删除Key策略有哪些？",
+      "本地缓存、Redis、MySQL如何更新以避免脏读？",
+      "SQL执行流程是什么？",
+      "MySQL事务隔离级别和MVCC如何理解？"
+    ],
+    "skills": ["Redis", "MySQL", "RDB", "AOF", "缓存一致性", "SQL", "MVCC", "UndoLog"]
+  },
+  {
+    "id": "public-blog-aigc-multimodal-bytedance-20240328",
+    "title": "字节暑期多模态算法面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "多模态算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "个人博客",
+    "source_url": "https://www.skycaiji.com/aigc/ai21246.html",
+    "publish_time": "2024-03-28",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "字节多模态算法暑期面试围绕NeurIPS论文、Transformer、位置编码、LLaMA RoPE、推荐实习和本科项目展开。",
+    "raw_content": "公开博客整理：字节暑期实习多模态算法面经。一面约60分钟，没有自我介绍，直接介绍NeurIPS论文并穿插提问，问Transformer整体结构、位置编码、LLaMA旋转位置编码、平方根牛顿迭代、字符串旋转判断、快手推荐算法实习、NeurIPS论文是否可结合推荐、本科负荷预测项目。二面继续自我介绍和项目讨论。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "NeurIPS论文如何介绍？",
+          "Transformer整体结构是什么？",
+          "有哪些位置编码方式？",
+          "LLaMA中的RoPE如何理解？",
+          "算法：牛顿迭代求平方根。",
+          "算法：判断字符串能否由另一个字符串旋转得到。",
+          "推荐算法实习做了哪些工作？",
+          "论文方法能否与推荐业务结合？"
+        ]
+      }
+    ],
+    "questions": [
+      "Transformer整体结构是什么？",
+      "有哪些位置编码方式？",
+      "LLaMA中的RoPE如何理解？",
+      "算法：牛顿迭代求平方根。",
+      "算法：判断字符串能否由另一个字符串旋转得到。",
+      "论文方法能否与推荐业务结合？"
+    ],
+    "skills": ["多模态", "Transformer", "位置编码", "RoPE", "LLaMA", "推荐算法", "牛顿迭代", "算法"]
+  }
+]

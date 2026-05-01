@@ -1,0 +1,450 @@
+[
+  {
+    "id": "public-nowcoder-tencent-ai-backend-20260424",
+    "title": "腾讯AI应用开发后端实习生Agent面经",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "AI应用开发后端实习生",
+    "position_type": "AI应用",
+    "type": "实习",
+    "interview_rounds": "技术面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/878600528970735616",
+    "publish_time": "2026-04-24",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "技术面约55分钟，重点围绕AI应用后端项目、多Agent编排、失败重试、RAG热更新和资金安全场景设计展开。",
+    "raw_content": "公开页面整理：腾讯AI应用开发后端实习生技术面，难度约4星。主要考察AI应用后端项目深挖、多Agent编排、Agent失败或中断处理、金融场景中的超时与资金安全、RAG知识库不停服更新、设计模式和DFS代码题。",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "项目是否有正式用户使用，为什么没有上线？",
+          "多Agent如何编排，具体流程是什么？",
+          "训练样本从哪里来，是否做过模型调优？",
+          "Agent失败或中断如何处理，重试如何保证安全？",
+          "跨境汇款场景中Agent超时或失败如何保证资金安全？",
+          "RAG知识库如何不停服更新？",
+          "手撕岛屿最大面积DFS。"
+        ]
+      }
+    ],
+    "questions": [
+      "多Agent如何编排，具体流程是什么？",
+      "Agent失败或中断如何处理，重试如何保证安全？",
+      "跨境汇款场景中Agent超时或失败如何保证资金安全？",
+      "RAG知识库如何不停服更新？",
+      "手撕岛屿最大面积DFS。"
+    ],
+    "skills": ["Agent", "RAG", "后端工程", "DFS", "设计模式", "系统设计"]
+  },
+  {
+    "id": "public-nowcoder-tencent-java-agent-20260423",
+    "title": "腾讯Java后端与AI Agent二面",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "后端开发实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "二面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/878600528970735616",
+    "publish_time": "2026-04-23",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "二面以Java后端底层为主，延伸到IO多路复用、网络状态和AI Agent上下文管理，基础面较宽。",
+    "raw_content": "公开页面整理：腾讯二面，技术栈包括Java、Spring、JVM、volatile、select/poll/epoll、AI Agent和Transformer。问题覆盖IOC、AOP、代理、循环依赖、volatile、JVM内存、GC监控、IO多路复用、TIME_WAIT/CLOSE_WAIT、Agent与传统大模型区别、上下文工程和Transformer架构。",
+    "structured_questions": [
+      {
+        "round": "二面",
+        "questions": [
+          "Spring IOC核心机制和对象生命周期是什么？",
+          "AOP的核心价值和实现方式是什么？",
+          "JDK动态代理和CGLIB动态代理有什么区别？",
+          "Spring如何通过三级缓存处理循环依赖？",
+          "volatile关键字的作用是什么？",
+          "select、poll、epoll的原理和优缺点是什么？",
+          "AI Agent和传统大模型问答的区别是什么？",
+          "Agent上下文工程和记忆管理有什么关系？",
+          "Transformer架构如何理解？"
+        ]
+      }
+    ],
+    "questions": [
+      "Spring IOC核心机制和对象生命周期是什么？",
+      "Spring如何通过三级缓存处理循环依赖？",
+      "volatile关键字的作用是什么？",
+      "select、poll、epoll的原理和优缺点是什么？",
+      "AI Agent和传统大模型问答的区别是什么？",
+      "Transformer架构如何理解？"
+    ],
+    "skills": ["Java", "Spring", "JVM", "volatile", "IO多路复用", "Agent", "Transformer", "计算机网络"]
+  },
+  {
+    "id": "public-nowcoder-baidu-llm-backend-20231215",
+    "title": "百度大模型平台后端实习一面",
+    "company": "百度",
+    "company_type": "大厂",
+    "position": "大模型平台后端实习生",
+    "position_type": "后端",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/564947770604281856",
+    "publish_time": "2023-12-15",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "一面大部分围绕实习项目和后端基础，兼顾Prompt优化、SFT、Raft、网络、C++和链表手撕。",
+    "raw_content": "公开页面整理：百度大模型平台后端实习一面。流程包括自我介绍、ACM经历、实习经历、腾讯实习项目深挖、Prompt优化、SFT优化、Raft协议、网络五层模型、WebSocket、智能指针、C++多态、优先队列和区间反转单链表。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "如何介绍ACM经历和第一段实习经历？",
+          "腾讯实习项目如何深挖？",
+          "Prompt优化有哪些经验？",
+          "SFT微调有哪些优化方法？",
+          "Raft协议如何处理网络分区导致任期号增加？",
+          "计算机网络五层模型是什么？",
+          "WebSocket协议如何理解？",
+          "智能指针内部实现思路是什么？",
+          "C++多态如何理解？",
+          "手撕单链表区间反转。"
+        ]
+      }
+    ],
+    "questions": [
+      "Prompt优化有哪些经验？",
+      "SFT微调有哪些优化方法？",
+      "Raft协议如何处理网络分区导致任期号增加？",
+      "WebSocket协议如何理解？",
+      "智能指针内部实现思路是什么？",
+      "手撕单链表区间反转。"
+    ],
+    "skills": ["Prompt Engineering", "SFT", "Raft", "计算机网络", "WebSocket", "C++", "链表", "Python"]
+  },
+  {
+    "id": "public-nowcoder-ant-agent-java-20260430",
+    "title": "蚂蚁智能体与大模型暑期实习一面",
+    "company": "蚂蚁",
+    "company_type": "大厂",
+    "position": "智能体与大模型实习生",
+    "position_type": "AI应用",
+    "type": "实习",
+    "interview_rounds": "一面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/feed/main/detail/12fbab6848d94244a4b65ef7bc6a8ac4?urlSource=home-api",
+    "publish_time": "2026-04-30",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "一面约1小时，候选人从Java后端被转到智能体与大模型方向，问题仍以后端基础和AI审核准确性为主。",
+    "raw_content": "公开页面整理：蚂蚁智能体与大模型暑期实习一面。候选人原投Java后端，被转到智能体与大模型方向。面试时长约1小时，问题包括英文自我介绍、JVM内存区域、Redis项目作用、垃圾回收策略、MySQL索引、ThreadLocal内存泄漏、数据库与ES一致性、RocketMQ事务消息和AI审核准确性。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "英文自我介绍如何表达？",
+          "JVM内存区域如何划分？",
+          "Redis在项目中的作用是什么？",
+          "为什么区分新生代和老年代？当前Java版本GC算法有什么缺点？",
+          "MySQL数据库索引原理是什么？",
+          "ThreadLocal原理、内存泄漏和排查方式是什么？",
+          "数据库与ES数据一致性如何保证？",
+          "RocketMQ事务消息是什么？",
+          "AI审核如何保证准确性？"
+        ]
+      }
+    ],
+    "questions": [
+      "JVM内存区域如何划分？",
+      "Redis在项目中的作用是什么？",
+      "MySQL数据库索引原理是什么？",
+      "ThreadLocal原理、内存泄漏和排查方式是什么？",
+      "数据库与ES数据一致性如何保证？",
+      "RocketMQ事务消息是什么？",
+      "AI审核如何保证准确性？"
+    ],
+    "skills": ["Java", "JVM", "Redis", "MySQL", "ThreadLocal", "RocketMQ", "ES", "AI审核"]
+  },
+  {
+    "id": "public-nowcoder-baidu-multimodal-20260422",
+    "title": "百度多模态算法实习生日常面试",
+    "company": "百度",
+    "company_type": "大厂",
+    "position": "多模态算法实习生",
+    "position_type": "算法",
+    "type": "实习",
+    "interview_rounds": "技术面",
+    "source_platform": "牛客",
+    "source_url": "https://www.nowcoder.com/discuss/878600528970735616",
+    "publish_time": "2026-04-22",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "日常实习技术面聚焦LLM和多模态项目，重点考察LoRA、DPO、模型评测、Prompt工程和代码能力。",
+    "raw_content": "公开页面整理：百度多模态算法实习生技术面，难度约4星，有代码题。问题包括实习经历深挖、LLM项目背景和目标、LoRA微调不收敛或格式损失、LoRA alpha强弱、灾难性遗忘、模型评测指标、DPO偏好对齐、多模态大模型微调、Prompt工程和非Hot100算法题。",
+    "structured_questions": [
+      {
+        "round": "技术面",
+        "questions": [
+          "LLM项目的背景、动机和目标是什么？",
+          "使用LoRA微调时如何处理不收敛或格式损失？",
+          "LoRA alpha过强或过弱会有什么影响？",
+          "LoRA增量训练遇到灾难性遗忘如何解决？",
+          "模型性能好坏有哪些评测指标？",
+          "DPO偏好数据和reward如何选择？",
+          "是否微调过多模态大模型？",
+          "Prompt Engineering项目如何展开？",
+          "手撕非LeetCode Hot100算法题。"
+        ]
+      }
+    ],
+    "questions": [
+      "使用LoRA微调时如何处理不收敛或格式损失？",
+      "LoRA alpha过强或过弱会有什么影响？",
+      "LoRA增量训练遇到灾难性遗忘如何解决？",
+      "模型性能好坏有哪些评测指标？",
+      "DPO偏好数据和reward如何选择？",
+      "是否微调过多模态大模型？"
+    ],
+    "skills": ["LLM", "LoRA", "DPO", "多模态大模型", "Prompt Engineering", "模型评测", "算法"]
+  },
+  {
+    "id": "public-zhihu-ali-qwen-lab-20250303",
+    "title": "阿里通义实验室大语言模型面经",
+    "company": "阿里",
+    "company_type": "大厂",
+    "position": "大语言模型算法工程师",
+    "position_type": "大模型",
+    "type": "校招",
+    "interview_rounds": "3轮",
+    "source_platform": "知乎",
+    "source_url": "https://zhuanlan.zhihu.com/p/27695292600",
+    "publish_time": "2025-03-03",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "三轮围绕Qwen项目、模型结构、MoE、RLHF、训练推理优化和开放思考展开，整体偏大模型算法深度。",
+    "raw_content": "公开文章整理：阿里通义实验室大语言模型岗位。流程包括一面、二面和三面。一面重视Qwen业务落地、Qwen/LLaMA/DeepSeek结构差异、超长上下文、MoE、幻觉缓解、RLHF、PPO/DPO Loss和Transformer Encoder代码。二面转向Qwen与开源模型比较、DeepSeekMoE/MLA、LoRA、DeepSpeed ZeRO、FP16/BF16/INT8、FlashAttention和岛屿数量。三面更关注项目方案优缺点、大模型上限和加入意愿。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "为什么选择Qwen，业务落地效果如何？",
+          "Qwen、LLaMA、DeepSeek模型结构有什么区别？",
+          "超长上下文通常怎么做？",
+          "MoE相比Dense训练难点是什么？",
+          "如何缓解大模型幻觉？",
+          "RLHF流程是什么，PPO和DPO Loss如何写？",
+          "代码：Transformer Encoder。",
+          "代码：乘积最大子数组。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "DeepSeekMoE和MLA有哪些亮点？",
+          "LoRA原理是什么？",
+          "DeepSpeed ZeRO-1/2/3分别优化了什么？",
+          "FP16、BF16、FP32和INT8如何选择？",
+          "FlashAttention如何降低显存压力？",
+          "代码：岛屿数量。"
+        ]
+      }
+    ],
+    "questions": [
+      "Qwen、LLaMA、DeepSeek模型结构有什么区别？",
+      "超长上下文通常怎么做？",
+      "MoE相比Dense训练难点是什么？",
+      "RLHF流程是什么，PPO和DPO Loss如何写？",
+      "DeepSpeed ZeRO-1/2/3分别优化了什么？",
+      "FlashAttention如何降低显存压力？"
+    ],
+    "skills": ["Qwen", "LLaMA", "DeepSeek", "MoE", "RLHF", "PPO", "DPO", "LoRA", "DeepSpeed", "FlashAttention"]
+  },
+  {
+    "id": "public-github-awesome-llm-algo-repo",
+    "title": "GitHub大厂大模型算法岗面经仓库",
+    "company": "多家公司",
+    "company_type": "大厂",
+    "position": "大模型算法工程师",
+    "position_type": "算法",
+    "type": "校招",
+    "interview_rounds": "面经仓库",
+    "source_platform": "GitHub",
+    "source_url": "https://github.com/yang19527/AwesomeInterview",
+    "publish_time": "2026-04-24",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "GitHub仓库汇总大厂大模型算法岗面经入口，覆盖百度、美团、字节等公司，适合作为面经导航和题型索引。",
+    "raw_content": "公开仓库整理：AwesomeInterview仓库以大厂大模型算法岗常考题和面试经验为主题，README包含大模型算法岗面试经验和多个公司篇章，例如百度、美团、字节等。该类仓库更适合作为题源导航，不等同于单篇完整面经。",
+    "structured_questions": [
+      {
+        "round": "仓库索引",
+        "questions": [
+          "百度大模型算法岗面试常见题有哪些？",
+          "美团大模型算法一面常见考察点有哪些？",
+          "字节大模型算法岗实习面经覆盖哪些题型？",
+          "大模型算法岗应如何整理公司维度题库？"
+        ]
+      }
+    ],
+    "questions": [
+      "百度大模型算法岗面试常见题有哪些？",
+      "美团大模型算法一面常见考察点有哪些？",
+      "字节大模型算法岗实习面经覆盖哪些题型？",
+      "大模型算法岗应如何整理公司维度题库？"
+    ],
+    "skills": ["大模型算法", "面经仓库", "题库整理", "GitHub", "百度", "美团", "字节跳动"]
+  },
+  {
+    "id": "public-cnblogs-tencent-backend-20260410",
+    "title": "腾讯后端开发面经算法与场景题",
+    "company": "腾讯",
+    "company_type": "大厂",
+    "position": "后端开发工程师",
+    "position_type": "后端",
+    "type": "校招",
+    "interview_rounds": "2轮",
+    "source_platform": "博客园",
+    "source_url": "https://www.cnblogs.com/autodriver/p/19843226",
+    "publish_time": "2026-04-10",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "文章整理腾讯后端面经，一面先压算法，再追项目底层；二面偏商品、订单、索引、事务、Redis一致性等业务场景。",
+    "raw_content": "公开博客整理：腾讯后端开发面经。一面先给三道算法题，包括打家劫舍、二叉树右视图和三个有序数组交集，随后追问项目底层，如webpack按需导入、编译器词法/语法/语义分析和LLVM IR。二面转向业务场景，围绕商品表、订单表、索引、事务、Redis一致性和大表查询。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "算法：打家劫舍如何定义状态转移？",
+          "算法：二叉树右视图如何用BFS或DFS实现？",
+          "算法：三个有序数组的交集如何用多指针实现？",
+          "webpack按需导入为什么能减少包体积？",
+          "编译器词法、语法和语义分析分别做什么？",
+          "LLVM IR是树形结构还是扁平结构？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "商品表和订单表如何设计索引？",
+          "事务边界如何划分？",
+          "Redis与数据库一致性如何保证？",
+          "大表查询慢如何优化？"
+        ]
+      }
+    ],
+    "questions": [
+      "打家劫舍如何定义状态转移？",
+      "二叉树右视图如何用BFS或DFS实现？",
+      "三个有序数组的交集如何用多指针实现？",
+      "webpack按需导入为什么能减少包体积？",
+      "Redis与数据库一致性如何保证？",
+      "大表查询慢如何优化？"
+    ],
+    "skills": ["算法", "动态规划", "二叉树", "多指针", "Redis", "MySQL", "事务", "系统设计"]
+  },
+  {
+    "id": "public-blog-netease-fuxi-llm-202403",
+    "title": "网易伏羲大模型算法实习面经",
+    "company": "网易",
+    "company_type": "大厂",
+    "position": "大模型算法实习生",
+    "position_type": "大模型",
+    "type": "实习",
+    "interview_rounds": "2轮",
+    "source_platform": "个人博客",
+    "source_url": "https://www.skycaiji.com/aigc/ai21246.html",
+    "publish_time": "2024-04-08",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "中等",
+    "summary": "网易伏羲大模型算法实习一二面更偏项目和场景题，围绕RAG、论文项目、数据集构建、智能NPC和系统设计展开。",
+    "raw_content": "公开博客整理：网易伏羲大模型算法实习一面约36分钟，重点讲论文项目和RAG项目，追问数据集构建、提升问答效果、用户意图识别和可切换个性的问答系统设计。二面约26分钟，继续深挖RAG项目、团队分工、指标提升方式和论文项目，反问中提到智能NPC业务。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "论文项目如何说明，情绪流建模为什么必要？",
+          "RAG项目如何构建数据集？",
+          "如何提升模型问答效果？",
+          "对话场景中如何识别用户意图？",
+          "如何设计一个可切换个性的问答系统？"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "RAG项目中团队分工是什么？",
+          "哪种优化方式对指标提升最大？",
+          "论文项目如何向面试官解释？",
+          "智能NPC业务如何理解？"
+        ]
+      }
+    ],
+    "questions": [
+      "RAG项目如何构建数据集？",
+      "如何提升模型问答效果？",
+      "对话场景中如何识别用户意图？",
+      "如何设计一个可切换个性的问答系统？",
+      "哪种优化方式对指标提升最大？"
+    ],
+    "skills": ["RAG", "智能NPC", "用户意图识别", "数据集构建", "问答系统", "大模型算法"]
+  },
+  {
+    "id": "public-github-aylei-bytedance-backend",
+    "title": "GitHub头条后端工程效能面经",
+    "company": "字节跳动",
+    "company_type": "大厂",
+    "position": "后端开发工程师",
+    "position_type": "后端",
+    "type": "社招",
+    "interview_rounds": "4轮",
+    "source_platform": "GitHub",
+    "source_url": "https://github.com/aylei/interview",
+    "publish_time": "2019-01-01",
+    "likes": 0,
+    "collections": 0,
+    "difficulty": "困难",
+    "summary": "GitHub长文记录头条后端社招流程，技术面风格为项目深挖、系统设计递进和算法伪代码，工程思维占比高。",
+    "raw_content": "公开GitHub仓库整理：作者记录头条工程效能方向后端社招，三场技术面加HR面。技术面模式通常为先问项目，再通过系统设计题不断深化需求，最后给一道算法题并要求伪代码。典型问题包括监控告警、配置中心实时推送、分布式限流、Redis分布式锁、全局唯一递增ID、二维矩阵查找、Golang闭包捕获、HashMap和ConcurrentHashMap。",
+    "structured_questions": [
+      {
+        "round": "一面",
+        "questions": [
+          "监控告警如何设计，监控项如何统一接入？",
+          "配置中心如何实现实时配置推送？",
+          "如何实现单机限流和分布式限流？",
+          "Redis分布式锁如何抢占和释放？",
+          "锁设置超时后可能被抢走，如何处理？",
+          "高并发下如何生成全局唯一递增ID？",
+          "算法：M*N行列递增矩阵中查找指定数。"
+        ]
+      },
+      {
+        "round": "二面",
+        "questions": [
+          "Golang for-range闭包捕获有什么坑？",
+          "HashMap冲突、扩容和并发访问如何处理？",
+          "ConcurrentHashMap如何保证并发安全？"
+        ]
+      }
+    ],
+    "questions": [
+      "配置中心如何实现实时配置推送？",
+      "如何实现单机限流和分布式限流？",
+      "Redis分布式锁如何抢占和释放？",
+      "高并发下如何生成全局唯一递增ID？",
+      "Golang for-range闭包捕获有什么坑？",
+      "ConcurrentHashMap如何保证并发安全？"
+    ],
+    "skills": ["Golang", "Java", "Redis", "分布式锁", "限流", "配置中心", "HashMap", "系统设计", "算法"]
+  }
+]

@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>实习真实面经 - InterviewInsight</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="topbar">
+        <div>
+          <p class="eyebrow">InterviewInsight</p>
+          <h1>实习真实面经</h1>
+        </div>
+        <div class="search">
+          <input id="keywordInput" type="search" placeholder="模糊搜索公司、岗位、问题、技术点" autocomplete="off" />
+        </div>
+      </section>
+
+      <nav class="view-switch" aria-label="页面视图">
+        <button class="active" data-view="interviews">面经库</button>
+        <button data-view="guide">面试宝典</button>
+      </nav>
+
+      <section class="stats" id="statsGrid"></section>
+
+      <section class="toolbar" id="interviewToolbar" aria-label="筛选条件">
+        <label>
+          公司类型
+          <select id="companyType">
+            <option>全部</option>
+            <option>大厂</option>
+            <option>中厂</option>
+          </select>
+        </label>
+        <label>
+          岗位方向
+          <select id="position">
+            <option>全部</option>
+            <option>大模型</option>
+            <option>AI应用</option>
+            <option>后端</option>
+            <option>算法</option>
+          </select>
+        </label>
+        <label>
+          难度
+          <select id="difficulty">
+            <option>全部</option>
+            <option>简单</option>
+            <option>中等</option>
+            <option>困难</option>
+          </select>
+        </label>
+        <label>
+          来源
+          <select id="sourcePlatform">
+            <option>全部</option>
+          </select>
+        </label>
+        <label>
+          技术标签
+          <select id="tag">
+            <option>全部</option>
+          </select>
+        </label>
+        <label>
+          排序
+          <select id="sort">
+            <option value="latest">最新</option>
+            <option value="hot">最热</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="guide-toolbar" id="guideToolbar" aria-label="宝典筛选条件" hidden>
+        <label>
+          来源
+          <select id="guideSource">
+            <option>全部</option>
+          </select>
+        </label>
+        <label>
+          分类
+          <select id="guideCategory">
+            <option>全部</option>
+          </select>
+        </label>
+        <label>
+          难度
+          <select id="guideDifficulty">
+            <option>全部</option>
+            <option>简单</option>
+            <option>中等</option>
+            <option>困难</option>
+          </select>
+        </label>
+        <label>
+          标签
+          <select id="guideTag">
+            <option>全部</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="content-grid" id="interviewView">
+        <div class="main-list">
+          <div class="section-title">
+            <h2>面经列表</h2>
+            <span id="resultCount">0 条</span>
+          </div>
+          <div class="cards" id="cards"></div>
+          <div class="empty" id="emptyState" hidden>暂无匹配面经，请调整筛选条件。</div>
+        </div>
+
+        <aside class="insights">
+          <div class="panel">
+            <h2>热门技术点</h2>
+            <div class="rank-list" id="skillRank"></div>
+          </div>
+          <div class="panel">
+            <h2>高频问题</h2>
+            <div class="question-rank" id="questionRank"></div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="guide-view" id="guideView" hidden>
+        <div class="section-title">
+          <h2>面试宝典</h2>
+          <span id="guideCount">0 题</span>
+        </div>
+        <div class="guide-layout" id="guideLayout"></div>
+        <div class="empty" id="guideEmpty" hidden>暂无匹配题目，请调整筛选条件。</div>
+      </section>
+    </main>
+
+    <div class="drawer-mask" id="drawerMask" hidden></div>
+    <aside class="drawer" id="drawer" aria-hidden="true">
+      <button class="icon-button" id="closeDrawer" aria-label="关闭详情">×</button>
+      <div id="drawerContent"></div>
+    </aside>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
