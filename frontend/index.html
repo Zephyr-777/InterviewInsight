@@ -20,6 +20,7 @@
 
       <nav class="view-switch" aria-label="页面视图">
         <button class="active" data-view="interviews">面经库</button>
+        <button data-view="frequent">高频问题</button>
         <button data-view="guide">面试宝典</button>
       </nav>
 
@@ -134,12 +135,58 @@
         <div class="guide-layout" id="guideLayout"></div>
         <div class="empty" id="guideEmpty" hidden>暂无匹配题目，请调整筛选条件。</div>
       </section>
+
+      <section class="frequent-view" id="frequentView" hidden>
+        <div class="section-title">
+          <h2>高频问题</h2>
+          <span id="frequentCount">0 组</span>
+        </div>
+        <section class="llm-insight">
+          <div>
+            <p>MiMo 高频考点</p>
+            <h3>按关键词从数据库提取</h3>
+          </div>
+          <button id="refreshLlmPoints">生成考点</button>
+          <div class="llm-query">
+            <input id="llmPointKeyword" type="search" placeholder="输入考点关键词，例如 Transformer、RAG、Agent" />
+            <div class="llm-chips" aria-label="快捷考点">
+              <button data-point-keyword="Transformer">Transformer</button>
+              <button data-point-keyword="RAG">RAG</button>
+              <button data-point-keyword="Agent">Agent</button>
+              <button data-point-keyword="Prompt">Prompt</button>
+              <button data-point-keyword="MySQL">MySQL</button>
+            </div>
+          </div>
+          <div class="llm-insight-body" id="llmPoints">输入关键词后点击生成，MiMo 会读取当前面经数据库和高频问题聚合结果，整理专项复习卡片。</div>
+        </section>
+        <div class="frequent-layout" id="frequentLayout"></div>
+        <div class="empty" id="frequentEmpty" hidden>暂无匹配高频问题，请调整搜索条件。</div>
+      </section>
     </main>
 
     <div class="drawer-mask" id="drawerMask" hidden></div>
     <aside class="drawer" id="drawer" aria-hidden="true">
       <button class="icon-button" id="closeDrawer" aria-label="关闭详情">×</button>
       <div id="drawerContent"></div>
+    </aside>
+
+    <button class="mimo-launcher" id="mimoLauncher" aria-label="打开 MiMo 对话">
+      <span>Mi</span>
+    </button>
+    <aside class="chat-panel" id="chatPanel" aria-hidden="true">
+      <div class="chat-head">
+        <div class="mimo-mark">Mi</div>
+        <div>
+          <p>MiMo v2.5</p>
+          <h2>面试答疑助手</h2>
+        </div>
+        <button class="chat-close" id="closeChat" aria-label="关闭 MiMo 对话">×</button>
+      </div>
+      <div class="chat-log" id="chatLog"></div>
+      <form class="chat-form" id="chatForm">
+        <textarea id="chatInput" rows="2" placeholder="问一道面试题，或让 MiMo 基于数据库给你答案"></textarea>
+        <button type="submit">发送</button>
+      </form>
     </aside>
 
     <script src="/static/app.js"></script>

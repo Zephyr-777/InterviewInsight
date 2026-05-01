@@ -5,7 +5,13 @@ const state = {
   sources: [],
   statistics: null,
   questionBank: null,
+  frequentQuestions: null,
+  frequentFiltered: [],
   guideFiltered: [],
+  chatHistory: [],
+  activeQuestion: "",
+  activeInterviewId: "",
+  llmPointsLoaded: false,
   keyword: "",
   searchTimer: null,
   view: "interviews",
@@ -32,6 +38,10 @@ const els = {
   guideLayout: document.querySelector("#guideLayout"),
   guideCount: document.querySelector("#guideCount"),
   guideEmpty: document.querySelector("#guideEmpty"),
+  frequentView: document.querySelector("#frequentView"),
+  frequentLayout: document.querySelector("#frequentLayout"),
+  frequentCount: document.querySelector("#frequentCount"),
+  frequentEmpty: document.querySelector("#frequentEmpty"),
   viewButtons: document.querySelectorAll(".view-switch button"),
   keywordInput: document.querySelector("#keywordInput"),
   statsGrid: document.querySelector("#statsGrid"),
@@ -41,6 +51,16 @@ const els = {
   drawerMask: document.querySelector("#drawerMask"),
   drawerContent: document.querySelector("#drawerContent"),
   closeDrawer: document.querySelector("#closeDrawer"),
+  mimoLauncher: document.querySelector("#mimoLauncher"),
+  chatPanel: document.querySelector("#chatPanel"),
+  closeChat: document.querySelector("#closeChat"),
+  chatLog: document.querySelector("#chatLog"),
+  chatForm: document.querySelector("#chatForm"),
+  chatInput: document.querySelector("#chatInput"),
+  refreshLlmPoints: document.querySelector("#refreshLlmPoints"),
+  llmPointKeyword: document.querySelector("#llmPointKeyword"),
+  llmChips: document.querySelectorAll("[data-point-keyword]"),
+  llmPoints: document.querySelector("#llmPoints"),
 };
 
 function difficultyClass(value) {
@@ -62,8 +82,9 @@ function escapeHtml(value) {
 
 async function getJson(url) {
   const response = await fetch(url);
-  if (!response.ok) throw new Error(`Request failed: ${url}`);
-  return response.json();
+  const data = await response.json().catch(() => null);
+  if (!response.ok) throw new Error(data?.detail || `Request failed: ${url}`);
+  return data;
 }
 
 function buildQuery() {
@@ -81,12 +102,13 @@ function buildQuery() {
 }
 
 async function loadData() {
-  const [list, tags, sources, statistics, questionBank] = await Promise.all([
+  const [list, tags, sources, statistics, questionBank, frequentQuestions] = await Promise.all([
     getJson(`/api/interviews?${buildQuery()}`),
     getJson("/api/tags"),
     getJson("/api/sources"),
     getJson("/api/statistics"),
     getJson("/api/question-bank"),
+    getJson("/api/frequent-questions?limit=80"),
   ]);
 
   state.items = list.items;
@@ -95,6 +117,7 @@ async function loadData() {
   state.sources = sources.items;
   state.statistics = statistics;
   state.questionBank = questionBank;
+  state.frequentQuestions = frequentQuestions;
   renderTagOptions();
   renderSourceOptions();
   renderGuideOptions();
@@ -102,6 +125,7 @@ async function loadData() {
   renderStatistics();
   renderRanks();
   applyGuideFilter();
+  applyFrequentFilter();
 }
 
 function renderTagOptions() {
@@ -198,6 +222,25 @@ function applyGuideFilter() {
 
 function renderStatistics() {
   const stats = state.statistics || {};
+  if (state.view === "frequent") {
+    const items = state.frequentQuestions?.items || [];
+    const totalOccurrences = items.reduce((sum, item) => sum + item.count, 0);
+    const totalCompanies = new Set(items.flatMap((item) => item.companies.map((company) => company.name))).size;
+    els.statsGrid.innerHTML = [
+      ["问题主题", items.length, "相似问题已合并"],
+      ["题目出现", totalOccurrences, "来自真实面经"],
+      ["覆盖公司", totalCompanies, "按问题簇统计"],
+      ["原始问题", state.frequentQuestions?.source_question_count || 0, "参与聚合"],
+    ].map(([label, value, hint]) => `
+      <article class="stat">
+        <span>${label}</span>
+        <strong>${value}</strong>
+        <em>${hint}</em>
+      </article>
+    `).join("");
+    return;
+  }
+
   if (state.view === "guide") {
     const meta = state.questionBank?.meta || {};
     els.statsGrid.innerHTML = [
@@ -287,6 +330,7 @@ function renderGuide() {
                     <span class="difficulty ${difficultyClass(question.difficulty)}">${escapeHtml(question.difficulty)}</span>
                     <p>${escapeHtml(question.question)}</p>
                   </div>
+                  <button class="ask-mimo" data-ask-question="${escapeHtml(question.question)}">问 MiMo</button>
                   <div class="guide-question-meta">
                     <span>${escapeHtml(question.source)}</span>
                     ${question.frequency > 1 ? `<span>出现 ${question.frequency} 次</span>` : ""}
@@ -302,6 +346,74 @@ function renderGuide() {
       </div>
     </section>
   `).join("");
+  bindAskButtons(els.guideLayout);
+}
+
+function applyFrequentFilter() {
+  const keyword = state.keyword.trim().toLowerCase();
+  const items = state.frequentQuestions?.items || [];
+  state.frequentFiltered = items.filter((item) => {
+    if (!keyword) return true;
+    const haystack = [
+      item.topic,
+      item.question,
+      ...item.top_tags.map((tag) => tag.name),
+      ...item.companies.map((company) => company.name),
+      ...item.variants.map((variant) => variant.question),
+    ].join(" ").toLowerCase();
+    return haystack.includes(keyword);
+  });
+  renderFrequentQuestions();
+}
+
+function renderFrequentQuestions(highlightId = "") {
+  els.frequentCount.textContent = `${state.frequentFiltered.length} 组`;
+  els.frequentEmpty.hidden = state.frequentFiltered.length > 0;
+  els.frequentLayout.innerHTML = state.frequentFiltered.map((item, index) => `
+    <article class="frequent-card${item.id === highlightId ? " highlighted" : ""}" id="frequent-${escapeHtml(item.id)}">
+      <div class="frequent-head">
+        <span>${index + 1}</span>
+        <div>
+          <p>${escapeHtml(item.topic)}</p>
+          <h3>${escapeHtml(item.question)}</h3>
+        </div>
+        <strong>${item.count} 次</strong>
+      </div>
+      <button class="ask-mimo" data-ask-question="${escapeHtml(item.question)}">问 MiMo</button>
+      <div class="frequency-metrics">
+        <span>${item.variant_count} 个问法</span>
+        <span>${item.company_count} 家公司</span>
+        <span>${item.position_count} 类岗位</span>
+        <span>${Math.round(item.heat)} 热度</span>
+      </div>
+      <div class="tags">
+        ${item.top_tags.map((tag) => `<span>${escapeHtml(tag.name)} · ${tag.count}</span>`).join("")}
+      </div>
+      <div class="frequent-detail-grid">
+        <section>
+          <h4>常见问法</h4>
+          <ol>
+            ${item.variants.slice(0, 5).map((variant) => `<li>${escapeHtml(variant.question)} <em>${variant.count}</em></li>`).join("")}
+          </ol>
+        </section>
+        <section>
+          <h4>高频公司</h4>
+          <div class="mini-rank">
+            ${item.companies.map((company) => `<span>${escapeHtml(company.name)} ${company.count}</span>`).join("")}
+          </div>
+        </section>
+      </div>
+    </article>
+  `).join("");
+  bindAskButtons(els.frequentLayout);
+}
+
+function openFrequentQuestion(id) {
+  switchView("frequent");
+  renderFrequentQuestions(id);
+  requestAnimationFrame(() => {
+    document.getElementById(`frequent-${id}`)?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 }
 
 function switchView(view) {
@@ -311,14 +423,42 @@ function switchView(view) {
   els.interviewToolbar.hidden = view !== "interviews";
   els.guideView.hidden = view !== "guide";
   els.guideToolbar.hidden = view !== "guide";
-  els.keywordInput.placeholder = view === "guide" ? "搜索题目、分类、标签" : "模糊搜索公司、岗位、问题、技术点";
+  els.frequentView.hidden = view !== "frequent";
+  els.keywordInput.placeholder = {
+    guide: "搜索题目、分类、标签",
+    frequent: "搜索高频问题、主题、公司、标签",
+    interviews: "模糊搜索公司、岗位、问题、技术点",
+  }[view];
   renderStatistics();
   if (view === "interviews") {
     loadData().catch((error) => {
       els.cards.innerHTML = `<div class="empty">数据加载失败：${escapeHtml(error.message)}</div>`;
     });
-  } else {
+  } else if (view === "guide") {
     applyGuideFilter();
+  } else {
+    applyFrequentFilter();
+    if (!state.llmPointsLoaded) loadLlmFrequentPoints();
+  }
+}
+
+async function loadLlmFrequentPoints() {
+  state.llmPointsLoaded = true;
+  const keyword = els.llmPointKeyword.value.trim();
+  const query = keyword ? `?keyword=${encodeURIComponent(keyword)}` : "";
+  els.llmPoints.innerHTML = renderRichContent(`MiMo 正在基于数据库整理${keyword ? `「${keyword}」专项` : "全库"}高频考点...`);
+  els.refreshLlmPoints.disabled = true;
+  try {
+    const data = await getJson(`/api/llm/frequent-points${query}`);
+    const content = data.fallback && data.model_error
+      ? `${data.answer}\n\n## 模型连接提示\n- ${data.model_error}`
+      : data.answer;
+    els.llmPoints.innerHTML = renderRichContent(content);
+  } catch (error) {
+    state.llmPointsLoaded = false;
+    els.llmPoints.innerHTML = renderRichContent(`## 生成失败\n- ${error.message}`);
+  } finally {
+    els.refreshLlmPoints.disabled = false;
   }
 }
 
@@ -332,11 +472,12 @@ function renderRanks() {
     </button>
   `).join("");
 
-  els.questionRank.innerHTML = (stats.top_questions || []).map((item, index) => `
-    <div class="question-item">
+  els.questionRank.innerHTML = (stats.top_questions || []).slice(0, 12).map((item, index) => `
+    <button class="question-item" data-question-id="${escapeHtml(item.id)}">
       <span>${index + 1}</span>
-      <p>${escapeHtml(item.question)}</p>
-    </div>
+      <p>${escapeHtml(item.short_question || item.question)}</p>
+      <em>${item.count}</em>
+    </button>
   `).join("");
 
   els.skillRank.querySelectorAll(".rank-item").forEach((button) => {
@@ -344,6 +485,9 @@ function renderRanks() {
       els.tag.value = button.dataset.tag;
       loadData();
     });
+  });
+  els.questionRank.querySelectorAll(".question-item").forEach((button) => {
+    button.addEventListener("click", () => openFrequentQuestion(button.dataset.questionId));
   });
 }
 
@@ -370,7 +514,12 @@ function renderCards(total = state.filtered.length) {
       <details class="question-preview">
         <summary>技术问题 ${item.questions.length} 个</summary>
         <ol>
-          ${item.questions.slice(0, 5).map((question) => `<li>${escapeHtml(question)}</li>`).join("")}
+          ${item.questions.slice(0, 5).map((question) => `
+            <li>
+              ${escapeHtml(question)}
+              <button class="ask-inline" data-ask-question="${escapeHtml(question)}" data-interview-id="${escapeHtml(item.id)}">问 MiMo</button>
+            </li>
+          `).join("")}
         </ol>
       </details>
       <div class="tags">
@@ -385,6 +534,7 @@ function renderCards(total = state.filtered.length) {
       openDrawer(card.dataset.id);
     });
   });
+  bindAskButtons(els.cards);
 }
 
 async function openDrawer(id) {
@@ -410,7 +560,12 @@ async function openDrawer(id) {
         <details open class="round">
           <summary>${escapeHtml(round.round)}</summary>
           <ol>
-            ${(round.questions || []).map((question) => `<li>${escapeHtml(question)}</li>`).join("")}
+            ${(round.questions || []).map((question) => `
+              <li>
+                ${escapeHtml(question)}
+                <button class="ask-inline" data-ask-question="${escapeHtml(question)}" data-interview-id="${escapeHtml(item.id)}">问 MiMo</button>
+              </li>
+            `).join("")}
           </ol>
         </details>
       `).join("")}
@@ -427,12 +582,126 @@ async function openDrawer(id) {
   els.drawerMask.hidden = false;
   els.drawer.setAttribute("aria-hidden", "false");
   document.body.classList.add("drawer-open");
+  bindAskButtons(els.drawerContent);
 }
 
 function closeDrawer() {
   els.drawerMask.hidden = true;
   els.drawer.setAttribute("aria-hidden", "true");
   document.body.classList.remove("drawer-open");
+}
+
+function bindAskButtons(root) {
+  root.querySelectorAll("[data-ask-question]").forEach((button) => {
+    button.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      openChat(button.dataset.askQuestion, button.dataset.interviewId || "");
+    });
+  });
+}
+
+function openChat(question = "", interviewId = "") {
+  state.activeQuestion = question;
+  state.activeInterviewId = interviewId;
+  els.chatPanel.setAttribute("aria-hidden", "false");
+  if (!els.chatLog.children.length) {
+    appendChat("assistant", "你好，我是 MiMo 面试助手。可以点击任意面试题让我基于数据库作答，也可以直接问我。");
+  }
+  if (question) {
+    const message = `请回答这道面试题：${question}`;
+    appendChat("user", message);
+    state.chatHistory.push({ role: "user", content: message });
+    els.chatInput.value = "";
+    askMimo(message);
+  } else {
+    els.chatInput.focus();
+  }
+}
+
+function closeChat() {
+  els.chatPanel.setAttribute("aria-hidden", "true");
+}
+
+function renderRichContent(content) {
+  const escaped = escapeHtml(content).trim();
+  const lines = escaped.split(/\n+/).map((line) => line.trim()).filter(Boolean);
+  const html = [];
+  let listOpen = false;
+
+  const closeList = () => {
+    if (listOpen) {
+      html.push("</ul>");
+      listOpen = false;
+    }
+  };
+
+  lines.forEach((line) => {
+    const withStrong = line.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    if (withStrong.startsWith("### ")) {
+      closeList();
+      html.push(`<h4>${withStrong.slice(4)}</h4>`);
+    } else if (withStrong.startsWith("## ")) {
+      closeList();
+      html.push(`<h3>${withStrong.slice(3)}</h3>`);
+    } else if (/^[-*]\s+/.test(withStrong)) {
+      if (!listOpen) {
+        html.push("<ul>");
+        listOpen = true;
+      }
+      html.push(`<li>${withStrong.replace(/^[-*]\s+/, "")}</li>`);
+    } else if (/^\d+[.)、]\s+/.test(withStrong)) {
+      if (!listOpen) {
+        html.push("<ul>");
+        listOpen = true;
+      }
+      html.push(`<li>${withStrong.replace(/^\d+[.)、]\s+/, "")}</li>`);
+    } else if (withStrong !== "---") {
+      closeList();
+      html.push(`<p>${withStrong}</p>`);
+    }
+  });
+  closeList();
+  return html.join("");
+}
+
+function renderChatContent(role, content) {
+  if (role !== "assistant") return escapeHtml(content);
+  return renderRichContent(content);
+}
+
+function appendChat(role, content, loading = false) {
+  const bubble = document.createElement("div");
+  bubble.className = `chat-message ${role}${loading ? " loading" : ""}`;
+  bubble.innerHTML = renderChatContent(role, content);
+  els.chatLog.appendChild(bubble);
+  els.chatLog.scrollTop = els.chatLog.scrollHeight;
+  return bubble;
+}
+
+async function askMimo(message) {
+  const loading = appendChat("assistant", "MiMo 正在结合数据库思考...", true);
+  try {
+    const response = await fetch("/api/llm/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        message,
+        question: state.activeQuestion,
+        interview_id: state.activeInterviewId,
+        history: state.chatHistory,
+      }),
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.detail || "MiMo 请求失败");
+    loading.remove();
+    appendChat("assistant", data.answer);
+    state.chatHistory.push({ role: "assistant", content: data.answer });
+    state.chatHistory = state.chatHistory.slice(-8);
+  } catch (error) {
+    loading.remove();
+    appendChat("assistant", `暂时没有拿到 MiMo 回复：${error.message}`);
+  }
 }
 
 ["change"].forEach((eventName) => {
@@ -446,6 +715,10 @@ els.keywordInput.addEventListener("input", (event) => {
   window.clearTimeout(state.searchTimer);
   if (state.view === "guide") {
     state.searchTimer = window.setTimeout(applyGuideFilter, 160);
+    return;
+  }
+  if (state.view === "frequent") {
+    state.searchTimer = window.setTimeout(applyFrequentFilter, 160);
     return;
   }
   state.searchTimer = window.setTimeout(() => {
@@ -462,6 +735,35 @@ els.viewButtons.forEach((button) => {
 });
 els.closeDrawer.addEventListener("click", closeDrawer);
 els.drawerMask.addEventListener("click", closeDrawer);
+els.mimoLauncher.addEventListener("click", () => openChat());
+els.closeChat.addEventListener("click", closeChat);
+els.refreshLlmPoints.addEventListener("click", () => {
+  state.llmPointsLoaded = false;
+  loadLlmFrequentPoints();
+});
+els.llmPointKeyword.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") {
+    event.preventDefault();
+    state.llmPointsLoaded = false;
+    loadLlmFrequentPoints();
+  }
+});
+els.llmChips.forEach((button) => {
+  button.addEventListener("click", () => {
+    els.llmPointKeyword.value = button.dataset.pointKeyword;
+    state.llmPointsLoaded = false;
+    loadLlmFrequentPoints();
+  });
+});
+els.chatForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const message = els.chatInput.value.trim();
+  if (!message) return;
+  appendChat("user", message);
+  state.chatHistory.push({ role: "user", content: message });
+  els.chatInput.value = "";
+  askMimo(message);
+});
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape") closeDrawer();
 });
